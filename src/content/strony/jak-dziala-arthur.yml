@@ -18,7 +18,7 @@ seo:
   schemat: [WebPage, Service, BreadcrumbList]
   indeksuj: true
   autor: Piotr Jaworski
-  zaktualizowano: 2026-11-23
+  zaktualizowano: 2026-12-02
 
 geo:
   streszczenie: |-
@@ -39,7 +39,7 @@ wejscie:
         Arthur rozmawia o sprawach ważnych dla rozmówczyni według określonej metody, dzięki której umie prowadzić z mamą ciekawe, angażujące konwersacje – doceniając ją jako pełnowymiarową, wartościową osobę z własnymi zainteresowaniami, przekonaniami i doświadczeniem.
     - typ: glos
       tekst: |-
-        Metodę uzupełniają szczegółowe zasady, których Arthur zawsze przestrzega. Zapoznaj się z nimi, a potem wypróbujcie je w trakcie 14 dni rozmów próbnych.
+        Metodę uzupełniają szczegółowe zasady, których Arthur zawsze przestrzega. Zapoznaj się z nimi, a potem wypróbujcie je w dwóch rozmowach próbnych.
     - typ: tekst
       tekst: |-
         Jak Arthur prowadzi dialog, możesz sprawdzić teraz, umawiając się na rozmowę.
@@ -64,9 +64,7 @@ sekcje:
 
           Co tydzień mama ma rozmowę pełną, a w pakiecie optymalnym i rozszerzonym także jedną albo dwie rozmowy podtrzymujące, każdą w swoim stałym terminie. Rozmowa pełna trwa około 30 minut i jest czasem na jej sprawy: na to, co mama czyta i ogląda, co przeżywa, co ją zajmuje i co o tym myśli. Rozmowa podtrzymująca trwa około 10 minut i pozwala wrócić do tego, czym mama żyła w poprzedniej rozmowie, na przykład do spotkania, na które się wybierała. Każdą rozmowę mama może skończyć, kiedy zechce.
 
-          W pierwszym tygodniu Arthur zadzwoni do mamy jeszcze raz, poza stałym terminem, żeby lepiej się poznali. Zapowie ten telefon w pierwszej rozmowie.
-
-          Gdy termin przestanie mamie pasować, zmienicie go razem: mama mówi o tym Tobie, a Ty zgłaszasz nowy termin nam. Zmiana jest bezpłatna i obowiązuje od następnego tygodnia, a Arthur potwierdzi ją mamie.
+          Gdy termin przestanie mamie pasować, zmienicie go razem: mama mówi o tym Tobie, a Ty zgłaszasz nowy termin w panelu klienta. Zmiana jest bezpłatna i obowiązuje od następnego tygodnia, a Arthur potwierdzi ją mamie.
       - typ: glos
         tekst: |-
           Arthur przedstawia się imieniem i nazwą usługi i dzwoni zawsze z tego samego numeru. Jeśli mama nie odbierze, zadzwoni jeszcze raz po 30 minutach. Mama może też do końca dnia sama oddzwonić na jego numer i porozmawiać jak zwykle.

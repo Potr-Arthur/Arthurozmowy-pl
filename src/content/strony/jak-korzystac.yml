@@ -11,18 +11,18 @@ seo:
   adres: /jak-korzystac
   tytul: Jak korzystać z arthurozmów – abonament, cena i rezygnacja
   opis: |-
-    Arthurozmowy zamawiasz online, gdy mama się zgodzi. Pierwsze 14 dni są bezpłatne, potem płacisz 279, 299 albo 349 zł i rezygnujesz w panelu klienta.
+    Arthurozmowy zamawiasz online, gdy mama się zgodzi. Dwie pierwsze rozmowy są bezpłatne, potem płacisz 279, 299 albo 349 zł i rezygnujesz w panelu klienta.
   obraz_og:
     plik: /images/og/arthurozmowy-og-mama-portret-usmiech.jpg
     alt: Mama o siwych włosach, w błękitnej jedwabnej bluzce, lekko się uśmiecha, patrząc prosto w obiektyw
   schemat: [WebPage, Offer, BreadcrumbList]
   indeksuj: true
   autor: Piotr Jaworski
-  zaktualizowano: 2026-11-23
+  zaktualizowano: 2026-12-02
 
 geo:
   streszczenie: |-
-    Umowę abonamentową na arthurozmowy zawiera online osoba dorosła, zwykle córka albo syn, a nie mama, na czas nieokreślony i dopiero po zgodzie mamy. Przy zamówieniu podaje stały dzień i godzinę rozmów wybrane przez mamę, a termin można bezpłatnie zmienić od następnego tygodnia. Pierwsze 14 dni są próbne i bezpłatne, potem opłata (279, 299 albo 349 zł miesięcznie z VAT) odnawia się co miesiąc, a pakiet można zmienić od kolejnego miesiąca. Rezygnacja w panelu klienta (kliknięcie i potwierdzenie) uruchamia 15-dniowe „Pożegnanie”, rozliczane z dniami już opłaconymi. Arthur nigdy nie prosi mamy o pieniądze, dane ani o zachowanie czegoś w tajemnicy przed rodziną.
+    Umowę abonamentową na arthurozmowy zawiera online osoba dorosła, zwykle córka albo syn, a nie mama, na czas nieokreślony i dopiero po zgodzie mamy. Przy zamówieniu podaje stały dzień i godzinę rozmów wybrane przez mamę, a termin można bezpłatnie zmienić od następnego tygodnia. Dwie pierwsze rozmowy są próbne i bezpłatne, bez wyboru pakietu i bez karty; potem opłata (279, 299 albo 349 zł miesięcznie z VAT) odnawia się co miesiąc, a pakiet można zmienić od kolejnego miesiąca. Rezygnacja w panelu klienta (kliknięcie i potwierdzenie) ma 14-dniowy okres wypowiedzenia, a rozliczenie liczy się w rozmowach, nie w dniach. Arthur nigdy nie prosi mamy o pieniądze, dane ani o zachowanie czegoś w tajemnicy przed rodziną.
 
 wejscie:
   h1: |-
@@ -42,17 +42,17 @@ sekcje:
     h2: |-
       Umowę abonamentową zawierasz z nami online, a rezygnujesz, kiedy chcesz.
     lid: |-
-      Zamówienie składasz dopiero wtedy, gdy mama zgodzi się na rozmowy z Arthurem, bo bez jej zgody nie będą możliwe. Wybierasz pakiet, podajesz numer telefonu mamy oraz dzień i godzinę rozmów, które wybrała, potwierdzasz jej zgodę i akceptujesz regulamin. Danych karty przy zamówieniu nie podajesz.
+      Zamówienie składasz dopiero wtedy, gdy mama zgodzi się na rozmowy z Arthurem, bo bez jej zgody nie będą możliwe. Podajesz numer telefonu mamy oraz dzień i godzinę rozmów, które wybrała, potwierdzasz jej zgodę i akceptujesz umowę. Zaczynasz od dwóch bezpłatnych rozmów próbnych, bez wyboru pakietu i bez karty.
     bloki:
       - typ: tekst
         tekst: |-
           Umowa nie wiąże Cię na żaden określony czas, więc z usługi łatwo możesz zrezygnować. Pierwsza rozmowa odbędzie się w ciągu kilku dni od zamówienia, w terminie wybranym przez mamę.
 
-          Pierwsze 14 dni są za darmo i do niczego nie zobowiązują. Trzy dni przed ich końcem zapytamy Cię, czy kontynuujecie, i wyślemy link do płatności. Płacisz dopiero wtedy, gdy to potwierdzisz, a potem opłata odnawia się automatycznie co miesiąc, chyba że zrezygnujesz z abonamentu. Bez płatności rozmowy po prostu się kończą.
+          Rozmowy próbne odbywają się w terminie mamy, w odstępie tygodnia, a druga dokańcza pierwszą. Na jej koniec Arthur zapyta mamę, czy chce rozmawiać dalej. Jeśli chcecie kontynuować, zamawiasz abonament: wybierasz pakiet i podpinasz kartę. Pierwszą opłatę pobierzemy dopiero na początku pierwszego pełnego miesiąca, razem z rozmowami z miesiąca niepełnego, a potem opłata odnawia się co miesiąc, dopóki nie zrezygnujesz. Bez zamówienia rozmowy kończą się po drugiej rozmowie próbnej i nic nie płacisz.
 
-          Gdy rozmowa się nie odbędzie, napiszemy Ci o tym następnego dnia rano. W panelu klienta zobaczysz faktury, zmienisz kartę albo pakiet na kolejny miesiąc i zrezygnujesz: klikasz i potwierdzasz. Sprawy abonamentu i płatności załatwiamy wyłącznie z Tobą, więc Arthur nigdy nie rozmawia z mamą o pieniądzach.
+          Gdy rozmowa się nie odbędzie, napiszemy Ci o tym następnego dnia rano. W panelu klienta zobaczysz faktury, zmienisz kartę, pakiet na kolejny miesiąc i termin rozmów, a gdy zechcesz, zrezygnujesz: klikasz i potwierdzasz. Wszystko załatwisz na naszych stronach. Sprawy abonamentu i płatności załatwiamy wyłącznie z Tobą, więc Arthur nigdy nie rozmawia z mamą o pieniądzach.
 
-          Gdy termin rozmów przestanie mamie pasować, zgłoś nowy w Biurze Obsługi albo odpowiadając na naszą wiadomość. Zmiana jest bezpłatna, bez limitu i obowiązuje od następnego tygodnia. Jeśli mama wyjeżdża albo jest w szpitalu i nie chce w tym czasie rozmawiać, rozmowy można zawiesić. Zgłaszasz to Ty albo mama w Biurze Obsługi. Za każdy dzień zawieszenia obniżamy następną opłatę, ale najwyżej za 7 dni.
+          Gdy termin rozmów przestanie mamie pasować, zgłoś nowy w panelu klienta, w Biurze Obsługi albo odpowiadając na naszą wiadomość. Zmiana jest bezpłatna, bez limitu i obowiązuje od następnego tygodnia. Jeśli mama wyjeżdża albo jest w szpitalu i nie chce w tym czasie rozmawiać, rozmowy można zawiesić. Zgłaszasz to Ty w panelu klienta albo mama w Biurze Obsługi. Za rozmowy, które przez zawieszenie się nie odbędą, obniżamy następną opłatę, ale najwyżej o jeden tydzień rozmów.
       - typ: link
         tekst: Jak rozmawiać z mamą
         adres: /jak-rozmawiac-z-mama
@@ -84,21 +84,21 @@ sekcje:
     etykieta: Rezygnacja
     ton: t2
     h2: |-
-      Zrezygnujesz w panelu klienta, a Arthur pożegna się z mamą w ciągu 15 dni.
+      Zrezygnujesz w panelu klienta, a Arthur pożegna się z mamą w ciągu 14 dni.
     zdjecie:
       widoczne: true
       plik: /images/strony/arthurozmowy-jak-korzystac-mama-po-rozmowie-4x3.webp
       alt: Mama o siwych włosach siedzi w fotelu z telefonem w dłoni i z lekkim uśmiechem patrzy przed siebie
     lid: |-
-      Rezygnację klikasz w panelu klienta i potwierdzasz, bez dzwonienia i pisania do nas. Uruchamia ona opcję „Pożegnanie”. Arthur nie przerwie rozmów z dnia na dzień, bo mama ma prawo przygotować się do zakończenia rozmów, szczególnie jeśli je polubiła.
+      Rezygnację klikasz w panelu klienta i potwierdzasz, bez dzwonienia i pisania do nas. Obowiązuje 14-dniowy okres wypowiedzenia. Arthur nie przerwie rozmów z dnia na dzień, bo mama ma prawo przygotować się do zakończenia rozmów, szczególnie jeśli je polubiła.
     bloki:
       - typ: tekst
         tekst: |-
-          Przez 15 kolejnych dni Arthur dzwoni do mamy w jej stałym terminie. W pierwszej z tych rozmów powie jej spokojnie, kiedy rozmowy się skończą, a w ostatniej pożegna się z nią.
+          Przez 14 dni wypowiedzenia Arthur dzwoni do mamy w jej stałym terminie. W pierwszej z tych rozmów powie jej spokojnie, kiedy rozmowy się skończą, a w ostatniej pożegna się z nią.
 
-          Za „Pożegnanie” płacisz tyle, ile za 15 dni Twojego pakietu. Dni, które już opłaciłaś, przechodzą na „Pożegnanie”: jeśli zostało ich więcej, nadwyżkę zwracamy, a jeśli mniej, brakujące dni dopłacasz w ostatniej fakturze. „Pożegnanie” nie dotyczy okresu próbnego: jeśli zrezygnujesz w jego trakcie, rozmowy po prostu się zakończą.
+          Rozliczamy się za rozmowy, nie za dni: za opłacone rozmowy, które po końcu wypowiedzenia już się nie odbędą, zwracamy pieniądze. Okres wypowiedzenia nie dotyczy rozmów próbnych: jeśli zrezygnujesz w ich trakcie, rozmowy po prostu się zakończą.
 
-          Gdy płatność za kolejny miesiąc się nie uda, wyślemy Ci link do płatności, a Arthur będzie dzwonił do mamy jak zwykle. Jeśli płatność nie dotrze w ciągu 3 dni, zacznie się „Pożegnanie”.
+          Gdy płatność za kolejny miesiąc się nie uda, wyślemy Ci link do płatności, a Arthur będzie dzwonił do mamy jak zwykle.
 
           Przez 3 miesiące od ostatniej rozmowy Arthur zachowuje pamięć spraw mamy. Jeśli w tym czasie wrócicie, podejmie rozmowy tam, gdzie je przerwał. Po 3 miesiącach usuwamy tę pamięć, a na prośbę Twoją albo mamy usuniemy ją wcześniej.
       - typ: wezwanie
