@@ -1,15 +1,15 @@
 # Arthurozmowy – rozmowy z Arthurem · /
 
-*Plik: `src/content/strony/strona-glowna.yml` · szablon: glowna · aktualizacja: 2026-11-23 · autor: Piotr Jaworski*
+*Plik: `src/content/strony/strona-glowna.yml` · szablon: glowna · aktualizacja: 2026-12-02 · autor: Piotr Jaworski*
 
 ## Metryczka warstwy wyszukiwarki
 
 - **Tytuł strony (57 zn.):** Arthurozmowy – rozmowy telefoniczne z mamą o jej sprawach  `seo.tytul`
-- **Opis w wynikach (148 zn.):** Arthur dzwoni do Twojej mamy co tydzień, w stałym terminie, i rozmawia z nią o jej sprawach według eksperckiej metody. Pierwsze 14 dni są bezpłatne.  `seo.opis`
+- **Opis w wynikach (154 zn.):** Arthur dzwoni do Twojej mamy co tydzień, w stałym terminie, i rozmawia z nią o jej sprawach według eksperckiej metody. Dwie pierwsze rozmowy są bezpłatne.  `seo.opis`
 - **Obraz do udostępniania:** `/images/og/arthurozmowy-og-glowna.jpg` · alt: Rozmowa z mamą przy stole: mama o siwych włosach z ożywieniem opowiada coś rozmówczyni widocznej od tyłu  `seo.obraz_og`
 - **Dane dla wyszukiwarek:** Organization, WebSite, Service, Offer  `seo.schemat`
 - **W wyszukiwarkach:** tak  `seo.indeksuj`
-- **Streszczenie dla AI:** Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym na sztucznej inteligencji, stworzonym pod okiem ekspertki od komunikacji z osobami starszymi. Arthur rozmawia o sprawach swojej rozmówczyni według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki. Dzwoni do mamy klientki co tydzień, w stałym dniu i o stałej godzinie wybranych przez mamę, i rozmawia z nią o jej zainteresowaniach, poglądach i planach, a nie o zdrowiu, lekach czy zakupach. Usługę zamawia i opłaca osoba dorosła, zwykle córka albo syn. Trzy pakiety obejmują od jednej do trzech rozmów w tygodniu i kosztują 279, 299 albo 349 zł miesięcznie z VAT, a pierwsze 14 dni są bezpłatne. Arthur nigdy nie udaje człowieka.  `geo.streszczenie`
+- **Streszczenie dla AI:** Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym na sztucznej inteligencji, stworzonym pod okiem ekspertki od komunikacji z osobami starszymi. Arthur rozmawia o sprawach swojej rozmówczyni według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki. Dzwoni do mamy klientki co tydzień, w stałym dniu i o stałej godzinie wybranych przez mamę, i rozmawia z nią o jej zainteresowaniach, poglądach i planach, a nie o zdrowiu, lekach czy zakupach. Usługę zamawia i opłaca osoba dorosła, zwykle córka albo syn. Trzy pakiety obejmują od jednej do trzech rozmów w tygodniu i kosztują 279, 299 albo 349 zł miesięcznie z VAT, a dwie pierwsze rozmowy są próbne i bezpłatne. Arthur nigdy nie udaje człowieka.  `geo.streszczenie`
 
 ## Wejście
 
@@ -155,7 +155,7 @@ Poufność → /jak-dziala-arthur#poufnosc
 
 **Nagłówek H2** `sekcje[4].h2`
 
-Porozmawiaj z Arthurem teraz, a mamie zaoferuj 14 dni próbnych.
+Porozmawiaj z Arthurem teraz, a mamie zaproponuj dwie rozmowy próbne.
 
 **Lid H2** `sekcje[4].lid`
 
@@ -163,7 +163,7 @@ Zanim zaproponujesz arthurozmowy mamie, możesz sama porozmawiać z Arthurem o s
 
 **Tekst akapitu** `sekcje[4].bloki[0]`
 
-Jeśli zdecydujesz się zaproponować arthurozmowy mamie, pierwsze 14 dni będą próbne i bezpłatne. Jeśli po tym czasie nie zechcecie kontynuować rozmów z Arthurem, nie musisz nic robić: bez Twojego potwierdzenia rozmowy się skończą i nic nie zapłacisz.
+Jeśli zdecydujesz się zaproponować arthurozmowy mamie, dwie pierwsze rozmowy będą próbne i bezpłatne, bez wyboru pakietu i bez karty. Na koniec drugiej Arthur zapyta mamę, czy chce rozmawiać dalej. Jeśli nie zechcecie kontynuować, nie musisz nic robić: bez Twojego zamówienia rozmowy się skończą i nic nie zapłacisz.
 
 **Voice aside** `sekcje[4].bloki[1]`
 
@@ -225,13 +225,13 @@ Formalności online są po Twojej stronie. Rozmowy w całości należą do mamy.
 
 **Lid H2** `sekcje[7].lid`
 
-Umowę abonamentową zawierasz z nami Ty, a nie mama. Robisz to przez internet, na czas nieokreślony. Wybierasz pakiet, podajesz numer telefonu mamy i akceptujesz regulamin. Opłata odnawia się co miesiąc, chyba że zdecydujesz inaczej.
+Umowę abonamentową zawierasz z nami Ty, a nie mama. Robisz to przez internet, na czas nieokreślony. Zaczynasz od dwóch bezpłatnych rozmów próbnych, a abonament zamawiasz dopiero wtedy, gdy mama zechce rozmawiać dalej. Opłata odnawia się co miesiąc, chyba że zdecydujesz inaczej.
 
 **Tekst akapitu** `sekcje[7].bloki[0]`
 
-W panelu klienta sprawdzasz płatności, zmieniasz pakiet i rezygnujesz z usługi: klikasz i potwierdzasz. Z mamą Arthur nigdy nie rozmawia o pieniądzach ani formalnościach.
+Wszystko załatwiasz w naszym panelu klienta: sprawdzasz płatności i faktury, zmieniasz pakiet i termin rozmów, a gdy zechcesz, rezygnujesz: klikasz i potwierdzasz. Z mamą Arthur nigdy nie rozmawia o pieniądzach ani formalnościach.
 
-Rezygnacja uruchamia opcję „Pożegnanie”. Mama ma prawo wiedzieć z wyprzedzeniem, że rozmowy się skończą. Dlatego Arthur nie przerwie ich z dnia na dzień. Przez 15 kolejnych dni będzie dzwonił do mamy w jej stałym terminie. W pierwszej z tych rozmów powie jej spokojnie, kiedy rozmowy się skończą, a podczas ostatniej się z nią pożegna. Za „Pożegnanie” płacisz tyle, ile za 15 dni Twojego pakietu, i rozliczamy je z dniami, które już opłaciłaś. W okresie próbnym rozmowy po prostu się kończą.
+Rezygnacja ma 14-dniowy okres wypowiedzenia, bo mama ma prawo wiedzieć z wyprzedzeniem, że rozmowy się skończą. Dlatego Arthur nie przerwie ich z dnia na dzień: przez te dwa tygodnie dzwoni do mamy w jej stałym terminie, w pierwszej rozmowie spokojnie powie jej, kiedy rozmowy się skończą, a w ostatniej się z nią pożegna. Rozliczamy się za rozmowy, nie za dni, więc za opłacone rozmowy, które po końcu wypowiedzenia już się nie odbędą, zwracamy pieniądze.
 
 **Link wewnętrzny** `sekcje[7].bloki[1]`
 
@@ -241,7 +241,7 @@ Jak korzystać → /jak-korzystac
 
 **Nagłówek H2** `sekcje[8].h2`
 
-Trzy pakiety, jedna metoda, a pierwsze 14 dni za darmo.
+Trzy pakiety, jedna metoda, a dwie pierwsze rozmowy za darmo.
 
 **Lid H2** `sekcje[8].lid`
 
@@ -261,7 +261,7 @@ Rozmowa pełna trwa około 30 minut, a rozmowa podtrzymująca około 10 minut.
 
 Na początek proponujemy pakiet optymalny za 299 zł: co tydzień rozmowę pełną i rozmowę podtrzymującą. W każdym pakiecie Arthur rozmawia z mamą według tej samej eksperckiej metody.
 
-Za pierwsze 14 dni nie płacisz. Opłaty zaczynają się dopiero po tym czasie, jeśli potwierdzisz, że chcecie kontynuować rozmowy. Później abonament jest rozliczany co miesiąc, tak długo, jak obie będziecie chciały z niego korzystać.
+Za dwie pierwsze rozmowy, próbne, nie płacisz. Abonament zamawiasz dopiero wtedy, gdy chcecie kontynuować: wybierasz pakiet i podpinasz kartę, a pierwszą opłatę pobierzemy na początku pierwszego pełnego miesiąca, razem z rozmowami z miesiąca niepełnego. Potem abonament jest rozliczany co miesiąc, tak długo, jak obie będziecie chciały z niego korzystać.
 
 Rozmowy idą sezonami po 12 tygodni, każdy z tematem przewodnim. Pierwszy sezon to około 3 miesiące, a potem o następnym decyduje mama. Sezon nie jest okresem umowy: zrezygnować możesz w każdej chwili.
 
@@ -287,7 +287,7 @@ Rozmowy z Arthurem są dla mamy, dlatego nie mogą odbywać się bez jej zgody. 
 
 **Tekst akapitu** `sekcje[9].bloki[0]`
 
-Nie musisz jej niczego sprzedawać. Najprościej poproś ją o opinię: „Mamo, potrzebuję Twojej opinii o czymś nowym”. Powiedz jej wprost, kim jest Arthur: programem opartym na sztucznej inteligencji, który co tydzień, w dniu i o godzinie wybranych przez nią, zadzwoni, żeby porozmawiać z nią o jej sprawach. Możesz zaproponować jej 14 bezpłatnych dni próbnych. Po tym czasie wspólnie ocenicie, czy rozmowy są dla niej wartościowe i czy chcecie je kontynuować.
+Nie musisz jej niczego sprzedawać. Najprościej poproś ją o opinię: „Mamo, potrzebuję Twojej opinii o czymś nowym”. Powiedz jej wprost, kim jest Arthur: programem opartym na sztucznej inteligencji, który co tydzień, w dniu i o godzinie wybranych przez nią, zadzwoni, żeby porozmawiać z nią o jej sprawach. Możesz zaproponować jej dwie bezpłatne rozmowy próbne. Na koniec drugiej Arthur sam zapyta ją, czy chce rozmawiać dalej.
 
 Powiedz jej też, że to, o czym będzie rozmawiać z Arthurem, zostanie między nimi. Nie dostaniesz raportów ani tematów rozmów. Dowiesz się tylko, że rozmowa się nie odbyła, a Arthur da Ci znać wyłącznie wtedy, gdy mama powie mu o nagłym zdarzeniu albo o telefonie od kogoś, kto podaje się za Arthura. Na koniec każdego sezonu Arthur zapyta mamę, czy chce rozmawiać dalej, a jej odpowiedź dostaniesz tylko za jej zgodą.
 

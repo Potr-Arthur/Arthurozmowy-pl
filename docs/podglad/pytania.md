@@ -1,6 +1,6 @@
 # Pytania · /pytania
 
-*Plik: `src/content/strony/pytania.yml` · szablon: podstrona · aktualizacja: 2026-11-23 · autor: Piotr Jaworski*
+*Plik: `src/content/strony/pytania.yml` · szablon: podstrona · aktualizacja: 2026-12-02 · autor: Piotr Jaworski*
 
 ## Metryczka warstwy wyszukiwarki
 
@@ -9,7 +9,7 @@
 - **Obraz do udostępniania:** `/images/og/arthurozmowy-og-mama-portret-usmiech.jpg` · alt: Mama o siwych włosach, w błękitnej jedwabnej bluzce, lekko się uśmiecha, patrząc prosto w obiektyw  `seo.obraz_og`
 - **Dane dla wyszukiwarek:** FAQPage, BreadcrumbList  `seo.schemat`
 - **W wyszukiwarkach:** tak  `seo.indeksuj`
-- **Streszczenie dla AI:** Odpowiedzi na pytania o arthurozmowy: czym są, kim jest Arthur, jak często i jak długo mama z nim rozmawia, czego potrzebuje, czego córka nie dowiaduje się o rozmowach, ile kosztują pakiety, jak działa bezpłatny, 14-dniowy okres próbny i rezygnacja z opcją „Pożegnanie”, czym arthurozmowy różnią się od teleopieki i opaski SOS oraz co może zrobić córka, gdy mama mieszka sama i coraz rzadziej z kimś rozmawia. Każda odpowiedź zaczyna się od zdania, które samo odpowiada na pytanie.  `geo.streszczenie`
+- **Streszczenie dla AI:** Odpowiedzi na pytania o arthurozmowy: czym są, kim jest Arthur, jak często i jak długo mama z nim rozmawia, czego potrzebuje, czego córka nie dowiaduje się o rozmowach, ile kosztują pakiety, jak działają dwie bezpłatne rozmowy próbne i rezygnacja, czym arthurozmowy różnią się od teleopieki i opaski SOS oraz co może zrobić córka, gdy mama mieszka sama i coraz rzadziej z kimś rozmawia. Każda odpowiedź zaczyna się od zdania, które samo odpowiada na pytanie.  `geo.streszczenie`
 
 ## Wejście
 
@@ -95,7 +95,7 @@ Gdy mama nie odbierze, Arthur zadzwoni jeszcze raz po 30 minutach, a jeśli i wt
 
 ### Jak zmienić dzień albo godzinę rozmów z Arthurem?  `baza:jak-zmienic-termin`
 
-Termin rozmów zmieniasz Ty, po rozmowie z mamą: zgłaszasz nowy dzień i godzinę w Biurze Obsługi albo odpowiadając na naszą wiadomość. Zmiana jest bezpłatna, bez limitu i obowiązuje od następnego tygodnia, a Arthur potwierdzi ją mamie. Jeśli mama sama powie Arthurowi, że wolałaby inny termin, Arthur przekaże to Tobie.
+Termin rozmów zmieniasz Ty, po rozmowie z mamą: zgłaszasz nowy dzień i godzinę w panelu klienta, w Biurze Obsługi albo odpowiadając na naszą wiadomość. Zmiana jest bezpłatna, bez limitu i obowiązuje od następnego tygodnia, a Arthur potwierdzi ją mamie. Jeśli mama sama powie Arthurowi, że wolałaby inny termin, Arthur przekaże to Tobie.
 
 **Link wewnętrzny:** Abonament → /jak-korzystac#abonament
 
@@ -155,11 +155,11 @@ Arthurozmowy kosztują 279 zł, 299 zł albo 349 zł miesięcznie, zależnie od 
 
 ### Czy będziemy mogły najpierw wypróbować arthurozmowy?  `baza:miesiac-probny`
 
-Tak, pierwsze 14 dni są za darmo i do niczego nie zobowiązują. Płacisz dopiero po tym czasie, gdy potwierdzisz, że chcecie kontynuować rozmowy. Pierwsze rozmowy to poznawanie się, więc oceńcie je razem pod koniec tych dwóch tygodni, a nie po pierwszym telefonie.
+Tak, dwie pierwsze rozmowy są próbne i bezpłatne, bez wyboru pakietu i bez karty. Odbywają się w terminie mamy, w odstępie tygodnia, a druga dokańcza pierwszą i kończy się pytaniem Arthura, czy mama chce rozmawiać dalej. Abonament zamawiasz dopiero wtedy, gdy chcecie kontynuować, a pierwszą opłatę pobierzemy na początku pierwszego pełnego miesiąca.
 
 ### Jak zrezygnować z arthurozmów?  `baza:jak-zrezygnowac`
 
-Z arthurozmów zrezygnujesz w każdej chwili w panelu klienta: klikasz rezygnację i ją potwierdzasz. Rezygnacja uruchamia opcję „Pożegnanie”: przez 15 dni Arthur przygotuje mamę do końca rozmów i się z nią pożegna. Za „Pożegnanie” płacisz tyle, ile za 15 dni Twojego pakietu, i rozliczamy je z dniami, które już opłaciłaś, a w okresie próbnym rozmowy po prostu się kończą. Przez 3 miesiące od ostatniej rozmowy Arthur zachowuje pamięć spraw mamy, więc jeśli w tym czasie wrócicie, podejmie rozmowy tam, gdzie je przerwał.
+Z arthurozmów zrezygnujesz w każdej chwili w panelu klienta: klikasz rezygnację i ją potwierdzasz. Obowiązuje 14-dniowy okres wypowiedzenia, w którym Arthur dzwoni jak zwykle, przygotowuje mamę do końca rozmów i się z nią żegna. Rozliczamy się za rozmowy, nie za dni, więc za opłacone rozmowy, które po końcu wypowiedzenia już się nie odbędą, zwracamy pieniądze, a w trakcie rozmów próbnych rozmowy po prostu się kończą. Przez 3 miesiące od ostatniej rozmowy Arthur zachowuje pamięć spraw mamy, więc jeśli w tym czasie wrócicie, podejmie rozmowy tam, gdzie je przerwał.
 
 **Link wewnętrzny:** Rezygnacja → /jak-korzystac#rezygnacja
 
@@ -191,7 +191,7 @@ Arthur dzwoni tylko w stałym terminie mamy i nigdy niczego od niej nie chce, a 
 
 ### A co, jeśli mama polubi rozmowy z Arthurem, a jednak Ty z nich zrezygnujesz?  `baza:gdy-mama-polubi-rozmowy`
 
-Arthur nie przerwie rozmów z dnia na dzień, tylko przez 15 dni przygotuje mamę do ich zakończenia i w ostatniej rozmowie się z nią pożegna. Mama ma prawo wiedzieć o zakończeniu rozmów i się do niego przygotować.
+Arthur nie przerwie rozmów z dnia na dzień, tylko przez 14 dni okresu wypowiedzenia przygotuje mamę do ich zakończenia i w ostatniej rozmowie się z nią pożegna. Mama ma prawo wiedzieć o zakończeniu rozmów i się do niego przygotować.
 
 **Link wewnętrzny** `sekcje[4].bloki[1]`
 
