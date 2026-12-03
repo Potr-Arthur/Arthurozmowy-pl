@@ -339,6 +339,7 @@ STRONY = [
     ("strona-glowna", "Jej sprawy (strona główna)", "glowna", "/"),
     ("o-nas", "O nas", "podstrona", "/o-nas"),
     ("jak-dziala-arthur", "Jak działa Arthur", "podstrona", "/jak-dziala-arthur"),
+    ("sezony", "Sezony", "podstrona", "/sezony"),
     ("jak-korzystac", "Jak korzystać", "podstrona", "/jak-korzystac"),
     ("jak-rozmawiac-z-mama", "Jak rozmawiać z mamą", "podstrona", "/jak-rozmawiac-z-mama"),
     ("czego-nie-obiecujemy", "Czego nie obiecujemy", "podstrona", "/czego-nie-obiecujemy"),

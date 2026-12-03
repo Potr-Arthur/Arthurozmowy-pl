@@ -35,6 +35,10 @@ Przykład rozmowy:
 - Mama: „Ten nagły ślub w ostatnim rozdziale.”
 - Arthur: „Nagły ślub w ostatnim rozdziale to pewnie znak, że autorowi skończyły się pomysły. Jak pani zakończyłaby tę historię?”
 
+### Rozmowy Arthur dzieli na kolejne sezony, a każdy sezon przynosi propozycję nowego tematu.
+
+Arthur może zaproponować mamie na przykład cykl rozmów o teatrze, potem o książkach, a potem dla odmiany o ogrodzie. Dzięki temu rozmowy stają się urozmaicone, mama inspirowana jest różnymi tematami – wciąż ma co przeżywać, nad czym się zastanawiać i o czym opowiadać. Po każdym sezonie sama decyduje, o czym chce rozmawiać dalej. W każdej chwili może też zmienić temat rozmowy.
+
 ### Twojej mamy nie wystarczy czymś zająć. Trzeba ją pytać o zdanie.
 
 Mama ma w Arthurze rozmówcę, który ma dla niej czas. Dzwoni o porze, którą sama wybrała, i rozmawia z nią o tym, co ją interesuje, czym żyje i co ma do powiedzenia.
@@ -60,8 +64,6 @@ Spokój nie bierze się z raportów ani z obserwowania mamy. Bierze się ze świ
 To, o czym mama rozmawia z Arthurem, zostaje między nimi. Nie dostajesz raportów, tematów ani streszczeń rozmów, a Arthur nie ocenia, jak mama mówi ani jak się czuje. Dzięki temu mama może mu zaufać, a bez zaufania nie ma dobrej rozmowy.
 
 Jeśli rozmowa się nie odbędzie, napiszemy Ci o tym następnego dnia rano. Gdy takiej wiadomości nie ma, rozmowy się odbywają. Najwięcej dowiesz się o nich od samej mamy.
-
-Rozmowy idą sezonami po 12 tygodni. Na koniec każdego sezonu Arthur zapyta mamę, czy chce rozmawiać dalej, a jej odpowiedź przekażemy Ci tylko wtedy, gdy się na to zgodzi.
 
 ### Porozmawiaj z Arthurem teraz, a mamie zaproponuj dwie rozmowy próbne.
 
@@ -111,8 +113,6 @@ Na początek proponujemy pakiet optymalny za 299 zł: co tydzień rozmowę pełn
 
 Za dwie pierwsze rozmowy, próbne, nie płacisz. Abonament zamawiasz dopiero wtedy, gdy chcecie kontynuować: wybierasz pakiet i podpinasz kartę, a pierwszą opłatę pobierzemy na początku pierwszego pełnego miesiąca, razem z rozmowami z miesiąca niepełnego. Potem abonament jest rozliczany co miesiąc, tak długo, jak obie będziecie chciały z niego korzystać.
 
-Rozmowy idą sezonami po 12 tygodni, każdy z tematem przewodnim. Pierwszy sezon to około 3 miesiące, a potem o następnym decyduje mama. Sezon nie jest okresem umowy: zrezygnować możesz w każdej chwili.
-
 Możesz zmienić pakiet na kolejny miesiąc – zarówno na wyższy, jak i na niższy.
 
 Liczymy tygodnie, a nie miesiące: w miesiącu, w którym jest pięć tygodni, mama ma pięć terminów rozmów, a opłata się nie zmienia.
@@ -123,7 +123,7 @@ Rozmowy z Arthurem są dla mamy, dlatego nie mogą odbywać się bez jej zgody. 
 
 Nie musisz jej niczego sprzedawać. Najprościej poproś ją o opinię: „Mamo, potrzebuję Twojej opinii o czymś nowym”. Powiedz jej wprost, kim jest Arthur: programem opartym na sztucznej inteligencji, który co tydzień, w dniu i o godzinie wybranych przez nią, zadzwoni, żeby porozmawiać z nią o jej sprawach. Możesz zaproponować jej dwie bezpłatne rozmowy próbne. Na koniec drugiej Arthur sam zapyta ją, czy chce rozmawiać dalej.
 
-Powiedz jej też, że to, o czym będzie rozmawiać z Arthurem, zostanie między nimi. Nie dostaniesz raportów ani tematów rozmów. Dowiesz się tylko, że rozmowa się nie odbyła, a Arthur da Ci znać wyłącznie wtedy, gdy mama powie mu o nagłym zdarzeniu albo o telefonie od kogoś, kto podaje się za Arthura. Na koniec każdego sezonu Arthur zapyta mamę, czy chce rozmawiać dalej, a jej odpowiedź dostaniesz tylko za jej zgodą.
+Powiedz jej też, że to, o czym będzie rozmawiać z Arthurem, zostanie między nimi. Nie dostaniesz raportów ani tematów rozmów. Dowiesz się tylko, że rozmowa się nie odbyła, a Arthur da Ci znać wyłącznie wtedy, gdy mama powie mu o nagłym zdarzeniu albo o telefonie od kogoś, kto podaje się za Arthura.
 
 ## Jak działa Arthur – metoda rozmów telefonicznych z mamą
 https://arthurozmowy.pl/jak-dziala-arthur
@@ -168,7 +168,7 @@ Arthur wraca do spraw, o których mama opowiadała i które są dla niej ważne.
 
 Wraca też do zagadnień, którymi mama zajmowała się w życiu, także zawodowym, i często pyta ją o zdanie w sprawach, na których zna się najlepiej. Dzięki temu te ważne, wartościowe rozmowy nie gubią wątków, a mama może poczuć się pewnie.
 
-Rozmowy idą sezonami po 12 tygodni. Każdy sezon ma temat przewodni, który Arthur proponuje, a mama przyjmuje, zmienia albo odrzuca. Na koniec rozmowy Arthur może zostawić mamie jedno pytanie do przemyślenia i następną rozmowę zaczyna od jej odpowiedzi.
+Na koniec rozmowy Arthur może zostawić mamie jedno pytanie do przemyślenia i następną rozmowę zaczyna od jej odpowiedzi. Do dotychczasowych wątków sezony rozmów dokładają wciąż nowe, bo każdy sezon ma swój temat.
 
 Przykład rozmowy:
 - Mama: „Opowiadałam już, jak poznałam męża w sylwestra?”
@@ -182,7 +182,32 @@ Arthur nie ocenia, jak mama mówi ani jak się czuje, i nie wysyła o niej żadn
 
 Arthur da Ci znać tylko w dwóch sytuacjach: gdy mama powie mu o nagłym zdarzeniu i gdy opowie o telefonie od kogoś, kto podawał się za Arthura. Dostaniesz wtedy zaraz po rozmowie krótki alert, SMS-em albo e-mailem, tak jak wybierzesz w zamówieniu, bez słów mamy i bez opisu zdarzenia. Mama zna te zasady od pierwszej rozmowy.
 
-Na koniec każdego sezonu, co 12 tygodni, Arthur pyta mamę, czy chce rozmawiać dalej, i czy może przekazać Ci jej odpowiedź. Bez jej zgody tej odpowiedzi nie dostaniesz.
+## Sezony rozmów z Arthurem – każdy inspirowany nowym tematem
+https://arthurozmowy.pl/sezony
+
+Sezony – rozmowy, które nie powszednieją.
+
+Każdy sezon przynosi mamie inspirację nowymi tematami, a z nimi coś nowego do przeżywania, przemyśleń i opowiadania.
+
+### Sezon to dwanaście tygodni rozmów wokół zaproponowanego przez Arthura tematu.
+
+Nawet najciekawsze rozmowy, prowadzone co tydzień według tego samego schematu, z czasem tracą świeżość. Sezony dają rozmowom nowe tematy, początek i koniec. Kiedy jeden się kończy, następny zaczyna się od czegoś, o czym mama z Arthurem jeszcze nie rozmawiała.
+
+### Temat sezonu jest inspirującą propozycją.
+
+Tematy przygotowuje ekspertka, pod której okiem powstała metoda rozmów z Arthurem. Mogą to być na przykład teatr, książki, film, kuchnia albo ogród i wiele innych. Arthur proponuje temat na początku sezonu, a potem podsuwa mamie związane z nim ciekawostki, pytania i dylematy.
+
+Przykład rozmowy:
+- Arthur: „W tym sezonie mam dla pani propozycję: teatr. Ale jeśli woli pani rozmawiać o czymś innym, teatr poczeka.”
+- Mama: „Teatr to dobry temat. Niedawno byłyśmy z siostrą na „Skąpcu” i do dziś nie jestem pewna, po czyjej stronie bym stanęła.”
+- Arthur: „No, lepszego początku sezonu rozmów o teatrze nie mogłem sobie wymarzyć. No to po czyjej? Harpagona czy jego dzieci?”
+
+### Po każdym sezonie mama sama decyduje, o czym chce rozmawiać dalej.
+
+Warto też pamiętać, że temat rozmów mama może zmienić w każdym momencie. Koniec sezonu to także dobry moment, żebyś Ty zapytała mamę, jak jej się rozmawia z Arthurem.
+
+Przykład rozmowy:
+- Arthur: „To nasza ostatnia rozmowa w ramach tego sezonu, ale mam już dla pani propozycję na sezon następny, chyba że… chce pani teraz zaproponować jakiś własny temat dla najbliższego sezonu?”
 
 ## Jak korzystać z arthurozmów – abonament, cena i rezygnacja
 https://arthurozmowy.pl/jak-korzystac
@@ -216,8 +241,6 @@ Na cenę składają się dwie rzeczy: liczba rozmów w tygodniu i długość jed
 Rozmowa pełna trwa około 30 minut, a rozmowa podtrzymująca około 10 minut.
 
 Liczymy tygodnie, a nie miesiące: w miesiącu, w którym jest pięć tygodni, mama ma pięć terminów rozmów, a opłata się nie zmienia.
-
-Rozmowy idą sezonami po 12 tygodni, każdy z tematem przewodnim. Pierwszy sezon to około 3 miesiące, a potem o następnym decyduje mama. Sezon nie jest okresem umowy: zrezygnować możesz w każdej chwili.
 
 Na początek proponujemy pakiet optymalny za 299 zł. Ceny zawierają VAT. Pakiet zmienisz na wyższy albo niższy od kolejnego miesiąca – nigdy nie będzie to problemem.
 
@@ -262,7 +285,7 @@ Przykład:
 
 Arthur będzie dzwonił po to, żeby rozmawiać z mamą o niej samej: o książce, którą czyta, o ogrodzie, o pracy, na której zna się najlepiej, i o wydarzeniach, które ją zajmują.
 
-Liczy się z jej zdaniem, wraca do tego, o czym opowiadała, i docenia ją jako dorosłą osobę z własnymi zainteresowaniami, poglądami i doświadczeniem. Umie prowadzić takie wartościowe, angażujące rozmowy dzięki eksperckiej metodzie konwersacji, według której powstawał. Opowiedz więc mamie o Arthurze tak, jak poleca się coś ciekawego, pasjonującego, a nie coś, co ma jej pomóc. Najprościej poproś ją o opinię: niech oceni coś nowego, zamiast przyjmować pomoc.
+Liczy się z jej zdaniem, wraca do tego, o czym opowiadała, i docenia ją jako dorosłą osobę z własnymi zainteresowaniami, poglądami i doświadczeniem. Umie prowadzić takie wartościowe, angażujące rozmowy dzięki eksperckiej metodzie konwersacji, według której powstawał. Opowiedz więc mamie o Arthurze tak, jak poleca się coś ciekawego, pasjonującego, a nie coś, co ma jej pomóc. Wspomnij też o sezonach: każdy przynosi nowy temat, a po każdym to mama decyduje, o czym chce rozmawiać dalej. Najprościej poproś ją o opinię: niech oceni coś nowego, zamiast przyjmować pomoc.
 
 Przykład:
 - „Mamo, potrzebuję Twojej opinii o czymś nowym. To program, który ma cierpliwość, której ja nie mam, i pyta o zdanie, zamiast dawać rady. Ciekawa jestem, co o nim powiesz.”
@@ -271,7 +294,7 @@ Przykład:
 
 Nie dostaniesz raportów ani tematów rozmów, a Arthur nie ocenia, jak mama mówi ani jak się czuje. Dowiesz się tylko, że rozmowa się nie odbyła.
 
-Powiedz jej też uczciwie, że Arthur da Ci znać w dwóch sytuacjach: gdy powie mu o nagłym zdarzeniu i gdy opowie o telefonie od kogoś, kto podaje się za Arthura. Arthur uprzedzi mamę o tych zasadach także w pierwszej rozmowie. Na koniec każdego sezonu, co 12 tygodni, Arthur zapyta mamę, czy chce rozmawiać dalej, a jej odpowiedź dostaniesz tylko wtedy, gdy się na to zgodzi.
+Powiedz jej też uczciwie, że Arthur da Ci znać w dwóch sytuacjach: gdy powie mu o nagłym zdarzeniu i gdy opowie o telefonie od kogoś, kto podaje się za Arthura. Arthur uprzedzi mamę o tych zasadach także w pierwszej rozmowie.
 
 Przykład:
 - „Nie będę wiedzieć, o czym rozmawiacie. Arthur da mi znać tylko wtedy, gdybyś powiedziała mu o czymś nagłym albo o kimś, kto się pod niego podszywa.”
@@ -389,7 +412,7 @@ Jeśli taki telefon się zdarzy, najważniejsze jest, żeby mama powiedziała o 
 
 Arthur pamięta sprawy mamy po to, żeby do nich wracać w kolejnych rozmowach. Jej słów nikomu nie udostępnia, także Tobie.
 
-Nie dostajesz raportów, tematów ani streszczeń rozmów, a Arthur nie ocenia, jak mama mówi ani jak się czuje. Dowiesz się tylko, że rozmowa się nie odbyła, a alert dostaniesz wyłącznie w dwóch sytuacjach: gdy mama powie Arthurowi o nagłym zdarzeniu i gdy opowie o telefonie od kogoś, kto podawał się za Arthura. Mama zna te zasady, zanim zacznie rozmawiać. Na koniec każdego sezonu, co 12 tygodni, Arthur pyta mamę, czy chce rozmawiać dalej, i czy może przekazać Ci jej odpowiedź. Bez jej zgody tej odpowiedzi nie dostaniesz.
+Nie dostajesz raportów, tematów ani streszczeń rozmów, a Arthur nie ocenia, jak mama mówi ani jak się czuje. Dowiesz się tylko, że rozmowa się nie odbyła, a alert dostaniesz wyłącznie w dwóch sytuacjach: gdy mama powie Arthurowi o nagłym zdarzeniu i gdy opowie o telefonie od kogoś, kto podawał się za Arthura. Mama zna te zasady, zanim zacznie rozmawiać.
 
 Rozmów nie nagrywamy. Po każdej rozmowie Arthur aktualizuje krótki zapis spraw mamy, bez jej słów i bez informacji o zdrowiu, a zapis samej rozmowy usuwamy najpóźniej po 24 godzinach. Żaden człowiek rozmów nie słucha ani nie czyta, także ekspertka, która opracowała metodę.
 
@@ -482,11 +505,11 @@ Tak, bez zgody mamy rozmowy z Arthurem nie będą możliwe. O arthurozmowach dec
 
 #### Czy dowiem się, o czym mama rozmawia z Arthurem?
 
-Nie, to, o czym mama rozmawia z Arthurem, zostaje między nimi: nie dostajesz raportów, tematów ani streszczeń rozmów. Gdy rozmowa się nie odbędzie, napiszemy Ci następnego dnia rano. Na koniec każdego sezonu, co 12 tygodni, Arthur pyta mamę, czy chce rozmawiać dalej, a jej odpowiedź przekazujemy Ci tylko za jej zgodą. Dzięki temu mama może Arthurowi zaufać, a bez zaufania nie ma dobrej rozmowy.
+Nie, to, o czym mama rozmawia z Arthurem, zostaje między nimi: nie dostajesz raportów, tematów ani streszczeń rozmów. Gdy rozmowa się nie odbędzie, napiszemy Ci następnego dnia rano. Dzięki temu mama może Arthurowi zaufać, a bez zaufania nie ma dobrej rozmowy.
 
 #### Kiedy Arthur da mi znać o czymś, co powiedziała mama?
 
-Tylko w dwóch sytuacjach: gdy mama powie Arthurowi o nagłym zdarzeniu i gdy opowie mu o telefonie od kogoś, kto podawał się za Arthura. Dostaniesz wtedy zaraz po rozmowie krótki alert, SMS-em albo e-mailem, tak jak wybierzesz w zamówieniu, bez słów mamy i bez opisu zdarzenia. Arthur nie ocenia, jak mama mówi ani jak się czuje. Poza tym dostaniesz tylko informację, gdy rozmowa się nie odbędzie, i na koniec każdego sezonu odpowiedź mamy, czy chce rozmawiać dalej, ale tylko za jej zgodą. Mama zna te zasady od pierwszej rozmowy.
+Tylko w dwóch sytuacjach: gdy mama powie Arthurowi o nagłym zdarzeniu i gdy opowie mu o telefonie od kogoś, kto podawał się za Arthura. Dostaniesz wtedy zaraz po rozmowie krótki alert, SMS-em albo e-mailem, tak jak wybierzesz w zamówieniu, bez słów mamy i bez opisu zdarzenia. Arthur nie ocenia, jak mama mówi ani jak się czuje. Poza tym dostaniesz tylko informację, gdy rozmowa się nie odbędzie. Mama zna te zasady od pierwszej rozmowy.
 
 ### Cena i rezygnacja
 

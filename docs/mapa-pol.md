@@ -8,15 +8,16 @@
 |---|---|---|---|---|---|
 | 0 | Wejście | #jej-sprawy | tak | tak | Tekst akapitu, Voice aside, Przycisk CTA (Porozmawiaj z Arthurem) |
 | 1 | Jak działa Arthur | #jak-dziala-arthur | tak | tak | Tekst akapitu, Lista, Karta cytatu, Link wewnętrzny |
-| 2 | Czemu służą arthurozmowy? | #czemu-sluza-arthurozmowy | tak | tak | Tekst akapitu, Voice aside |
-| 3 | Dostępność | #dostepnosc | — | tak | Tekst akapitu |
-| 4 | Spokój | #spokoj | tak | tak | Tekst akapitu, Link wewnętrzny |
-| 5 | Porozmawiaj z Arthurem | #porozmawiaj-z-arthurem | — | tak | Tekst akapitu, Voice aside, Przycisk CTA (Porozmawiaj z Arthurem) |
-| 6 | Czego nie obiecujemy | #czego-nie-obiecujemy | — | tak | Tekst akapitu, Link wewnętrzny |
-| 7 | Bezpieczeństwo | #bezpieczenstwo | — | tak | Tekst akapitu, Voice aside, Link wewnętrzny |
-| 8 | Jak korzystać | #jak-korzystac | — | tak | Tekst akapitu, Link wewnętrzny |
-| 9 | Cena | #cena | — | tak | Karty ceny, Tekst akapitu, Przycisk CTA (Umów mamie próbne arthurozmowy) |
-| 10 | Jak rozmawiać z mamą | #jak-rozmawiac-z-mama | — | tak | Tekst akapitu, Link wewnętrzny, Przycisk CTA (Umów mamie próbne arthurozmowy) |
+| 2 | Sezony | #sezony | — | tak | Link wewnętrzny |
+| 3 | Czemu służą arthurozmowy? | #czemu-sluza-arthurozmowy | tak | tak | Tekst akapitu, Voice aside |
+| 4 | Dostępność | #dostepnosc | — | tak | Tekst akapitu |
+| 5 | Spokój | #spokoj | tak | tak | Tekst akapitu, Link wewnętrzny |
+| 6 | Porozmawiaj z Arthurem | #porozmawiaj-z-arthurem | — | tak | Tekst akapitu, Voice aside, Przycisk CTA (Porozmawiaj z Arthurem) |
+| 7 | Czego nie obiecujemy | #czego-nie-obiecujemy | — | tak | Tekst akapitu, Link wewnętrzny |
+| 8 | Bezpieczeństwo | #bezpieczenstwo | — | tak | Tekst akapitu, Voice aside, Link wewnętrzny |
+| 9 | Jak korzystać | #jak-korzystac | — | tak | Tekst akapitu, Link wewnętrzny |
+| 10 | Cena | #cena | — | tak | Karty ceny, Tekst akapitu, Przycisk CTA (Umów mamie próbne arthurozmowy) |
+| 11 | Jak rozmawiać z mamą | #jak-rozmawiac-z-mama | — | tak | Tekst akapitu, Link wewnętrzny, Przycisk CTA (Umów mamie próbne arthurozmowy) |
 
 ## O nas · `/o-nas` · `src/content/strony/o-nas.yml`
 
@@ -34,9 +35,18 @@
 | 0 | Wejście | — | tak | tak | Tekst akapitu, Voice aside, Tekst akapitu, Przycisk CTA (Porozmawiaj z Arthurem) |
 | 1 | Stały termin | #staly-termin | — | tak | Tekst akapitu, Voice aside |
 | 2 | Zasady rozmowy | #zasady-rozmowy | — | — | Zasady (H3) |
-| 3 | Ciągłość rozmów | #ciaglosc-rozmow | tak | tak | Tekst akapitu, Karta cytatu |
+| 3 | Ciągłość rozmów | #ciaglosc-rozmow | tak | tak | Tekst akapitu, Karta cytatu, Link wewnętrzny |
 | 4 | Poufność | #poufnosc | — | tak | Tekst akapitu, Link wewnętrzny |
 | 5 | (poza spisem) | #najczestsze-pytania | — | — | Najczęstsze pytania (akordeon), Przycisk CTA (Porozmawiaj z Arthurem) |
+
+## Sezony · `/sezony` · `src/content/strony/sezony.yml`
+
+| Nr | Rozdział (spis treści) | Kotwica | Zdjęcie | Lid | Bloki w kolejności |
+|---|---|---|---|---|---|
+| 0 | Wejście | — | tak | tak | — |
+| 1 | Czym są sezony | #czym-sa-sezony | — | tak | — |
+| 2 | Tematy sezonów | #tematy-sezonow | tak | tak | Karta cytatu |
+| 3 | Po sezonie | #po-sezonie | — | tak | Karta cytatu |
 
 ## Jak korzystać · `/jak-korzystac` · `src/content/strony/jak-korzystac.yml`
 

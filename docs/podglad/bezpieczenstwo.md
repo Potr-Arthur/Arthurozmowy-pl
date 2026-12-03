@@ -91,7 +91,7 @@ Arthur pamięta sprawy mamy po to, żeby do nich wracać w kolejnych rozmowach. 
 
 **Tekst akapitu** `sekcje[1].bloki[0]`
 
-Nie dostajesz raportów, tematów ani streszczeń rozmów, a Arthur nie ocenia, jak mama mówi ani jak się czuje. Dowiesz się tylko, że rozmowa się nie odbyła, a alert dostaniesz wyłącznie w dwóch sytuacjach: gdy mama powie Arthurowi o nagłym zdarzeniu i gdy opowie o telefonie od kogoś, kto podawał się za Arthura. Mama zna te zasady, zanim zacznie rozmawiać. Na koniec każdego sezonu, co 12 tygodni, Arthur pyta mamę, czy chce rozmawiać dalej, i czy może przekazać Ci jej odpowiedź. Bez jej zgody tej odpowiedzi nie dostaniesz.
+Nie dostajesz raportów, tematów ani streszczeń rozmów, a Arthur nie ocenia, jak mama mówi ani jak się czuje. Dowiesz się tylko, że rozmowa się nie odbyła, a alert dostaniesz wyłącznie w dwóch sytuacjach: gdy mama powie Arthurowi o nagłym zdarzeniu i gdy opowie o telefonie od kogoś, kto podawał się za Arthura. Mama zna te zasady, zanim zacznie rozmawiać.
 
 Rozmów nie nagrywamy. Po każdej rozmowie Arthur aktualizuje krótki zapis spraw mamy, bez jej słów i bez informacji o zdrowiu, a zapis samej rozmowy usuwamy najpóźniej po 24 godzinach. Żaden człowiek rozmów nie słucha ani nie czyta, także ekspertka, która opracowała metodę.
 
