@@ -63,8 +63,11 @@ sekcje:
     kotwica: jak-dziala-arthur
   - h2: Rozmowy Arthur dzieli na kolejne sezony, a każdy sezon przynosi propozycję nowego tematu.
     zdjecie: null
-    lid: Arthur może zaproponować mamie na przykład cykl rozmów o teatrze, potem o książkach, a potem dla odmiany o ogrodzie. Dzięki temu rozmowy stają się urozmaicone, mama inspirowana jest różnymi tematami – wciąż ma co przeżywać, nad czym się zastanawiać i o czym opowiadać. Po każdym sezonie sama decyduje, o czym chce rozmawiać dalej. W każdej chwili może też zmienić temat rozmowy.
+    lid: Arthur może zaproponować mamie na przykład cykl rozmów o teatrze, potem o książkach, a potem dla odmiany o ogrodzie.
     bloki:
+      - typ: tekst
+        tekst: |-
+          Dzięki temu rozmowy stają się urozmaicone, mama inspirowana jest różnymi tematami – wciąż ma co przeżywać, nad czym się zastanawiać i o czym opowiadać. Po każdym sezonie sama decyduje, o czym chce rozmawiać dalej. W każdej chwili może też zmienić temat rozmowy.
       - typ: link
         tekst: Sezony
         adres: /sezony

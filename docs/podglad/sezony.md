@@ -23,7 +23,7 @@
 
 Sezony – rozmowy, które nie powszednieją.
 
-**Lid H1** `wejscie.lid`
+**Voice aside** `wejscie.bloki[0]`
 
 Każdy sezon przynosi mamie inspirację nowymi tematami, a z nimi coś nowego do przeżywania, przemyśleń i opowiadania.
 
@@ -35,7 +35,11 @@ Sezon to dwanaście tygodni rozmów wokół zaproponowanego przez Arthura tematu
 
 **Lid H2** `sekcje[0].lid`
 
-Nawet najciekawsze rozmowy, prowadzone co tydzień według tego samego schematu, z czasem tracą świeżość. Sezony dają rozmowom nowe tematy, początek i koniec. Kiedy jeden się kończy, następny zaczyna się od czegoś, o czym mama z Arthurem jeszcze nie rozmawiała.
+Nawet najciekawsze rozmowy, prowadzone co tydzień według tego samego schematu, z czasem tracą świeżość.
+
+**Tekst akapitu** `sekcje[0].bloki[0]`
+
+Sezony dają rozmowom nowe tematy, początek i koniec. Kiedy jeden się kończy, następny zaczyna się od czegoś, o czym mama z Arthurem jeszcze nie rozmawiała.
 
 ## 2. Tematy sezonów · #tematy-sezonow · ton t1
 
@@ -49,9 +53,13 @@ Temat sezonu jest inspirującą propozycją.
 
 **Lid H2** `sekcje[1].lid`
 
-Tematy przygotowuje ekspertka, pod której okiem powstała metoda rozmów z Arthurem. Mogą to być na przykład teatr, książki, film, kuchnia albo ogród i wiele innych. Arthur proponuje temat na początku sezonu, a potem podsuwa mamie związane z nim ciekawostki, pytania i dylematy.
+Tematy sezonów przygotowuje ekspertka, pod której okiem powstała metoda rozmów z Arthurem.
 
-**Karta cytatu** `sekcje[1].bloki[0]`
+**Tekst akapitu** `sekcje[1].bloki[0]`
+
+Mogą to być na przykład teatr, książki, film, kuchnia albo ogród i wiele innych. Arthur proponuje temat na początku sezonu, a potem podsuwa mamie związane z nim ciekawostki, pytania i dylematy.
+
+**Karta cytatu** `sekcje[1].bloki[1]`
 
 *Przykład rozmowy*
 
@@ -67,9 +75,13 @@ Po każdym sezonie mama sama decyduje, o czym chce rozmawiać dalej.
 
 **Lid H2** `sekcje[2].lid`
 
+Treści sezonu nie są nigdy obligatoryjne. Rozmowy z Arthurem są mamy i dla mamy, dlatego zawsze decyduje sama.
+
+**Tekst akapitu** `sekcje[2].bloki[0]`
+
 Warto też pamiętać, że temat rozmów mama może zmienić w każdym momencie. Koniec sezonu to także dobry moment, żebyś Ty zapytała mamę, jak jej się rozmawia z Arthurem.
 
-**Karta cytatu** `sekcje[2].bloki[0]`
+**Karta cytatu** `sekcje[2].bloki[1]`
 
 *Przykład rozmowy*
 

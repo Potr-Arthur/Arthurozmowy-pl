@@ -93,9 +93,13 @@ Rozmowy Arthur dzieli na kolejne sezony, a każdy sezon przynosi propozycję now
 
 **Lid H2** `sekcje[1].lid`
 
-Arthur może zaproponować mamie na przykład cykl rozmów o teatrze, potem o książkach, a potem dla odmiany o ogrodzie. Dzięki temu rozmowy stają się urozmaicone, mama inspirowana jest różnymi tematami – wciąż ma co przeżywać, nad czym się zastanawiać i o czym opowiadać. Po każdym sezonie sama decyduje, o czym chce rozmawiać dalej. W każdej chwili może też zmienić temat rozmowy.
+Arthur może zaproponować mamie na przykład cykl rozmów o teatrze, potem o książkach, a potem dla odmiany o ogrodzie.
 
-**Link wewnętrzny** `sekcje[1].bloki[0]`
+**Tekst akapitu** `sekcje[1].bloki[0]`
+
+Dzięki temu rozmowy stają się urozmaicone, mama inspirowana jest różnymi tematami – wciąż ma co przeżywać, nad czym się zastanawiać i o czym opowiadać. Po każdym sezonie sama decyduje, o czym chce rozmawiać dalej. W każdej chwili może też zmienić temat rozmowy.
+
+**Link wewnętrzny** `sekcje[1].bloki[1]`
 
 Sezony → /sezony
 

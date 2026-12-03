@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|
 | 0 | Wejście | #jej-sprawy | tak | tak | Tekst akapitu, Voice aside, Przycisk CTA (Porozmawiaj z Arthurem) |
 | 1 | Jak działa Arthur | #jak-dziala-arthur | tak | tak | Tekst akapitu, Lista, Karta cytatu, Link wewnętrzny |
-| 2 | Sezony | #sezony | — | tak | Link wewnętrzny |
+| 2 | Sezony | #sezony | — | tak | Tekst akapitu, Link wewnętrzny |
 | 3 | Czemu służą arthurozmowy? | #czemu-sluza-arthurozmowy | tak | tak | Tekst akapitu, Voice aside |
 | 4 | Dostępność | #dostepnosc | — | tak | Tekst akapitu |
 | 5 | Spokój | #spokoj | tak | tak | Tekst akapitu, Link wewnętrzny |
@@ -43,10 +43,10 @@
 
 | Nr | Rozdział (spis treści) | Kotwica | Zdjęcie | Lid | Bloki w kolejności |
 |---|---|---|---|---|---|
-| 0 | Wejście | — | tak | tak | — |
-| 1 | Czym są sezony | #czym-sa-sezony | — | tak | — |
-| 2 | Tematy sezonów | #tematy-sezonow | tak | tak | Karta cytatu |
-| 3 | Po sezonie | #po-sezonie | — | tak | Karta cytatu |
+| 0 | Wejście | — | tak | — | Voice aside |
+| 1 | Czym są sezony | #czym-sa-sezony | — | tak | Tekst akapitu |
+| 2 | Tematy sezonów | #tematy-sezonow | tak | tak | Tekst akapitu, Karta cytatu |
+| 3 | Po sezonie | #po-sezonie | — | tak | Tekst akapitu, Karta cytatu |
 
 ## Jak korzystać · `/jak-korzystac` · `src/content/strony/jak-korzystac.yml`
 
