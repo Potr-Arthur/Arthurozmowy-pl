@@ -4,8 +4,8 @@ strona:
 wejscie:
   h1: Sezony – rozmowy, które nie powszednieją.
   zdjecie:
-    plik: /images/arthurozmowy-sezony-wejscie-1x1.webp
-    alt: Mama o siwych włosach siedzi przy stole z książką i z uśmiechem opowiada coś przez telefon
+    plik: /images/strony/arthurozmowy-sezony-wejscie-1x1.webp
+    alt: Mama o siwych włosach, w białej koszuli, trzyma paletę z farbami i w skupieniu przygląda się szkicom
     widoczne: true
   lid: ''
   bloki:
@@ -15,10 +15,7 @@ wejscie:
   kotwica: ''
 sekcje:
   - h2: Sezon to dwanaście tygodni rozmów wokół zaproponowanego przez Arthura tematu.
-    zdjecie:
-      plik: /images/arthurozmowy-sezony-teatr-4x3.webp
-      alt: ''
-      widoczne: true
+    zdjecie: null
     lid: Nawet najciekawsze rozmowy, prowadzone co tydzień według tego samego schematu, z czasem tracą świeżość.
     bloki:
       - typ: tekst
@@ -29,8 +26,8 @@ sekcje:
   - h2: Temat sezonu jest inspirującą propozycją.
     zdjecie:
       plik: /images/strony/arthurozmowy-sezony-teatr-4x3.webp
-      alt: Mama o siwych włosach trzyma w dłoniach program teatralny i z zaciekawieniem go czyta
-      widoczne: false
+      alt: Mama o siwych włosach, w zielonej bluzce, trzyma pod ręką książki i z zaciekawieniem patrzy w bok
+      widoczne: true
     lid: Tematy sezonów przygotowuje ekspertka, pod której okiem powstała metoda rozmów z Arthurem.
     bloki:
       - typ: tekst

@@ -15,9 +15,9 @@
 
 **Nazwa strony:** SEZONY  `strona.nazwa`
 
-**Plik graficzny:** `/images/strony/arthurozmowy-sezony-wejscie-1x1.webp` *(ukryte)*  `wejscie.zdjecie`
+**Plik graficzny:** `/images/strony/arthurozmowy-sezony-wejscie-1x1.webp`  `wejscie.zdjecie`
 
-**Alt:** Mama o siwych włosach siedzi przy stole z książką i z uśmiechem opowiada coś przez telefon  `wejscie.zdjecie.alt`
+**Alt:** Mama o siwych włosach, w białej koszuli, trzyma paletę z farbami i w skupieniu przygląda się szkicom  `wejscie.zdjecie.alt`
 
 **Nagłówek H1** `wejscie.h1`
 
@@ -47,9 +47,9 @@ Sezony dają rozmowom nowe tematy, początek i koniec. Kiedy jeden się kończy,
 
 Temat sezonu jest inspirującą propozycją.
 
-**Plik graficzny:** `/images/strony/arthurozmowy-sezony-teatr-4x3.webp` *(ukryte)*  `sekcje[1].zdjecie`
+**Plik graficzny:** `/images/strony/arthurozmowy-sezony-teatr-4x3.webp`  `sekcje[1].zdjecie`
 
-**Alt:** Mama o siwych włosach trzyma w dłoniach program teatralny i z zaciekawieniem go czyta  `sekcje[1].zdjecie.alt`
+**Alt:** Mama o siwych włosach, w zielonej bluzce, trzyma pod ręką książki i z zaciekawieniem patrzy w bok  `sekcje[1].zdjecie.alt`
 
 **Lid H2** `sekcje[1].lid`
 
