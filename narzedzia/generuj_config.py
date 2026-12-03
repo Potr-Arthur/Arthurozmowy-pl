@@ -78,8 +78,8 @@ def img(name, label, folder, hint=None):
     if hint: f["hint"] = hint
     return f
 
-# Układ zablokowany (D2): rozdziałów i bloków nie da się dodać, usunąć ani przestawić.
-ZABLOKOWANY = {"allow_add": False, "allow_remove": False, "allow_reorder": False}
+# Od 3.12.2026 układ jest swobodny na każdej stronie: rozdziały i moduły można dodać, usunąć i przestawić.
+# Pusty moduł albo pusty rozdział nie pokazuje się na stronie i nie zatrzymuje publikacji.
 
 ZAKAZANE = ("Słowa zakazane: senior, aktywny senior, podopieczny, osoba w wieku senioralnym, złota jesień, "
             "jesień życia, srebrna gospodarka, aktywizacja, monitoring, kontrola, nadzór, opiekun, kompleksowy, "
@@ -135,9 +135,10 @@ def adres_z_listy(name="adres", label="Dokąd prowadzi", hint=None):
 
 # ---------------------------------------------------------------- wspólne pola stron
 
-def kotwica(readonly=True):
+def kotwica(readonly=False):
     f = s("kotwica", "Kotwica (adres rozdziału po #)",
-          hint="Małe litery, bez polskich znaków, słowa łączone łącznikiem.",
+          hint=("Małe litery, bez polskich znaków, słowa łączone łącznikiem, np. tematy-sezonow. "
+                "Bez kotwicy rozdział nie trafi do menu „Na stronie”. Zmiana kotwicy psuje linki do rozdziału."),
           pattern=["^[a-z0-9-]*$", "Tylko a–z, cyfry i łącznik"])
     if readonly:
         f["readonly"] = True
@@ -152,7 +153,7 @@ def ton():
                hint="Sąsiednie rozdziały nie mają tego samego tonu.")
 
 def alt():
-    return s("alt", "Tekst alternatywny (alt)", required=True, maxlength=125, hint=(
+    return s("alt", "Tekst alternatywny (alt)", maxlength=125, hint=(
         "Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków. "
         "Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka."))
 
@@ -181,11 +182,11 @@ def faq_rel(min_=None, max_=None, label="Pytania z listy"):
 # ---------------------------------------------------------------- bloki (jeden typ = jeden moduł makiety)
 
 B_TEKST = obj("tekst", "Tekst akapitu", summary="Tekst akapitu: {{fields.tekst}}", fields=[
-    md("tekst", "Tekst", required=True, hint=("Akapity oddzielaj pustą linią. Znaczniki: {firma} (dane firmy), {email}, {telefon}, {godziny}. "
+    md("tekst", "Tekst", hint=("Akapity oddzielaj pustą linią. Znaczniki: {firma} (dane firmy), {email}, {telefon}, {godziny}. "
                                + ZAKAZANE)),
 ])
 B_GLOS = obj("glos", "Voice aside", summary="Voice aside: {{fields.tekst}}", fields=[
-    md("tekst", "Tekst", required=True, hint="Jedna myśl, 1–3 zdania. Kursywa w kolorze rdzy na piasku. Znaczniki jak w tekście akapitu."),
+    md("tekst", "Tekst", hint="Jedna myśl, 1–3 zdania. Kursywa w kolorze rdzy na piasku. Znaczniki jak w tekście akapitu."),
 ])
 B_LISTA = obj("lista", "Lista", summary="Lista: {{fields.naglowek}}", fields=[
     s("naglowek", "Zdanie nad listą"),
@@ -194,7 +195,7 @@ B_LISTA = obj("lista", "Lista", summary="Lista: {{fields.naglowek}}", fields=[
 ])
 B_ZASADY = obj("zasady", "Zasady (nagłówek H3, lid H3, tekst)", summary="Zasady", fields=[
     lst("zasady", "Zasady", summary="{{fields.naglowek}}", label_singular="Zasada", fields=[
-        s("naglowek", "Zasada (nagłówek H3)", required=True, hint="Bez numeru, szablon go dopisuje."),
+        s("naglowek", "Zasada (nagłówek H3)", hint="Bez numeru, szablon go dopisuje."),
         t("lid", "Lid H3"),
         t("tekst", "Tekst akapitu"),
     ]),
@@ -202,11 +203,12 @@ B_ZASADY = obj("zasady", "Zasady (nagłówek H3, lid H3, tekst)", summary="Zasad
 B_CYTAT = obj("cytat", "Karta cytatu", summary="Karta cytatu: {{fields.etykieta}}", hint=(
     "Przykładowy dialog mamy z Arthurem zawsze ma etykietę „Przykład rozmowy”, bo jest wymyślony. "
     "Nigdy fragment prawdziwej rozmowy z mamą."), fields=[
-    s("etykieta", "Etykieta nad kartą", hint="Np. „Przykład rozmowy” albo „Przykład”. Może zostać pusta."),
+    s("etykieta", "Etykieta nad kartą", default="Przykład rozmowy",
+      hint="Dialog z Arthurem zawsze z etykietą „Przykład rozmowy”. Przy cytacie córki może być „Przykład” albo pusta."),
     t("wstep", "Zdanie wstępu w karcie"),
     lst("repliki", "Kwestie", summary="{{fields.kto}}: {{fields.kwestia}}", label_singular="Kwestia", fields=[
         s("kto", "Kto mówi", hint="Mama, Arthur albo Ty. Puste pole = sam cytat."),
-        t("kwestia", "Kwestia", required=True, hint="Bez cudzysłowu, szablon go dodaje."),
+        t("kwestia", "Kwestia", hint="Bez cudzysłowu, szablon go dodaje."),
     ]),
     b("widoczny", "Pokaż kartę", True),
 ])
@@ -230,9 +232,9 @@ B_WEZWANIE = obj("wezwanie", "Przycisk CTA", summary="Przycisk CTA: {{fields.rod
 B_PYTANIA = obj("pytania", "Karty pytań (strona Pytania)", summary="Karty pytań", fields=[
     faq_rel(label="Pytania z listy, w kolejności"),
 ])
-B_FAQ = obj("faq", "Najczęstsze pytania (akordeon z 3 pytaniami)", summary="Najczęstsze pytania", hint=(
-    "Pod akordeonem szablon dodaje link „Wszystkie pytania” do strony Pytania."), fields=[
-    faq_rel(3, 3, label="Trzy pytania z listy"),
+B_FAQ = obj("faq", "Akordeon FAQ (najczęstsze pytania)", summary="Akordeon FAQ", hint=(
+    "Zwykle trzy pytania z listy. Pod akordeonem szablon dodaje link „Wszystkie pytania” do strony Pytania."), fields=[
+    faq_rel(max_=3, label="Pytania z listy (zwykle trzy)"),
 ])
 
 BLOKI = [B_TEKST, B_GLOS, B_LISTA, B_ZASADY, B_CYTAT, B_CENNIK, B_LINK, B_WEZWANIE, B_PYTANIA, B_FAQ]
@@ -241,9 +243,8 @@ BLOKI_KAMPANII = [x for x in BLOKI if x["name"] != "pytania"]
 def bloki(wolny=False, typy=None):
     f = {"label": "Bloki, w kolejności wyświetlania", "name": "bloki", "widget": "list", "required": False,
          "collapsed": True, "typeKey": "typ", "types": typy or BLOKI, "label_singular": "Blok",
-         "hint": "Jeden blok = jeden moduł makiety." + (" Przeciągnij, aby zmienić kolejność." if wolny else "")}
-    if not wolny:
-        f.update(ZABLOKOWANY)
+         "hint": ("Jeden blok = jeden moduł makiety. Moduły dodajesz, usuwasz i przeciągasz, aby zmienić kolejność. "
+                 "Pusty moduł nie pokazuje się na stronie.")}
     return f
 
 SCHEMATY = ["Organization", "WebSite", "WebPage", "Service", "Offer", "FAQPage", "HowTo",
@@ -283,24 +284,22 @@ def wejscie_pola(szablon, wolny=False):
     ]
     if szablon == "blad":
         pola.append(obj("przycisk_powrotu", "Przycisk powrotu", fields=[s("tekst", "Tekst"), adres_z_listy()]))
-    pola += [bloki(wolny, BLOKI_KAMPANII if wolny else None), etykieta(), kotwica(readonly=not wolny)]
+    pola += [bloki(wolny, BLOKI_KAMPANII if wolny else None), etykieta(), kotwica()]
     return pola
 
 def sekcje_pola(wolny=False):
     pola = [
-        t("h2", "Nagłówek H2", required=True, pattern=["^[^\\n]+$", "Bez Entera"],
+        t("h2", "Nagłówek H2", pattern=["^[^\\n]*$", "Bez Entera"],
           hint="Jedno pełne zdanie, które samo odpowiada na pytanie rozdziału (cytowalne przez AI). Bez Entera. " + ZAKAZANE),
         zdjecie("Zdjęcie rozdziału", "Zdjęcie w rozdziale: poziome 4:3 (1200 × 900)."),
         lid("Lid H2 (kursywa pod nagłówkiem)"),
         bloki(wolny, BLOKI_KAMPANII if wolny else None),
-        etykieta(), ton(), kotwica(readonly=not wolny),
+        etykieta(), ton(), kotwica(),
     ]
     f = lst("sekcje", "Rozdziały strony", summary="{{fields.etykieta}} · {{fields.h2}}", fields=pola,
             label_singular="Rozdział", thumbnail="zdjecie.plik",
-            hint=("Kolejność rozdziałów = kolejność na stronie. Przeciągnij, aby zmienić." if wolny
-                  else "Układ rozdziałów zmienia paczka z WITRYNY; tu zmieniasz ich treść."))
-    if not wolny:
-        f.update(ZABLOKOWANY)
+            hint=("Kolejność rozdziałów = kolejność na stronie. Rozdziały dodajesz, usuwasz i przeciągasz. "
+                  "Pusty rozdział nie pokazuje się na stronie."))
     return f
 
 # ---------------------------------------------------------------- strony z menu

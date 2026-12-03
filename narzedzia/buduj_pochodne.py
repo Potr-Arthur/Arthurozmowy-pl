@@ -296,7 +296,7 @@ for n, d in strony.items():
         graf.append({"@type": "HowTo", "name": d["wejscie"]["h1"], "description": czysty(d["wejscie"].get("lid")),
                      "inLanguage": ust["marka"]["jezyk"],
                      "step": [{"@type": "HowToStep", "position": k + 1, "name": s["h2"],
-                               "text": tekst_rozdzialu(s), "url": DOM + d["seo"]["adres"] + "#" + s["kotwica"]}
+                               "text": tekst_rozdzialu(s), "url": DOM + d["seo"]["adres"] + ("#" + s["kotwica"] if s.get("kotwica") else "")}
                               for k, s in enumerate(kroki)]})
     if "BreadcrumbList" in sch: graf.append(okruszki(d))
     (out_j / f"{n}.json").write_text(json.dumps({"@context": "https://schema.org", "@graph": graf},
