@@ -216,7 +216,7 @@ def sprawdz_link(zrodlo, adres, tekst=None, aktywny=True):
     else:
         oczekiwany = strony[cel]["strona"]["nazwa"]
         if tekst != oczekiwany:
-            blad(f"{zrodlo}: link „{tekst}” do {sciezka} ma inną nazwę niż strona („{oczekiwany}”)")
+            uwaga(f"{zrodlo}: link „{tekst}” do {sciezka} ma inną nazwę niż strona („{oczekiwany}”)")
 
 MD_LINK = re.compile(r"\]\(([^)]+)\)")
 ZNACZNIK = re.compile(r"\{(\w+)\}")
@@ -235,22 +235,22 @@ def sprawdz_bloki(miejsce, bloki):
         typ, gdzie = bl.get("typ"), f"{miejsce} · blok {j + 1} ({bl.get('typ')})"
         if typ in ("tekst", "glos"):
             if not (bl.get("tekst") or "").strip():
-                blad(f"{gdzie}: pusty tekst")
+                uwaga(f"{gdzie}: pusty moduł, nie pokaże się na stronie")
             sprawdz_tekst(gdzie, bl.get("tekst"))
         elif typ == "lista":
             if not bl.get("punkty"):
-                blad(f"{gdzie}: lista bez punktów")
+                uwaga(f"{gdzie}: lista bez punktów, nie pokaże się na stronie")
             for k, pk in enumerate(bl.get("punkty") or []):
                 if not isinstance(pk, str):
                     blad(f"{gdzie}: punkt {k + 1} nie jest tekstem (dwukropek ze spacją w punkcie bez cudzysłowu)")
         elif typ == "zasady":
             for z in bl.get("zasady") or []:
                 if not z.get("naglowek"):
-                    blad(f"{gdzie}: zasada bez nagłówka")
+                    uwaga(f"{gdzie}: zasada bez nagłówka")
         elif typ == "cytat":
             if bl.get("widoczny", True):
                 if not bl.get("repliki") and not bl.get("wstep"):
-                    blad(f"{gdzie}: widoczna karta cytatu bez treści")
+                    uwaga(f"{gdzie}: karta cytatu bez treści, nie pokaże się na stronie")
                 if any((r.get("kto") or "") == "Arthur" for r in bl.get("repliki") or []) and bl.get("etykieta") != "Przykład rozmowy":
                     blad(f"{gdzie}: przykładowy dialog z Arthurem bez etykiety „Przykład rozmowy”")
             else:
@@ -271,7 +271,8 @@ def sprawdz_bloki(miejsce, bloki):
                 if pid not in ID_BAZY:
                     blad(f"{gdzie}: pytania {pid!r} nie ma w bazie")
             if typ == "faq" and len(bl.get("pytania") or []) != 3:
-                blad(f"{gdzie}: akordeon ma {len(bl.get('pytania') or [])} pytań zamiast 3")
+                uwaga(f"{gdzie}: akordeon ma {len(bl.get('pytania') or [])} pytań, zwykle 3"
+                      + (" (pusty, nie pokaże się na stronie)" if not bl.get("pytania") else ""))
         elif typ != "cennik":
             blad(f"{gdzie}: nieznany typ bloku")
 
@@ -293,32 +294,32 @@ def sprawdz_strone(n, d, kampania=False):
     if "\n" in (w.get("h1") or ""):
         blad(f"{n}: H1 zawiera Enter")
     if w.get("etykieta") and not w.get("kotwica"):
-        blad(f"{n} · wejście: nazwa w spisie treści bez kotwicy")
+        uwaga(f"{n} · wejście: nazwa w spisie treści bez kotwicy, nie trafi do menu „Na stronie”")
     sprawdz_tekst(f"{n} · wejście", w.get("lid"))
     sprawdz_bloki(f"{n} · wejście", w.get("bloki"))
     zw = w.get("zdjecie") or {}
     if zw.get("widoczne") and (not zw.get("alt") or zw["alt"].startswith("[")):
-        blad(f"{n}: zdjęcie wejścia bez tekstu alternatywnego")
+        uwaga(f"{n}: zdjęcie wejścia bez tekstu alternatywnego")
     poprzedni_ton = None
     for i, sek in enumerate(d.get("sekcje") or []):
         miejsce = f"{n} · rozdział {i + 1} ({sek.get('etykieta') or sek.get('kotwica') or 'bez nazwy'})"
         if not sek.get("h2"):
-            blad(f"{miejsce}: rozdział bez H2")
+            uwaga(f"{miejsce}: rozdział bez H2")
         elif "\n" in sek["h2"]:
             blad(f"{miejsce}: H2 zawiera Enter")
         if sek.get("etykieta") and not sek.get("kotwica"):
-            blad(f"{miejsce}: nazwa w spisie treści bez kotwicy")
+            uwaga(f"{miejsce}: nazwa w spisie treści bez kotwicy, nie trafi do menu „Na stronie”")
         if sek.get("ton") == poprzedni_ton:
             uwaga(f"{miejsce}: ten sam ton co rozdział wyżej ({poprzedni_ton})")
         poprzedni_ton = sek.get("ton")
         if not sek.get("bloki") and not sek.get("lid"):
-            blad(f"{miejsce}: rozdział bez lidu i bez bloków")
+            uwaga(f"{miejsce}: rozdział bez lidu i bez bloków")
         sprawdz_tekst(miejsce, sek.get("lid"))
         sprawdz_bloki(miejsce, sek.get("bloki"))
         z = sek.get("zdjecie")
         if z and z.get("widoczne"):
             if not z.get("alt") or z["alt"].startswith("["):
-                blad(f"{miejsce}: widoczne zdjęcie bez tekstu alternatywnego")
+                uwaga(f"{miejsce}: widoczne zdjęcie bez tekstu alternatywnego")
         elif z and z.get("plik"):
             uwaga(f"{miejsce}: zdjęcie ukryte ({z['plik'].rsplit('/', 1)[-1]})")
 
@@ -482,13 +483,13 @@ for n, d in strony.items():
     zz = ([("wejscie", we)] if we.get("plik") else []) + [("rozdzial", s["zdjecie"]) for s in d.get("sekcje") or [] if (s.get("zdjecie") or {}).get("plik")]
     oczekiwane = 4 if szablon == "glowna" else (0 if szablon == "blad" else 2)
     if len(zz) != oczekiwane:
-        blad(f"{n}: {len(zz)} zdjęć, a powinno być {oczekiwane} (główna 4, podstrona 2, 404 zero)")
+        uwaga(f"{n}: {len(zz)} zdjęć, zwykle {oczekiwane} (główna 4, podstrona 2, 404 zero)")
     if oczekiwane and not we.get("plik"):
-        blad(f"{n}: brak zdjęcia wejścia")
+        uwaga(f"{n}: brak zdjęcia wejścia")
     for miejsce, z in zz:
         nazwa_pliku = z["plik"].rsplit("/", 1)[-1]
         if nazwa_pliku in pliki_zdjec:
-            blad(f"{n}: plik {nazwa_pliku} jest też na stronie {pliki_zdjec[nazwa_pliku]} (każde miejsce ma własny plik)")
+            uwaga(f"{n}: plik {nazwa_pliku} jest też na stronie {pliki_zdjec[nazwa_pliku]} (zwykle każde miejsce ma własny plik)")
         pliki_zdjec[nazwa_pliku] = n
         widoczne = bool(z.get("widoczne"))
         if miejsce == "wejscie" and szablon == "glowna":

@@ -31,29 +31,29 @@ const zdjecie = z
   })
   .nullish();
 
-const blokTekst = z.object({ typ: z.literal('tekst'), tekst: z.string() });
-const blokGlos = z.object({ typ: z.literal('glos'), tekst: z.string() });
+const blokTekst = z.object({ typ: z.literal('tekst'), tekst: z.string().nullish() });
+const blokGlos = z.object({ typ: z.literal('glos'), tekst: z.string().nullish() });
 const blokLista = z.object({
   typ: z.literal('lista'),
   naglowek: z.string().nullish(),
   numerowana: tak(false),
-  punkty: z.array(z.string()),
+  punkty: lista(z.string().nullish()),
 });
 const blokZasady = z.object({
   typ: z.literal('zasady'),
-  zasady: z.array(z.object({ naglowek: z.string(), lid: z.string().nullish(), tekst: z.string().nullish() })),
+  zasady: lista(z.object({ naglowek: z.string().nullish(), lid: z.string().nullish(), tekst: z.string().nullish() })),
 });
 const blokCytat = z.object({
   typ: z.literal('cytat'),
   widoczny: tak(true),
   etykieta: z.string().nullish(),
   wstep: z.string().nullish(),
-  repliki: lista(z.object({ kto: z.string().nullish(), kwestia: z.string() })),
+  repliki: lista(z.object({ kto: z.string().nullish(), kwestia: z.string().nullish() })),
 });
 const blokCennik = z.object({ typ: z.literal('cennik') });
 const blokLink = z.object({
   typ: z.literal('link'),
-  tekst: z.string(),
+  tekst: z.string().nullish(),
   adres: z.string().nullish(),
   aktywny: tak(true),
 });
@@ -63,13 +63,27 @@ const blokWezwanie = z.object({
   objasnienie: tak(false),
 });
 const blokPytania = z.object({ typ: z.literal('pytania'), pytania: z.array(z.string()) });
-const blokFaq = z.object({ typ: z.literal('faq'), pytania: z.array(z.string()).length(3) });
+const blokFaq = z.object({ typ: z.literal('faq'), pytania: lista(z.string()) });
 
+// Pusty moduł (bez tekstu, bez punktów, bez kwestii) nie trafia na stronę: redaktor może go zostawić w panelu.
+const pelny = (s?: string | null) => !!(s && s.trim());
+const bezPustych = (b: any) => {
+  if (b.typ === 'lista') b.punkty = b.punkty.filter(pelny);
+  if (b.typ === 'zasady') b.zasady = b.zasady.filter((x: any) => pelny(x.naglowek) || pelny(x.lid) || pelny(x.tekst));
+  if (b.typ === 'cytat') b.repliki = b.repliki.filter((r: any) => pelny(r.kwestia));
+  return b;
+};
+const pusty = (b: any) =>
+  ((b.typ === 'tekst' || b.typ === 'glos' || b.typ === 'link') && !pelny(b.tekst)) ||
+  (b.typ === 'lista' && b.punkty.length === 0) ||
+  (b.typ === 'zasady' && b.zasady.length === 0) ||
+  (b.typ === 'cytat' && b.repliki.length === 0 && !pelny(b.wstep)) ||
+  ((b.typ === 'faq' || b.typ === 'pytania') && b.pytania.length === 0);
 const bloki = lista(
   z.discriminatedUnion('typ', [
     blokTekst, blokGlos, blokLista, blokZasady, blokCytat, blokCennik, blokLink, blokWezwanie, blokPytania, blokFaq,
   ]),
-);
+).transform((l) => l.map(bezPustych).filter((b) => !pusty(b)));
 
 const sekcja = z.object({
   kotwica: z.string().regex(/^[a-z0-9-]*$/).nullish(),
@@ -80,6 +94,10 @@ const sekcja = z.object({
   lid: z.string().nullish(),
   bloki,
 });
+
+// Pusty rozdział (bez H2, lidu, widocznego zdjęcia i modułów) nie pokazuje się na stronie.
+const niePusty = (s: any) =>
+  pelny(s.h2) || pelny(s.lid) || s.bloki.length > 0 || !!(s.zdjecie && s.zdjecie.widoczne !== false && s.zdjecie.plik);
 
 const wejscie = z.object({
   kotwica: z.string().nullish(),
@@ -107,7 +125,7 @@ const strony = defineCollection({
     }),
     geo: z.object({ streszczenie: z.string().nullish() }).nullish(),
     wejscie,
-    sekcje: lista(sekcja),
+    sekcje: lista(sekcja).transform((l) => l.filter(niePusty)),
   }),
 });
 
@@ -131,7 +149,7 @@ const kampanie = defineCollection({
       zaktualizowano: z.coerce.date().nullish(),
     }),
     wejscie,
-    sekcje: lista(sekcja),
+    sekcje: lista(sekcja).transform((l) => l.filter(niePusty)),
   }),
 });
 
