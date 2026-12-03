@@ -8,7 +8,11 @@ wejscie:
     alt: Mama o siwych włosach, w białej koszuli, trzyma paletę z farbami i w skupieniu przygląda się szkicom
     widoczne: true
   lid: Każdy sezon przynosi mamie inspirację nowymi tematami, a z nimi coś nowego do przeżywania, przemyśleń i opowiadania. Dzięki inwencji Arthura w życiu mamy pojawiają się też tematy, nad którymi wcześniej nigdy się nie zastanawiała.
-  bloki: []
+  bloki:
+    - typ: glos
+      tekst: ''
+    - typ: faq
+      pytania: []
   etykieta: ''
   kotwica: ''
 sekcje:
@@ -60,6 +64,15 @@ sekcje:
     etykieta: Po sezonie
     ton: t2
     kotwica: po-sezonie
+  - h2: ''
+    zdjecie: null
+    lid: ''
+    bloki:
+      - typ: tekst
+        tekst: ''
+    etykieta: ''
+    ton: t1
+    kotwica: ''
 seo:
   tytul: Sezony rozmów z Arthurem – każdy inspirowany nowym tematem
   opis: Rozmowy Arthur dzieli na sezony. Każdy przynosi mamie nowy temat do przeżywania, przemyślenia i opowiadania, a po każdym mama decyduje, o czym rozmawiać dalej.
