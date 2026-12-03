@@ -153,7 +153,7 @@ sekcje:
 
   # Rozdział bez etykiety: nie wchodzi do spisu „Na tej stronie”.
   - kotwica: najczestsze-pytania
-    ton: t1
+    ton: t2
     h2: Najczęstsze pytania
     bloki:
       - typ: faq

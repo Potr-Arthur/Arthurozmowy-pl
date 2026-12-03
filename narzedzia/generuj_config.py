@@ -564,8 +564,9 @@ config = {
     "app_title": "Redakcja arthurozmowy",
     "logo": {"src": "/images/marka/arthur-ikona-192.png"},
     # Adres witryny = adres, pod którym stoi panel (dziś adres tymczasowy, po starcie arthurozmowy.pl).
-    "media_folder": "public/images",
-    "public_folder": "/images",
+    # Zasoby: plik wgrany w bibliotece trafia do folderu zdjęć stron (logo i obrazy do udostępniania mają własne foldery w swoich polach).
+    "media_folder": "public/images/strony",
+    "public_folder": "/images/strony",
     # Wbudowany podgląd pokazuje surowe pola, a nie wygląd strony; podglądem jest wersja zbudowana przez Netlify.
     "editor": {"preview": False},
     "slug": {"encoding": "ascii", "clean_accents": True},

@@ -3,28 +3,29 @@
 ## Budowa witryny (WITRYNA)
 
 - **Astro 5**: strony buduje `src/components/Strona.astro` z plików w `src/content/`, wygląd jest w `src/styles/witryna.css`. Szablony są w modelu blokowym makiety V2: jeden typ bloku to jeden komponent w `src/components/bloki/`.
-- **Netlify** buduje poleceniem z `netlify.toml`: sprawdzenie treści (błąd zatrzymuje publikację), pliki pochodne (JSON-LD, `llms.txt`, mapa strony), Astro. Podgląd wersji roboczej z panelu buduje się także przy błędzie, a wynik sprawdzenia pokazuje na stronie `/sprawdzenie` i w plakietce na każdej stronie podglądu.
+- **Netlify** buduje poleceniem z `netlify.toml`: konfiguracja panelu, sprawdzenie treści (błąd zatrzymuje publikację), pliki pochodne (JSON-LD, `llms.txt`, mapa strony), Astro. Podgląd wersji roboczej z panelu buduje się także przy błędzie, a wynik sprawdzenia pokazuje na stronie `/sprawdzenie` i w plakietce na każdej stronie podglądu.
 - **Adres tymczasowy:** każda strona ma `noindex`, nagłówek `X-Robots-Tag` i `robots.txt` blokujący roboty. Przy starcie na arthurozmowy.pl: zmienna `PUBLIKACJA=tak` na Netlify (włącza docelowy `narzedzia/robots-docelowy.txt` i indeksowanie) i usunięcie bloku `X-Robots-Tag` z `netlify.toml`.
 - **Formularze** (okienka „Porozmawiaj z Arthurem” i „Napisz do nas”) są nieaktywne do oceny skutków dla ochrony danych (Z6). `/regulamin-uslugi`, `/prywatnosc`, `/regulamin-strony` i `/pliki-cookie` pokazują pełne teksty z `src/prawne/` (kopie dokumentów projektu `claude/Regulamin_uslugi_v1.md`, `claude/Polityka_prywatnosci_v1.md`, `claude/Regulamin_strony_v1.md` i `claude/Pliki_cookie_v1.md`, zmieniane razem z nimi).
 - **Czcionki** (Bona Nova i IBM Plex Sans) pobiera Astro przy budowaniu i serwuje z naszego serwera (`experimental.fonts` w `astro.config.mjs`, komponent `<Font>` w `src/layouts/Uklad.astro`). Strona nie łączy się z Google Fonts. Nowe narzędzie, które łączy się z serwerem innej firmy, wymaga opisu na stronie Pliki cookie i w Polityce prywatności.
 - **Okienko zgód na pliki cookie** (`src/components/Zgody.astro`, własne, decyzja z 19.11.2026): pokazuje się przy pierwszej wizycie i po przycisku „Ustawienia plików cookie” w stopce. Trzy kategorie: niezbędne, statystyki (GA4), reklamy (Google Ads i Meta). Skrypt w `<head>` ustawia Consent Mode v2 na „brak zgody”, zanim ruszy GTM, a wybór z okienka zapisuje w przeglądarce na rok (`src/lib/zgody.ts`). Teksty są w panelu, w Elementach wspólnych. GTM i licznik bez cookies ładują się tylko na produkcji, gdy ich pola w Pomiarze nie są puste.
 - **Redakcja `/admin`** (Sveltia CMS 0.259.0): układ paneli opisuje dokument projektu `claude/CMS_panele_redakcji_v1.md`. Zapis tworzy wersję roboczą (pull request z podglądem Netlify), a „Opublikuj” wysyła ją na witrynę. Logowanie osobistym tokenem GitHub (fine-grained, tylko to repozytorium; Contents i Pull requests: read and write, Commit statuses: read).
-- **Budowanie kontrolne** na GitHubie (`.github/workflows/podglad.yml`) odkłada log i zbudowaną stronę na gałąź `podglad-wynik`.
+- **Budowanie kontrolne** na GitHubie (`.github/workflows/podglad.yml`) robi to samo co Netlify i odkłada log i zbudowaną stronę na gałąź `podglad-wynik`.
 
-Treści w tym repozytorium są w stanie z 22.11.2026 (makieta V2, stały termin rozmów o dowolnej porze, pakiety liczone tygodniami, poufność rozmów bez raportów i dwa alerty dla córki). Wszystkie teksty witryny są rozpisane na pliki stron i na pola, które redaktor zmienia w Sveltia CMS. Strony, ich rozdziały i nazwy pokazuje dokument projektu `claude/Mapa_witryny_v1.md`, a moduły makiety i zadania dla szablonów `claude/Przekazanie_WITRYNA.md`.
+Treści w tym repozytorium są w stanie z 3.12.2026 (makieta V2, stały termin rozmów o dowolnej porze, pakiety liczone tygodniami, poufność rozmów bez raportów i dwa alerty dla córki, strona Sezony, swobodny układ modułów w panelu). Repozytorium jest jedynym źródłem kodu i treści witryny; w projekcie nie ma jego kopii. Wszystkie teksty witryny są rozpisane na pliki stron i na pola, które redaktor zmienia w Sveltia CMS. Strony, ich rozdziały i nazwy pokazuje dokument projektu `claude/Mapa_witryny_v1.md`, a moduły makiety i zadania dla szablonów `claude/Przekazanie_WITRYNA.md`.
 
 ## Co jest w repozytorium (część treści)
 
 ```
 src/content/
-  strony/                 10 plików, po jednym na stronę (treść, SEO, GEO, zdjęcia, bloki)
-    strona-glowna.yml (Arthurozmowy – rozmowy z Arthurem)  o-nas.yml  jak-dziala-arthur.yml  jak-korzystac.yml
-    jak-rozmawiac-z-mama.yml  czego-nie-obiecujemy.yml  pytania.yml  kontakt.yml  404.yml
+  strony/                 11 plików, po jednym na stronę (treść, SEO, GEO, zdjęcia, bloki)
+    strona-glowna.yml (Arthurozmowy – rozmowy z Arthurem)  o-nas.yml  jak-dziala-arthur.yml  sezony.yml
+    jak-korzystac.yml  jak-rozmawiac-z-mama.yml  czego-nie-obiecujemy.yml  bezpieczenstwo.yml  pytania.yml
+    kontakt.yml  404.yml
   kampanie/               strony kampanii pod reklamy, poza menu, mapą strony i llms.txt (dodaje je redaktor)
   pytania/baza.yml        24 pytania i odpowiedzi, jedno źródło dla strony Pytania i akordeonów
   ustawienia/witryna.yml  belka górna, kolejność stron, przyciski CTA, dwa okienka, pakiety, dane firmy, stopka, okienko zgód, pomiar
 src/content.config.ts     schemat kolekcji Astro 5
-public/images/strony/     20 zdjęć stron (21 plików: wejście strony głównej ma dwa kadry)
+public/images/strony/     22 zdjęcia stron (23 pliki: wejście strony głównej ma dwa kadry)
 public/images/og/         3 obrazy do udostępniania (JPG 1200 × 630)
 public/images/marka/      logo (SVG i PNG) i ikony 192 i 512 px do manifestu
 public/admin/config.yml   konfiguracja Sveltia, generowana skryptem
@@ -42,7 +43,7 @@ Najprościej zacząć od `docs/podglad/`: tam widać każdą stronę tak, jak j�
 
 ## Model treści (makieta V2)
 
-Strona to **wejście** i **rozdziały**. Wejście i każdy rozdział mają nagłówek, zdjęcie, lid i listę **bloków** w kolejności wyświetlania. Jeden typ bloku to jeden moduł makiety, więc szablon potrzebuje jednego komponentu na typ.
+Strona to **wejście** i **rozdziały**. Wejście i każdy rozdział mają nagłówek, zdjęcie, lid i listę **bloków** w kolejności wyświetlania. Jeden typ bloku to jeden moduł makiety, więc szablon potrzebuje jednego komponentu na typ. Pusty blok i pusty rozdział nie pokazują się na stronie (filtr w `src/content.config.ts`).
 
 | Pole | Moduł makiety | Uwagi |
 |---|---|---|
@@ -50,8 +51,8 @@ Strona to **wejście** i **rozdziały**. Wejście i każdy rozdział mają nagł
 | `wejscie.h1`, `sekcje[].h2` | Nagłówek H1, Nagłówek H2 | jeden H1 na stronę; H2 to pełne zdanie |
 | `wejscie.zdjecie`, `sekcje[].zdjecie` | Plik graficzny HERO, H1, H2 | `plik`, `plik_telefon` (tylko wejście strony głównej), `alt`, `widoczne` |
 | `wejscie.lid`, `sekcje[].lid` | Lid H1, Lid H2 | jeden akapit kursywą |
-| `sekcje[].kotwica`, `etykieta` | rozdział w menu („Na stronie …”) | puste `etykieta` = rozdziału nie ma w menu |
-| `sekcje[].ton` | tło rozdziału | t1–t5, jak dotąd |
+| `sekcje[].kotwica`, `etykieta` | rozdział w menu („Na stronie …”) | puste `etykieta` albo `kotwica` = rozdziału nie ma w menu |
+| `sekcje[].ton` | tło rozdziału | t1–t5; sąsiednie rozdziały mają różne tony |
 
 | Typ bloku (`typ`) | Moduł makiety | Pola |
 |---|---|---|
@@ -64,14 +65,14 @@ Strona to **wejście** i **rozdziały**. Wejście i każdy rozdział mają nagł
 | `link` | Link wewnętrzny (tekst, nie przycisk; przed nazwą `nawigacja.wiecej`) | `tekst`, `adres`, `aktywny` |
 | `wezwanie` | Przycisk CTA | `rodzaj`: `glowne`, `zakupowe` albo `napisz`; `objasnienie` (zdanie pod przyciskiem) |
 | `pytania` | Karta pytania | `pytania[]` z bazy; tylko strona Pytania, karty stale rozwinięte |
-| `faq` | FAQ (akordeon) | dokładnie 3 `pytania[]` z bazy; pod akordeonem link „Wszystkie pytania” (bez „Więcej:”) → /pytania |
+| `faq` | FAQ (akordeon) | do 3 `pytania[]` z bazy (zwykle 3); pod akordeonem link „Wszystkie pytania” (bez „Więcej:”) → /pytania |
 
 W tekstach działają znaczniki `{firma}`, `{email}`, `{telefon}` i `{godziny}` (dane z Ustawień → Dane firmy), pogrubienie `**…**` i linki `[tekst](/adres)`.
 
 ## Nawigacja i nazwy
 
 - **Jeden temat, jedna nazwa, jedno miejsce.** Nazwa strony stoi tylko w pliku strony (`strona.nazwa`, w panelu „Nazwa strony”); menu, stopka i lista stron w panelu biorą ją stamtąd, a `nawigacja.strony` w Ustawieniach daje tylko kolejność. Linki wewnętrzne i rozdziały strony głównej nazywają stronę tak samo. Rozdział nazwany jak strona stoi tylko na stronie głównej i prowadzi do tej strony. Skrypt sprawdzający pilnuje tej zasady.
-- **Strony (9):** Arthurozmowy – rozmowy z Arthurem (strona główna, adres `/`; do 19.11.2026 „Jej sprawy”), O nas, Jak działa Arthur, Jak korzystać, Jak rozmawiać z mamą, Czego nie obiecujemy, Bezpieczeństwo, Pytania, Kontakt. Stare adresy `/jak-to-dziala`, `/jak-skorzystac`, `/regulamin` i adres `/jej-sprawy` mają przekierowania 301 w `netlify.toml`.
+- **Strony (10):** Arthurozmowy – rozmowy z Arthurem (strona główna, adres `/`; do 19.11.2026 „Jej sprawy”), O nas, Jak działa Arthur, Sezony, Jak korzystać, Jak rozmawiać z mamą, Czego nie obiecujemy, Bezpieczeństwo, Pytania, Kontakt. Stare adresy `/jak-to-dziala`, `/jak-skorzystac`, `/regulamin` i adres `/jej-sprawy` mają przekierowania 301 w `netlify.toml`.
 - **Belka górna:** logo, przycisk „Menu”, linki „Cena” (`/#cena`) i „Kontakt”, przycisk „Zamów online” (zamówienie) i „Panel klienta”. Menu to jedna lista: strony jako główny poziom, a rozdziały pod stroną oglądaną albo wskazaną.
 - **Stopka:** trzy przyciski CTA, lista stron, zdanie o plikach cookie, dane firmy z adresem e-mail, cztery linki prawne i przycisk „Ustawienia plików cookie”.
 - **Trzy przyciski CTA** stoją raz, w Ustawieniach: „Porozmawiaj z Arthurem” (okienko z formularzem rozmowy), „Umów mamie próbne arthurozmowy” (zamówienie) i „Napisz do nas” (okienko z formularzem kontaktu). Oba okienka włączamy po ocenie skutków dla ochrony danych (Z6).
@@ -80,12 +81,12 @@ W tekstach działają znaczniki `{firma}`, `{email}`, `{telefon}` i `{godziny}` 
 
 | Panel w CMS | Plik | Co redaktor zmienia |
 |---|---|---|
-| Strony | `src/content/strony/*.yml` | wejście strony i treść rozdziałów, SEO, streszczenie dla AI; układ rozdziałów i bloków jest zablokowany |
+| Strony | `src/content/strony/*.yml` | wejście, rozdziały i bloki (treść i układ), SEO, streszczenie dla AI; adres, dane strukturalne i „Pokazuj w wyszukiwarkach” są zablokowane |
 | Strony kampanii | `src/content/kampanie/*.yml` | strony pod reklamy: dodaje je, układa z tych samych bloków i usuwa |
 | Pytania i odpowiedzi | `src/content/pytania/baza.yml` | treść pytań, odpowiedzi i linków pod nimi |
 | Elementy wspólne | `src/content/ustawienia/witryna.yml` | pakiety i ceny, przyciski CTA, okienka, belka, kolejność stron, dane firmy, stopka, okienko zgód, pomiar, marka |
 
-Na stronach z menu redaktor zmienia treść rozdziałów i bloków, ukrywa zdjęcie albo kartę cytatu i wybiera pytania do akordeonu; układ zmienia paczka z WITRYNY. Adresy linków wybiera z listy stron i rozdziałów, którą `generuj_config.py` buduje z plików treści. Zmiana ceny w Elementach wspólnych zmienia karty ceny na obu stronach, dane strukturalne i `llms.txt`. Zapis w panelu usuwa z pliku komentarze YAML i układa pola w kolejności panelu.
+Na każdej stronie redaktor zmienia treść, dodaje, usuwa i przestawia rozdziały i bloki (decyzja D2 z 3.12.2026), ukrywa zdjęcie albo kartę cytatu i wybiera pytania do akordeonu. Karty pytań są tylko na stronie Pytania. Adresy linków wybiera z listy stron i rozdziałów, którą `generuj_config.py` buduje z plików treści. Zmiana ceny w Elementach wspólnych zmienia karty ceny na obu stronach, dane strukturalne i `llms.txt`. Zapis w panelu usuwa z pliku komentarze YAML i układa pola w kolejności panelu.
 
 ## SEO i GEO
 
@@ -100,12 +101,13 @@ Na stronach z menu redaktor zmienia treść rozdziałów i bloków, ukrywa zdję
 
 Jedyna lista zdjęć to `docs/lista-grafik.md` (generowana z plików stron) i jej odpowiednik w Notion.
 
-- **Zasada:** strona główna ma 4 zdjęcia (wejście i 3 w rozdziałach), każda podstrona 2 (wejście i 1 w rozdziale), strona 404 żadnego. Razem 20 zdjęć.
+- **Zasada:** strona główna ma 4 zdjęcia (wejście i 3 w rozdziałach), każda podstrona 2 (wejście i 1 w rozdziale), strona 404 żadnego. Razem 22 zdjęcia.
+- **Gdzie trafia plik:** zdjęcie wgrane w panelu, w polu zdjęcia albo w Zasobach, trafia do `public/images/strony/`.
 - **Nazwy plików:** `arthurozmowy-{strona}-{treść}-{format}.webp` w `public/images/strony/`. Wejście strony głównej: `-21x9` i osobny kadr `-4x3` na telefon. Wejście podstrony: `-1x1` (1200 × 1200). Zdjęcie w rozdziale: `-4x3` (1200 × 900). Nowa treść zdjęcia dostaje nową nazwę.
 - **Alt:** to, co naprawdę widać, słowami strony („mama”, „córka”, „rozmowa”). Jedno zdanie, 50–125 znaków. Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka.
 - **Obróbka zdjęć:** każde zdjęcie przechodzi przez jeden prompt „Xiaomi – Huawei Style” z Księgi (rozdz. 17): retusz jak w kampanii premium, bez odmładzania.
 - **Zdjęcie `arthurozmowy-o-nas-eksperci-4x3.webp`** to zdjęcie robocze z modelami w roli ekspertów. Stoi tylko na stronie roboczej, z oznaczeniem „[zdjęcie przykładowe]” w tekście alternatywnym, obok przykładowych danych ekspertki. Nawias kwadratowy blokuje wyjście strony O nas na arthurozmowy.pl.
-- Skrypt sprawdzający zgłasza błąd przy złej liczbie zdjęć, braku pliku, złym formacie w nazwie albo złych proporcjach pliku.
+- Skrypt sprawdzający zgłasza błąd przy braku pliku widocznego zdjęcia, złym formacie w nazwie albo złych proporcjach pliku. Inna liczba zdjęć na stronie, brak zdjęcia wejścia i ten sam plik w dwóch miejscach tylko ostrzegają.
 
 ## Karta cytatu
 
@@ -127,9 +129,11 @@ python3 narzedzia/sprawdz_tresci.py
 python3 narzedzia/buduj_pochodne.py
 ```
 
-`generuj_config.py` tworzy `public/admin/config.yml`; model treści zmieniasz w skrypcie i w `src/content.config.ts`, nie w pliku wynikowym. `sprawdz_tresci.py` sprawdza, czy każde pole treści ma pole w CMS, długości tytułów i opisów, nagłówki, kotwice i linki, bloki, akordeony, słowa zakazane (z wyjątkiem „seniora” w cudzysłowie na O nas), pisownię „Arthur” i „arthurozmowy”, znaczniki, zgodność definicji i cen, zasadę „jeden temat, jedna nazwa”, zdjęcia, a na końcu wypisuje zaślepki. Z opcją `--podglad` zapisuje też stronę `public/sprawdzenie.html` i plakietkę dla podglądu wersji roboczej i nie zatrzymuje budowania. Sprawdza również strony kampanii (adres, słowa zakazane, bloki, zdjęcia). `buduj_pochodne.py` tworzy podglądy stron, mapę pól, JSON-LD, listę grafik, oba pliki dla AI i mapę strony.
+`generuj_config.py` tworzy `public/admin/config.yml` (uruchamia się też przy każdym budowaniu, więc listy adresów w panelu są zawsze aktualne); model treści zmieniasz w skrypcie i w `src/content.config.ts`, nie w pliku wynikowym. `sprawdz_tresci.py` sprawdza, czy każde pole treści ma pole w CMS, długości tytułów i opisów, nagłówki, kotwice i linki, bloki, akordeony, słowa zakazane (z wyjątkiem „seniora” w cudzysłowie na O nas), pisownię „Arthur” i „arthurozmowy”, znaczniki, zgodność definicji i cen, zasadę „jeden temat, jedna nazwa”, zdjęcia, a na końcu wypisuje zaślepki. Z opcją `--podglad` zapisuje też stronę `public/sprawdzenie.html` i plakietkę dla podglądu wersji roboczej i nie zatrzymuje budowania. Sprawdza również strony kampanii (adres, słowa zakazane, bloki, zdjęcia). `buduj_pochodne.py` tworzy podglądy stron, mapę pól, JSON-LD, listę grafik, oba pliki dla AI i mapę strony.
 
-Stan na 22.11.2026: zero błędów, 2 zaślepki (dane ekspertki na stronie O nas), 5 uwag (dwa rozdziały „Najczęstsze pytania” w tym samym tonie co rozdział wyżej, jeden tytuł o znak za długi, dwa rozdziały o tej samej nazwie na kilku stronach przy tym samym temacie).
+Publikację zatrzymują: słowa zakazane, „Artur” bez „h”, linki do nieistniejących stron i kotwic, brak pliku widocznego zdjęcia, dialog z Arthurem bez etykiety „Przykład rozmowy” i błędy techniczne (nieznany typ bloku, rozjazd panelu i plików treści, nawigacji i stron). Pozostałe zasady tylko ostrzegają.
+
+Stan na 3.12.2026: zero błędów, 2 zaślepki (dane ekspertki na stronie O nas), 2 uwagi (rozdziały „Cena” i „Porozmawiaj z Arthurem” na kilku stronach przy tym samym temacie).
 
 ## Zaślepki, które blokują publikację
 

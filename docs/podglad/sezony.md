@@ -5,7 +5,7 @@
 ## Metryczka warstwy wyszukiwarki
 
 - **Tytuł strony (58 zn.):** Sezony rozmów z Arthurem – każdy inspirowany nowym tematem  `seo.tytul`
-- **Opis w wynikach (159 zn.):** Rozmowy Arthur dzieli na sezony. Każdy przynosi mamie nowy temat do przeżywania, przemyślenia i opowiadania, a po każdym mama decyduje, o czym rozmawiać dalej.  `seo.opis`
+- **Opis w wynikach (155 zn.):** Rozmowy Arthur dzieli na sezony. Każdy przynosi mamie nowy temat do przeżywania, przemyślenia i opowiadania, a potem mama decyduje, o czym rozmawiać dalej.  `seo.opis`
 - **Obraz do udostępniania:** `/images/og/arthurozmowy-og-glowna.jpg` · alt: Mama o siwych włosach z uśmiechem opowiada coś przez telefon  `seo.obraz_og`
 - **Dane dla wyszukiwarek:** WebPage, BreadcrumbList  `seo.schemat`
 - **W wyszukiwarkach:** tak  `seo.indeksuj`

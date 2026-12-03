@@ -17,8 +17,8 @@ publish_mode: preview
 app_title: Redakcja arthurozmowy
 logo:
   src: /images/marka/arthur-ikona-192.png
-media_folder: public/images
-public_folder: /images
+media_folder: public/images/strony
+public_folder: /images/strony
 editor:
   preview: false
 slug:

@@ -154,7 +154,7 @@ Arthur da Ci znać tylko w dwóch sytuacjach: gdy mama powie mu o nagłym zdarze
 
 Czego nie obiecujemy → /czego-nie-obiecujemy
 
-## 5. (poza spisem treści) · #najczestsze-pytania · ton t1
+## 5. (poza spisem treści) · #najczestsze-pytania · ton t2
 
 **Nagłówek H2** `sekcje[4].h2`
 

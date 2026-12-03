@@ -111,7 +111,7 @@ Przez 3 miesiące od ostatniej rozmowy Arthur zachowuje pamięć spraw mamy. Je�
 
 Porozmawiaj z Arthurem → okienko „Porozmawiaj z Arthurem”
 
-## 4. (poza spisem treści) · #najczestsze-pytania · ton t2
+## 4. (poza spisem treści) · #najczestsze-pytania · ton t1
 
 **Nagłówek H2** `sekcje[3].h2`
 

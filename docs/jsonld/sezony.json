@@ -6,7 +6,7 @@
       "@id": "https://arthurozmowy.pl/sezony#strona",
       "url": "https://arthurozmowy.pl/sezony",
       "name": "Sezony rozmów z Arthurem – każdy inspirowany nowym tematem",
-      "description": "Rozmowy Arthur dzieli na sezony. Każdy przynosi mamie nowy temat do przeżywania, przemyślenia i opowiadania, a po każdym mama decyduje, o czym rozmawiać dalej.",
+      "description": "Rozmowy Arthur dzieli na sezony. Każdy przynosi mamie nowy temat do przeżywania, przemyślenia i opowiadania, a potem mama decyduje, o czym rozmawiać dalej.",
       "inLanguage": "pl-PL",
       "isPartOf": {
         "@id": "https://arthurozmowy.pl/#witryna"
