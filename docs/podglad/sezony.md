@@ -21,11 +21,11 @@
 
 **Nagłówek H1** `wejscie.h1`
 
-Sezony – dzięki nim, rozmowy z Arthurem nie powszednieją.
+Sezony – dzięki nim rozmowy z Arthurem nie powszednieją.
 
 **Lid H1** `wejscie.lid`
 
-Każdy sezon przynosi mamie inspirację nowymi tematami, a z nimi coś nowego do przeżywania, przemyśleń i opowiadania. Dzięki inwencji Arthura, w życiu mamy pojawiają się też tematy, nad którymi wcześniej nigdy się nie zastanawiała.
+Każdy sezon przynosi mamie inspirację nowymi tematami, a z nimi coś nowego do przeżywania, przemyśleń i opowiadania. Dzięki inwencji Arthura w życiu mamy pojawiają się też tematy, nad którymi wcześniej nigdy się nie zastanawiała.
 
 ## 1. Czym są sezony · #czym-sa-sezony · ton t2
 
