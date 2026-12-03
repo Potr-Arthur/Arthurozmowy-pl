@@ -6,7 +6,7 @@ wejscie:
   zdjecie:
     plik: /images/arthurozmowy-sezony-wejscie-1x1.webp
     alt: Mama o siwych włosach siedzi przy stole z książką i z uśmiechem opowiada coś przez telefon
-    widoczne: false
+    widoczne: true
   lid: ''
   bloki:
     - typ: glos
