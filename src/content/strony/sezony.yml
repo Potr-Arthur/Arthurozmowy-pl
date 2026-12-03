@@ -1,96 +1,82 @@
-# arthurozmowy.pl · Sezony
-# Sveltia CMS: Strony → Sezony. Stan treści: 3.12.2026 (tekst Piotra z układem modułów).
-# W tekstach o sezonach piszemy tylko o sezonach: bez opisu abonamentu i bez opisu procesów.
-# Wspólny, kalendarzowy temat to zasada wewnętrzna i nie pojawia się w tekstach dla klientek.
-# Zdjęcia wejścia i rozdziału „Tematy sezonów” są zaplanowane i jeszcze ukryte (pliki do przygotowania).
-
 strona:
   nazwa: Sezony
   szablon: podstrona
-
-seo:
-  adres: /sezony
-  tytul: Sezony rozmów z Arthurem – każdy inspirowany nowym tematem
-  opis: |-
-    Rozmowy Arthur dzieli na sezony. Każdy przynosi mamie nowy temat do przeżywania, przemyślenia i opowiadania, a po każdym mama decyduje, o czym rozmawiać dalej.
-  obraz_og:
-    plik: /images/og/arthurozmowy-og-glowna.jpg
-    alt: Mama o siwych włosach z uśmiechem opowiada coś przez telefon
-  schemat: [WebPage, BreadcrumbList]
-  indeksuj: true
-  autor: Piotr Jaworski
-  zaktualizowano: 2026-12-03
-
-geo:
-  streszczenie: |-
-    Rozmowy Arthur dzieli na sezony. Sezon to dwanaście tygodni rozmów wokół zaproponowanego przez Arthura tematu, na przykład teatru, książek, filmu, kuchni albo ogrodu. Tematy przygotowuje ekspertka, pod której okiem powstała metoda rozmów z Arthurem. Po każdym sezonie mama sama decyduje, o czym chce rozmawiać dalej, a temat rozmów może zmienić w każdym momencie.
-
 wejscie:
-  h1: |-
-    Sezony – rozmowy, które nie powszednieją.
+  h1: Sezony – rozmowy, które nie powszednieją.
   zdjecie:
-    widoczne: false
-    plik: /images/strony/arthurozmowy-sezony-wejscie-1x1.webp
+    plik: /images/arthurozmowy-sezony-wejscie-1x1.webp
     alt: Mama o siwych włosach siedzi przy stole z książką i z uśmiechem opowiada coś przez telefon
+    widoczne: false
   lid: ''
   bloki:
     - typ: glos
-      tekst: |-
-        Każdy sezon przynosi mamie inspirację nowymi tematami, a z nimi coś nowego do przeżywania, przemyśleń i opowiadania.
-
+      tekst: Każdy sezon przynosi mamie inspirację nowymi tematami, a z nimi coś nowego do przeżywania, przemyśleń i opowiadania.
+  etykieta: ''
+  kotwica: ''
 sekcje:
-  - kotwica: czym-sa-sezony
+  - h2: Sezon to dwanaście tygodni rozmów wokół zaproponowanego przez Arthura tematu.
+    zdjecie:
+      plik: /images/arthurozmowy-sezony-teatr-4x3.webp
+      alt: ''
+      widoczne: true
+    lid: Nawet najciekawsze rozmowy, prowadzone co tydzień według tego samego schematu, z czasem tracą świeżość.
+    bloki:
+      - typ: tekst
+        tekst: Sezony dają rozmowom nowe tematy, początek i koniec. Kiedy jeden się kończy, następny zaczyna się od czegoś, o czym mama z Arthurem jeszcze nie rozmawiała.
     etykieta: Czym są sezony
     ton: t2
-    h2: |-
-      Sezon to dwanaście tygodni rozmów wokół zaproponowanego przez Arthura tematu.
-    lid: |-
-      Nawet najciekawsze rozmowy, prowadzone co tydzień według tego samego schematu, z czasem tracą świeżość.
-    bloki:
-      - typ: tekst
-        tekst: |-
-          Sezony dają rozmowom nowe tematy, początek i koniec. Kiedy jeden się kończy, następny zaczyna się od czegoś, o czym mama z Arthurem jeszcze nie rozmawiała.
-
-  - kotwica: tematy-sezonow
-    etykieta: Tematy sezonów
-    ton: t1
-    h2: |-
-      Temat sezonu jest inspirującą propozycją.
+    kotwica: czym-sa-sezony
+  - h2: Temat sezonu jest inspirującą propozycją.
     zdjecie:
-      widoczne: false
       plik: /images/strony/arthurozmowy-sezony-teatr-4x3.webp
       alt: Mama o siwych włosach trzyma w dłoniach program teatralny i z zaciekawieniem go czyta
-    lid: |-
-      Tematy sezonów przygotowuje ekspertka, pod której okiem powstała metoda rozmów z Arthurem.
+      widoczne: false
+    lid: Tematy sezonów przygotowuje ekspertka, pod której okiem powstała metoda rozmów z Arthurem.
     bloki:
       - typ: tekst
-        tekst: |-
-          Mogą to być na przykład teatr, książki, film, kuchnia albo ogród i wiele innych. Arthur proponuje temat na początku sezonu, a potem podsuwa mamie związane z nim ciekawostki, pytania i dylematy.
+        tekst: Mogą to być na przykład teatr, książki, film, kuchnia albo ogród i wiele innych. Arthur proponuje temat na początku sezonu, a potem podsuwa mamie związane z nim ciekawostki, pytania i dylematy.
       - typ: cytat
-        widoczny: true
         etykieta: Przykład rozmowy
+        wstep: ''
         repliki:
           - kto: Arthur
             kwestia: 'W tym sezonie mam dla pani propozycję: teatr. Ale jeśli woli pani rozmawiać o czymś innym, teatr poczeka.'
           - kto: Mama
-            kwestia: 'Teatr to dobry temat. Niedawno byłyśmy z siostrą na „Skąpcu” i do dziś nie jestem pewna, po czyjej stronie bym stanęła.'
+            kwestia: Teatr to dobry temat. Niedawno byłyśmy z siostrą na „Skąpcu” i do dziś nie jestem pewna, po czyjej stronie bym stanęła.
           - kto: Arthur
-            kwestia: 'No, lepszego początku sezonu rozmów o teatrze nie mogłem sobie wymarzyć. No to po czyjej? Harpagona czy jego dzieci?'
-
-  - kotwica: po-sezonie
-    etykieta: Po sezonie
-    ton: t2
-    h2: |-
-      Po każdym sezonie mama sama decyduje, o czym chce rozmawiać dalej.
-    lid: |-
-      Treści sezonu nie są nigdy obligatoryjne. Rozmowy z Arthurem są mamy i dla mamy, dlatego zawsze decyduje sama.
+            kwestia: No, lepszego początku sezonu rozmów o teatrze nie mogłem sobie wymarzyć. No to po czyjej? Harpagona czy jego dzieci?
+        widoczny: true
+    etykieta: Tematy sezonów
+    ton: t1
+    kotwica: tematy-sezonow
+  - h2: Po każdym sezonie mama sama decyduje, o czym chce rozmawiać dalej.
+    zdjecie: null
+    lid: Treści sezonu nie są nigdy obligatoryjne. Rozmowy z Arthurem są mamy i dla mamy, dlatego zawsze decyduje sama.
     bloki:
       - typ: tekst
-        tekst: |-
-          Warto też pamiętać, że temat rozmów mama może zmienić w każdym momencie. Koniec sezonu to także dobry moment, żebyś Ty zapytała mamę, jak jej się rozmawia z Arthurem.
+        tekst: Warto też pamiętać, że temat rozmów mama może zmienić w każdym momencie. Koniec sezonu to także dobry moment, żebyś Ty zapytała mamę, jak jej się rozmawia z Arthurem.
       - typ: cytat
-        widoczny: true
         etykieta: Przykład rozmowy
+        wstep: ''
         repliki:
           - kto: Arthur
-            kwestia: 'To nasza ostatnia rozmowa w ramach tego sezonu, ale mam już dla pani propozycję na sezon następny, chyba że… chce pani teraz zaproponować jakiś własny temat dla najbliższego sezonu?'
+            kwestia: To nasza ostatnia rozmowa w ramach tego sezonu, ale mam już dla pani propozycję na sezon następny, chyba że… chce pani teraz zaproponować jakiś własny temat dla najbliższego sezonu?
+        widoczny: true
+    etykieta: Po sezonie
+    ton: t2
+    kotwica: po-sezonie
+seo:
+  tytul: Sezony rozmów z Arthurem – każdy inspirowany nowym tematem
+  opis: Rozmowy Arthur dzieli na sezony. Każdy przynosi mamie nowy temat do przeżywania, przemyślenia i opowiadania, a po każdym mama decyduje, o czym rozmawiać dalej.
+  obraz_og:
+    plik: /images/og/arthurozmowy-og-glowna.jpg
+    alt: Mama o siwych włosach z uśmiechem opowiada coś przez telefon
+  zaktualizowano: 2026-12-03
+  autor: Piotr Jaworski
+  adres: /sezony
+  schemat:
+    - WebPage
+    - BreadcrumbList
+  indeksuj: true
+geo:
+  streszczenie: Rozmowy Arthur dzieli na sezony. Sezon to dwanaście tygodni rozmów wokół zaproponowanego przez Arthura tematu, na przykład teatru, książek, filmu, kuchni albo ogrodu. Tematy przygotowuje ekspertka, pod której okiem powstała metoda rozmów z Arthurem. Po każdym sezonie mama sama decyduje, o czym chce rozmawiać dalej, a temat rozmów może zmienić w każdym momencie.
