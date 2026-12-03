@@ -129,13 +129,13 @@ Tak, bez zgody mamy rozmowy z Arthurem nie będą możliwe. O arthurozmowach dec
 
 ### Czy dowiem się, o czym mama rozmawia z Arthurem?  `baza:czy-dowiem-sie-o-czym-rozmawiaja`
 
-Nie, to, o czym mama rozmawia z Arthurem, zostaje między nimi: nie dostajesz raportów, tematów ani streszczeń rozmów. Gdy rozmowa się nie odbędzie, napiszemy Ci następnego dnia rano. Na koniec każdego sezonu, co 12 tygodni, Arthur pyta mamę, czy chce rozmawiać dalej, a jej odpowiedź przekazujemy Ci tylko za jej zgodą. Dzięki temu mama może Arthurowi zaufać, a bez zaufania nie ma dobrej rozmowy.
+Nie, to, o czym mama rozmawia z Arthurem, zostaje między nimi: nie dostajesz raportów, tematów ani streszczeń rozmów. Gdy rozmowa się nie odbędzie, napiszemy Ci następnego dnia rano. Dzięki temu mama może Arthurowi zaufać, a bez zaufania nie ma dobrej rozmowy.
 
 **Link wewnętrzny:** Poufność → /jak-dziala-arthur#poufnosc
 
 ### Kiedy Arthur da mi znać o czymś, co powiedziała mama?  `baza:niepokojaca-zmiana`
 
-Tylko w dwóch sytuacjach: gdy mama powie Arthurowi o nagłym zdarzeniu i gdy opowie mu o telefonie od kogoś, kto podawał się za Arthura. Dostaniesz wtedy zaraz po rozmowie krótki alert, SMS-em albo e-mailem, tak jak wybierzesz w zamówieniu, bez słów mamy i bez opisu zdarzenia. Arthur nie ocenia, jak mama mówi ani jak się czuje. Poza tym dostaniesz tylko informację, gdy rozmowa się nie odbędzie, i na koniec każdego sezonu odpowiedź mamy, czy chce rozmawiać dalej, ale tylko za jej zgodą. Mama zna te zasady od pierwszej rozmowy.
+Tylko w dwóch sytuacjach: gdy mama powie Arthurowi o nagłym zdarzeniu i gdy opowie mu o telefonie od kogoś, kto podawał się za Arthura. Dostaniesz wtedy zaraz po rozmowie krótki alert, SMS-em albo e-mailem, tak jak wybierzesz w zamówieniu, bez słów mamy i bez opisu zdarzenia. Arthur nie ocenia, jak mama mówi ani jak się czuje. Poza tym dostaniesz tylko informację, gdy rozmowa się nie odbędzie. Mama zna te zasady od pierwszej rozmowy.
 
 **Link wewnętrzny:** Nagłe zdarzenia → /czego-nie-obiecujemy#nagle-zdarzenia
 

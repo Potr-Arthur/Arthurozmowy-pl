@@ -18,7 +18,7 @@ marka:
 
 # Belka górna każdej strony, od lewej: logo, przycisk „Menu”, linki z listy „linki”, przycisk „Zamów online”
 # (to samo miejsce docelowe co wezwania.zakupowe) i „Panel klienta”.
-# „Menu” otwiera jedną listę: po lewej dziewięć stron z nawigacja.strony (strona oglądana wyróżniona),
+# „Menu” otwiera jedną listę: po lewej dziesięć stron z nawigacja.strony (strona oglądana wyróżniona),
 # po prawej rozdziały strony oglądanej albo tej, przy której kliknięto strzałkę. Na telefonie rozdziały rozwijają się pod stroną.
 naglowek:
   menu: Menu
@@ -43,6 +43,7 @@ nawigacja:
     - adres: /
     - adres: /o-nas
     - adres: /jak-dziala-arthur
+    - adres: /sezony
     - adres: /jak-korzystac
     - adres: /jak-rozmawiac-z-mama
     - adres: /czego-nie-obiecujemy

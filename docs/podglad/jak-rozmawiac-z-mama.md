@@ -87,7 +87,7 @@ Arthur będzie dzwonił po to, żeby rozmawiać z mamą o niej samej: o książc
 
 **Tekst akapitu** `sekcje[2].bloki[0]`
 
-Liczy się z jej zdaniem, wraca do tego, o czym opowiadała, i docenia ją jako dorosłą osobę z własnymi zainteresowaniami, poglądami i doświadczeniem. Umie prowadzić takie wartościowe, angażujące rozmowy dzięki eksperckiej metodzie konwersacji, według której powstawał. Opowiedz więc mamie o Arthurze tak, jak poleca się coś ciekawego, pasjonującego, a nie coś, co ma jej pomóc. Najprościej poproś ją o opinię: niech oceni coś nowego, zamiast przyjmować pomoc.
+Liczy się z jej zdaniem, wraca do tego, o czym opowiadała, i docenia ją jako dorosłą osobę z własnymi zainteresowaniami, poglądami i doświadczeniem. Umie prowadzić takie wartościowe, angażujące rozmowy dzięki eksperckiej metodzie konwersacji, według której powstawał. Opowiedz więc mamie o Arthurze tak, jak poleca się coś ciekawego, pasjonującego, a nie coś, co ma jej pomóc. Wspomnij też o sezonach: każdy przynosi nowy temat, a po każdym to mama decyduje, o czym chce rozmawiać dalej. Najprościej poproś ją o opinię: niech oceni coś nowego, zamiast przyjmować pomoc.
 
 **Karta cytatu** `sekcje[2].bloki[1]`
 
@@ -107,7 +107,7 @@ Nie dostaniesz raportów ani tematów rozmów, a Arthur nie ocenia, jak mama mó
 
 **Tekst akapitu** `sekcje[3].bloki[0]`
 
-Powiedz jej też uczciwie, że Arthur da Ci znać w dwóch sytuacjach: gdy powie mu o nagłym zdarzeniu i gdy opowie o telefonie od kogoś, kto podaje się za Arthura. Arthur uprzedzi mamę o tych zasadach także w pierwszej rozmowie. Na koniec każdego sezonu, co 12 tygodni, Arthur zapyta mamę, czy chce rozmawiać dalej, a jej odpowiedź dostaniesz tylko wtedy, gdy się na to zgodzi.
+Powiedz jej też uczciwie, że Arthur da Ci znać w dwóch sytuacjach: gdy powie mu o nagłym zdarzeniu i gdy opowie o telefonie od kogoś, kto podaje się za Arthura. Arthur uprzedzi mamę o tych zasadach także w pierwszej rozmowie.
 
 **Karta cytatu** `sekcje[3].bloki[1]`
 

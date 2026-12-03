@@ -61,6 +61,17 @@ sekcje:
     etykieta: Jak działa Arthur
     ton: t2
     kotwica: jak-dziala-arthur
+  - h2: Rozmowy Arthur dzieli na kolejne sezony, a każdy sezon przynosi propozycję nowego tematu.
+    zdjecie: null
+    lid: Arthur może zaproponować mamie na przykład cykl rozmów o teatrze, potem o książkach, a potem dla odmiany o ogrodzie. Dzięki temu rozmowy stają się urozmaicone, mama inspirowana jest różnymi tematami – wciąż ma co przeżywać, nad czym się zastanawiać i o czym opowiadać. Po każdym sezonie sama decyduje, o czym chce rozmawiać dalej. W każdej chwili może też zmienić temat rozmowy.
+    bloki:
+      - typ: link
+        tekst: Sezony
+        adres: /sezony
+        aktywny: true
+    etykieta: Sezony
+    ton: t4
+    kotwica: sezony
   - h2: Twojej mamy nie wystarczy czymś zająć. Trzeba ją pytać o zdanie.
     zdjecie:
       plik: /images/strony/arthurozmowy-jej-sprawy-portret-mamy-4x3.webp
@@ -101,8 +112,6 @@ sekcje:
           To, o czym mama rozmawia z Arthurem, zostaje między nimi. Nie dostajesz raportów, tematów ani streszczeń rozmów, a Arthur nie ocenia, jak mama mówi ani jak się czuje. Dzięki temu mama może mu zaufać, a bez zaufania nie ma dobrej rozmowy.
 
           Jeśli rozmowa się nie odbędzie, napiszemy Ci o tym następnego dnia rano. Gdy takiej wiadomości nie ma, rozmowy się odbywają. Najwięcej dowiesz się o nich od samej mamy.
-
-          Rozmowy idą sezonami po 12 tygodni. Na koniec każdego sezonu Arthur zapyta mamę, czy chce rozmawiać dalej, a jej odpowiedź przekażemy Ci tylko wtedy, gdy się na to zgodzi.
       - typ: link
         tekst: Poufność
         adres: /jak-dziala-arthur#poufnosc
@@ -184,8 +193,6 @@ sekcje:
 
           Za dwie pierwsze rozmowy, próbne, nie płacisz. Abonament zamawiasz dopiero wtedy, gdy chcecie kontynuować: wybierasz pakiet i podpinasz kartę, a pierwszą opłatę pobierzemy na początku pierwszego pełnego miesiąca, razem z rozmowami z miesiąca niepełnego. Potem abonament jest rozliczany co miesiąc, tak długo, jak obie będziecie chciały z niego korzystać.
 
-          Rozmowy idą sezonami po 12 tygodni, każdy z tematem przewodnim. Pierwszy sezon to około 3 miesiące, a potem o następnym decyduje mama. Sezon nie jest okresem umowy: zrezygnować możesz w każdej chwili.
-
           Możesz zmienić pakiet na kolejny miesiąc – zarówno na wyższy, jak i na niższy.
 
           Liczymy tygodnie, a nie miesiące: w miesiącu, w którym jest pięć tygodni, mama ma pięć terminów rozmów, a opłata się nie zmienia.
@@ -203,7 +210,7 @@ sekcje:
         tekst: |-
           Nie musisz jej niczego sprzedawać. Najprościej poproś ją o opinię: „Mamo, potrzebuję Twojej opinii o czymś nowym”. Powiedz jej wprost, kim jest Arthur: programem opartym na sztucznej inteligencji, który co tydzień, w dniu i o godzinie wybranych przez nią, zadzwoni, żeby porozmawiać z nią o jej sprawach. Możesz zaproponować jej dwie bezpłatne rozmowy próbne. Na koniec drugiej Arthur sam zapyta ją, czy chce rozmawiać dalej.
 
-          Powiedz jej też, że to, o czym będzie rozmawiać z Arthurem, zostanie między nimi. Nie dostaniesz raportów ani tematów rozmów. Dowiesz się tylko, że rozmowa się nie odbyła, a Arthur da Ci znać wyłącznie wtedy, gdy mama powie mu o nagłym zdarzeniu albo o telefonie od kogoś, kto podaje się za Arthura. Na koniec każdego sezonu Arthur zapyta mamę, czy chce rozmawiać dalej, a jej odpowiedź dostaniesz tylko za jej zgodą.
+          Powiedz jej też, że to, o czym będzie rozmawiać z Arthurem, zostanie między nimi. Nie dostaniesz raportów ani tematów rozmów. Dowiesz się tylko, że rozmowa się nie odbyła, a Arthur da Ci znać wyłącznie wtedy, gdy mama powie mu o nagłym zdarzeniu albo o telefonie od kogoś, kto podaje się za Arthura.
       - typ: link
         tekst: Jak rozmawiać z mamą
         adres: /jak-rozmawiac-z-mama
