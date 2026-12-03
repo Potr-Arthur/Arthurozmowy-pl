@@ -2,15 +2,15 @@ strona:
   nazwa: Sezony
   szablon: podstrona
 wejscie:
-  h1: Sezony – rozmowy, które nie powszednieją.
+  h1: Sezony – dzięki nim, rozmowy z Arthurem nie powszednieją.
   zdjecie:
     plik: /images/strony/arthurozmowy-sezony-wejscie-1x1.webp
     alt: Mama o siwych włosach, w białej koszuli, trzyma paletę z farbami i w skupieniu przygląda się szkicom
     widoczne: true
-  lid: ''
+  lid: Każdy sezon przynosi mamie inspirację nowymi tematami, a z nimi coś nowego do przeżywania, przemyśleń i opowiadania. Dzięki inwencji Arthura, w życiu mamy pojawiają się też tematy, nad którymi wcześniej nigdy się nie zastanawiała.
   bloki:
     - typ: glos
-      tekst: Każdy sezon przynosi mamie inspirację nowymi tematami, a z nimi coś nowego do przeżywania, przemyśleń i opowiadania.
+      tekst: ''
   etykieta: ''
   kotwica: ''
 sekcje:
