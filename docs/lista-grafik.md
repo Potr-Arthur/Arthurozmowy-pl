@@ -12,8 +12,8 @@
 | O nas | 2 | Nasza metoda | arthurozmowy-o-nas-eksperci-4x3.webp | Kobieta i mężczyzna w okularach, autorzy metody rozmowy [zdjęcie przykładowe] | 4:3 · 1200 × 900 | gotowe |
 | Jak działa Arthur | 1 | wejście (H1) | arthurozmowy-jak-dziala-arthur-obejmuja-sie-1x1.webp | Mama i córka, przytulone policzkami, stoją przy oknie i z uśmiechem patrzą w tę samą stronę | 1:1 · 1200 × 1200 | gotowe |
 | Jak działa Arthur | 2 | Ciągłość rozmów | arthurozmowy-jak-dziala-arthur-mama-notuje-4x3.webp | Mama o siwych włosach, w okularach i zielonym swetrze, zapisuje coś w otwartym kalendarzu | 4:3 · 1200 × 900 | gotowe |
-| Sezony | 1 | wejście (H1) | arthurozmowy-sezony-wejscie-1x1.webp | Mama o siwych włosach siedzi przy stole z książką i z uśmiechem opowiada coś przez telefon | 1:1 · 1200 × 1200 | brak pliku |
-| Sezony | 2 | Tematy sezonów | arthurozmowy-sezony-teatr-4x3.webp | Mama o siwych włosach trzyma w dłoniach program teatralny i z zaciekawieniem go czyta | 4:3 · 1200 × 900 | brak pliku |
+| Sezony | 1 | wejście (H1) | arthurozmowy-sezony-wejscie-1x1.webp | Mama o siwych włosach, w białej koszuli, trzyma paletę z farbami i w skupieniu przygląda się szkicom | 1:1 · 1200 × 1200 | gotowe |
+| Sezony | 2 | Tematy sezonów | arthurozmowy-sezony-teatr-4x3.webp | Mama o siwych włosach, w zielonej bluzce, trzyma pod ręką książki i z zaciekawieniem patrzy w bok | 4:3 · 1200 × 900 | gotowe |
 | Jak korzystać | 1 | wejście (H1) | arthurozmowy-jak-korzystac-mama-corka-przy-laptopie-1x1.webp | Córka w okularach ustawia coś na laptopie, a mama o siwych włosach z uśmiechem patrzy na ekran | 1:1 · 1200 × 1200 | gotowe |
 | Jak korzystać | 2 | Rezygnacja | arthurozmowy-jak-korzystac-mama-po-rozmowie-4x3.webp | Mama o siwych włosach siedzi w fotelu z telefonem w dłoni i z lekkim uśmiechem patrzy przed siebie | 4:3 · 1200 × 900 | gotowe |
 | Jak rozmawiać z mamą | 1 | wejście (H1) | arthurozmowy-jak-rozmawiac-z-mama-dialog-przy-stole-1x1.webp | Rozmowa z mamą przy stole: córka w okularach opowiada, gestykulując, a mama słucha jej z uwagą | 1:1 · 1200 × 1200 | gotowe |
