@@ -152,7 +152,7 @@ def ton():
                hint="Sąsiednie rozdziały nie mają tego samego tonu.")
 
 def alt():
-    return s("alt", "Tekst alternatywny (alt)", maxlength=125, hint=(
+    return s("alt", "Tekst alternatywny (alt)", required=True, maxlength=125, hint=(
         "Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków. "
         "Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka."))
 
@@ -181,11 +181,11 @@ def faq_rel(min_=None, max_=None, label="Pytania z listy"):
 # ---------------------------------------------------------------- bloki (jeden typ = jeden moduł makiety)
 
 B_TEKST = obj("tekst", "Tekst akapitu", summary="Tekst akapitu: {{fields.tekst}}", fields=[
-    md("tekst", "Tekst", hint=("Akapity oddzielaj pustą linią. Znaczniki: {firma} (dane firmy), {email}, {telefon}, {godziny}. "
+    md("tekst", "Tekst", required=True, hint=("Akapity oddzielaj pustą linią. Znaczniki: {firma} (dane firmy), {email}, {telefon}, {godziny}. "
                                + ZAKAZANE)),
 ])
 B_GLOS = obj("glos", "Voice aside", summary="Voice aside: {{fields.tekst}}", fields=[
-    md("tekst", "Tekst", hint="Jedna myśl, 1–3 zdania. Kursywa w kolorze rdzy na piasku. Znaczniki jak w tekście akapitu."),
+    md("tekst", "Tekst", required=True, hint="Jedna myśl, 1–3 zdania. Kursywa w kolorze rdzy na piasku. Znaczniki jak w tekście akapitu."),
 ])
 B_LISTA = obj("lista", "Lista", summary="Lista: {{fields.naglowek}}", fields=[
     s("naglowek", "Zdanie nad listą"),
@@ -194,7 +194,7 @@ B_LISTA = obj("lista", "Lista", summary="Lista: {{fields.naglowek}}", fields=[
 ])
 B_ZASADY = obj("zasady", "Zasady (nagłówek H3, lid H3, tekst)", summary="Zasady", fields=[
     lst("zasady", "Zasady", summary="{{fields.naglowek}}", label_singular="Zasada", fields=[
-        s("naglowek", "Zasada (nagłówek H3)", hint="Bez numeru, szablon go dopisuje."),
+        s("naglowek", "Zasada (nagłówek H3)", required=True, hint="Bez numeru, szablon go dopisuje."),
         t("lid", "Lid H3"),
         t("tekst", "Tekst akapitu"),
     ]),
@@ -206,7 +206,7 @@ B_CYTAT = obj("cytat", "Karta cytatu", summary="Karta cytatu: {{fields.etykieta}
     t("wstep", "Zdanie wstępu w karcie"),
     lst("repliki", "Kwestie", summary="{{fields.kto}}: {{fields.kwestia}}", label_singular="Kwestia", fields=[
         s("kto", "Kto mówi", hint="Mama, Arthur albo Ty. Puste pole = sam cytat."),
-        t("kwestia", "Kwestia", hint="Bez cudzysłowu, szablon go dodaje."),
+        t("kwestia", "Kwestia", required=True, hint="Bez cudzysłowu, szablon go dodaje."),
     ]),
     b("widoczny", "Pokaż kartę", True),
 ])
@@ -257,7 +257,7 @@ def tytul():
 def opis():
     return t("opis", "Opis w wynikach (meta description)", maxlength=160,
              hint="110–155 znaków. Pierwsze zdanie samo mówi, o czym jest strona (Google i AI). Bez Entera.",
-             pattern=["^[^\\n]{0,160}$", "Do 160 znaków, bez Entera"])
+             pattern=["^([^\\n]{110,160})?$", "110–160 znaków, bez Entera"])
 
 def obraz_og():
     return obj("obraz_og", "Obraz do udostępniania (1200 × 630)", fields=[
@@ -288,7 +288,7 @@ def wejscie_pola(szablon, wolny=False):
 
 def sekcje_pola(wolny=False):
     pola = [
-        t("h2", "Nagłówek H2",
+        t("h2", "Nagłówek H2", required=True, pattern=["^[^\\n]+$", "Bez Entera"],
           hint="Jedno pełne zdanie, które samo odpowiada na pytanie rozdziału (cytowalne przez AI). Bez Entera. " + ZAKAZANE),
         zdjecie("Zdjęcie rozdziału", "Zdjęcie w rozdziale: poziome 4:3 (1200 × 900)."),
         lid("Lid H2 (kursywa pod nagłówkiem)"),

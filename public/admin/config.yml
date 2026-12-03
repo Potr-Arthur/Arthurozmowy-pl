@@ -90,7 +90,7 @@ collections:
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
-          required: false
+          required: true
           hint: Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków.
             Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka.
           maxlength: 125
@@ -134,7 +134,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -159,7 +159,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -214,7 +214,7 @@ collections:
             - label: Zasada (nagłówek H3)
               name: naglowek
               widget: string
-              required: false
+              required: true
               hint: Bez numeru, szablon go dopisuje.
             - label: Lid H3
               name: lid
@@ -256,7 +256,7 @@ collections:
             - label: Kwestia
               name: kwestia
               widget: text
-              required: false
+              required: true
               hint: Bez cudzysłowu, szablon go dodaje.
             summary: '{{fields.kto}}: {{fields.kwestia}}'
             label_singular: Kwestia
@@ -535,11 +535,14 @@ collections:
       - label: Nagłówek H2
         name: h2
         widget: text
-        required: false
+        required: true
         hint: 'Jedno pełne zdanie, które samo odpowiada na pytanie rozdziału (cytowalne przez AI). Bez Entera. Słowa
           zakazane: senior, aktywny senior, podopieczny, osoba w wieku senioralnym, złota jesień, jesień życia,
           srebrna gospodarka, aktywizacja, monitoring, kontrola, nadzór, opiekun, kompleksowy, dedykowany, innowacyjny,
           nowoczesny, rewolucyjny.'
+        pattern:
+        - ^[^\n]+$
+        - Bez Entera
       - label: Zdjęcie rozdziału
         name: zdjecie
         widget: object
@@ -555,7 +558,7 @@ collections:
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
-          required: false
+          required: true
           hint: Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków.
             Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka.
           maxlength: 125
@@ -599,7 +602,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -624,7 +627,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -679,7 +682,7 @@ collections:
             - label: Zasada (nagłówek H3)
               name: naglowek
               widget: string
-              required: false
+              required: true
               hint: Bez numeru, szablon go dopisuje.
             - label: Lid H3
               name: lid
@@ -721,7 +724,7 @@ collections:
             - label: Kwestia
               name: kwestia
               widget: text
-              required: false
+              required: true
               hint: Bez cudzysłowu, szablon go dodaje.
             summary: '{{fields.kto}}: {{fields.kwestia}}'
             label_singular: Kwestia
@@ -1038,8 +1041,8 @@ collections:
         hint: 110–155 znaków. Pierwsze zdanie samo mówi, o czym jest strona (Google i AI). Bez Entera.
         maxlength: 160
         pattern:
-        - ^[^\n]{0,160}$
-        - Do 160 znaków, bez Entera
+        - ^([^\n]{110,160})?$
+        - 110–160 znaków, bez Entera
       - label: Obraz do udostępniania (1200 × 630)
         name: obraz_og
         widget: object
@@ -1164,7 +1167,7 @@ collections:
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
-          required: false
+          required: true
           hint: Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków.
             Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka.
           maxlength: 125
@@ -1208,7 +1211,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -1233,7 +1236,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -1288,7 +1291,7 @@ collections:
             - label: Zasada (nagłówek H3)
               name: naglowek
               widget: string
-              required: false
+              required: true
               hint: Bez numeru, szablon go dopisuje.
             - label: Lid H3
               name: lid
@@ -1330,7 +1333,7 @@ collections:
             - label: Kwestia
               name: kwestia
               widget: text
-              required: false
+              required: true
               hint: Bez cudzysłowu, szablon go dodaje.
             summary: '{{fields.kto}}: {{fields.kwestia}}'
             label_singular: Kwestia
@@ -1609,11 +1612,14 @@ collections:
       - label: Nagłówek H2
         name: h2
         widget: text
-        required: false
+        required: true
         hint: 'Jedno pełne zdanie, które samo odpowiada na pytanie rozdziału (cytowalne przez AI). Bez Entera. Słowa
           zakazane: senior, aktywny senior, podopieczny, osoba w wieku senioralnym, złota jesień, jesień życia,
           srebrna gospodarka, aktywizacja, monitoring, kontrola, nadzór, opiekun, kompleksowy, dedykowany, innowacyjny,
           nowoczesny, rewolucyjny.'
+        pattern:
+        - ^[^\n]+$
+        - Bez Entera
       - label: Zdjęcie rozdziału
         name: zdjecie
         widget: object
@@ -1629,7 +1635,7 @@ collections:
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
-          required: false
+          required: true
           hint: Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków.
             Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka.
           maxlength: 125
@@ -1673,7 +1679,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -1698,7 +1704,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -1753,7 +1759,7 @@ collections:
             - label: Zasada (nagłówek H3)
               name: naglowek
               widget: string
-              required: false
+              required: true
               hint: Bez numeru, szablon go dopisuje.
             - label: Lid H3
               name: lid
@@ -1795,7 +1801,7 @@ collections:
             - label: Kwestia
               name: kwestia
               widget: text
-              required: false
+              required: true
               hint: Bez cudzysłowu, szablon go dodaje.
             summary: '{{fields.kto}}: {{fields.kwestia}}'
             label_singular: Kwestia
@@ -2112,8 +2118,8 @@ collections:
         hint: 110–155 znaków. Pierwsze zdanie samo mówi, o czym jest strona (Google i AI). Bez Entera.
         maxlength: 160
         pattern:
-        - ^[^\n]{0,160}$
-        - Do 160 znaków, bez Entera
+        - ^([^\n]{110,160})?$
+        - 110–160 znaków, bez Entera
       - label: Obraz do udostępniania (1200 × 630)
         name: obraz_og
         widget: object
@@ -2238,7 +2244,7 @@ collections:
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
-          required: false
+          required: true
           hint: Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków.
             Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka.
           maxlength: 125
@@ -2282,7 +2288,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -2307,7 +2313,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -2362,7 +2368,7 @@ collections:
             - label: Zasada (nagłówek H3)
               name: naglowek
               widget: string
-              required: false
+              required: true
               hint: Bez numeru, szablon go dopisuje.
             - label: Lid H3
               name: lid
@@ -2404,7 +2410,7 @@ collections:
             - label: Kwestia
               name: kwestia
               widget: text
-              required: false
+              required: true
               hint: Bez cudzysłowu, szablon go dodaje.
             summary: '{{fields.kto}}: {{fields.kwestia}}'
             label_singular: Kwestia
@@ -2683,11 +2689,14 @@ collections:
       - label: Nagłówek H2
         name: h2
         widget: text
-        required: false
+        required: true
         hint: 'Jedno pełne zdanie, które samo odpowiada na pytanie rozdziału (cytowalne przez AI). Bez Entera. Słowa
           zakazane: senior, aktywny senior, podopieczny, osoba w wieku senioralnym, złota jesień, jesień życia,
           srebrna gospodarka, aktywizacja, monitoring, kontrola, nadzór, opiekun, kompleksowy, dedykowany, innowacyjny,
           nowoczesny, rewolucyjny.'
+        pattern:
+        - ^[^\n]+$
+        - Bez Entera
       - label: Zdjęcie rozdziału
         name: zdjecie
         widget: object
@@ -2703,7 +2712,7 @@ collections:
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
-          required: false
+          required: true
           hint: Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków.
             Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka.
           maxlength: 125
@@ -2747,7 +2756,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -2772,7 +2781,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -2827,7 +2836,7 @@ collections:
             - label: Zasada (nagłówek H3)
               name: naglowek
               widget: string
-              required: false
+              required: true
               hint: Bez numeru, szablon go dopisuje.
             - label: Lid H3
               name: lid
@@ -2869,7 +2878,7 @@ collections:
             - label: Kwestia
               name: kwestia
               widget: text
-              required: false
+              required: true
               hint: Bez cudzysłowu, szablon go dodaje.
             summary: '{{fields.kto}}: {{fields.kwestia}}'
             label_singular: Kwestia
@@ -3186,8 +3195,8 @@ collections:
         hint: 110–155 znaków. Pierwsze zdanie samo mówi, o czym jest strona (Google i AI). Bez Entera.
         maxlength: 160
         pattern:
-        - ^[^\n]{0,160}$
-        - Do 160 znaków, bez Entera
+        - ^([^\n]{110,160})?$
+        - 110–160 znaków, bez Entera
       - label: Obraz do udostępniania (1200 × 630)
         name: obraz_og
         widget: object
@@ -3312,7 +3321,7 @@ collections:
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
-          required: false
+          required: true
           hint: Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków.
             Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka.
           maxlength: 125
@@ -3356,7 +3365,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -3381,7 +3390,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -3436,7 +3445,7 @@ collections:
             - label: Zasada (nagłówek H3)
               name: naglowek
               widget: string
-              required: false
+              required: true
               hint: Bez numeru, szablon go dopisuje.
             - label: Lid H3
               name: lid
@@ -3478,7 +3487,7 @@ collections:
             - label: Kwestia
               name: kwestia
               widget: text
-              required: false
+              required: true
               hint: Bez cudzysłowu, szablon go dodaje.
             summary: '{{fields.kto}}: {{fields.kwestia}}'
             label_singular: Kwestia
@@ -3757,11 +3766,14 @@ collections:
       - label: Nagłówek H2
         name: h2
         widget: text
-        required: false
+        required: true
         hint: 'Jedno pełne zdanie, które samo odpowiada na pytanie rozdziału (cytowalne przez AI). Bez Entera. Słowa
           zakazane: senior, aktywny senior, podopieczny, osoba w wieku senioralnym, złota jesień, jesień życia,
           srebrna gospodarka, aktywizacja, monitoring, kontrola, nadzór, opiekun, kompleksowy, dedykowany, innowacyjny,
           nowoczesny, rewolucyjny.'
+        pattern:
+        - ^[^\n]+$
+        - Bez Entera
       - label: Zdjęcie rozdziału
         name: zdjecie
         widget: object
@@ -3777,7 +3789,7 @@ collections:
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
-          required: false
+          required: true
           hint: Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków.
             Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka.
           maxlength: 125
@@ -3821,7 +3833,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -3846,7 +3858,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -3901,7 +3913,7 @@ collections:
             - label: Zasada (nagłówek H3)
               name: naglowek
               widget: string
-              required: false
+              required: true
               hint: Bez numeru, szablon go dopisuje.
             - label: Lid H3
               name: lid
@@ -3943,7 +3955,7 @@ collections:
             - label: Kwestia
               name: kwestia
               widget: text
-              required: false
+              required: true
               hint: Bez cudzysłowu, szablon go dodaje.
             summary: '{{fields.kto}}: {{fields.kwestia}}'
             label_singular: Kwestia
@@ -4260,8 +4272,8 @@ collections:
         hint: 110–155 znaków. Pierwsze zdanie samo mówi, o czym jest strona (Google i AI). Bez Entera.
         maxlength: 160
         pattern:
-        - ^[^\n]{0,160}$
-        - Do 160 znaków, bez Entera
+        - ^([^\n]{110,160})?$
+        - 110–160 znaków, bez Entera
       - label: Obraz do udostępniania (1200 × 630)
         name: obraz_og
         widget: object
@@ -4386,7 +4398,7 @@ collections:
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
-          required: false
+          required: true
           hint: Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków.
             Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka.
           maxlength: 125
@@ -4430,7 +4442,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -4455,7 +4467,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -4510,7 +4522,7 @@ collections:
             - label: Zasada (nagłówek H3)
               name: naglowek
               widget: string
-              required: false
+              required: true
               hint: Bez numeru, szablon go dopisuje.
             - label: Lid H3
               name: lid
@@ -4552,7 +4564,7 @@ collections:
             - label: Kwestia
               name: kwestia
               widget: text
-              required: false
+              required: true
               hint: Bez cudzysłowu, szablon go dodaje.
             summary: '{{fields.kto}}: {{fields.kwestia}}'
             label_singular: Kwestia
@@ -4831,11 +4843,14 @@ collections:
       - label: Nagłówek H2
         name: h2
         widget: text
-        required: false
+        required: true
         hint: 'Jedno pełne zdanie, które samo odpowiada na pytanie rozdziału (cytowalne przez AI). Bez Entera. Słowa
           zakazane: senior, aktywny senior, podopieczny, osoba w wieku senioralnym, złota jesień, jesień życia,
           srebrna gospodarka, aktywizacja, monitoring, kontrola, nadzór, opiekun, kompleksowy, dedykowany, innowacyjny,
           nowoczesny, rewolucyjny.'
+        pattern:
+        - ^[^\n]+$
+        - Bez Entera
       - label: Zdjęcie rozdziału
         name: zdjecie
         widget: object
@@ -4851,7 +4866,7 @@ collections:
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
-          required: false
+          required: true
           hint: Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków.
             Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka.
           maxlength: 125
@@ -4895,7 +4910,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -4920,7 +4935,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -4975,7 +4990,7 @@ collections:
             - label: Zasada (nagłówek H3)
               name: naglowek
               widget: string
-              required: false
+              required: true
               hint: Bez numeru, szablon go dopisuje.
             - label: Lid H3
               name: lid
@@ -5017,7 +5032,7 @@ collections:
             - label: Kwestia
               name: kwestia
               widget: text
-              required: false
+              required: true
               hint: Bez cudzysłowu, szablon go dodaje.
             summary: '{{fields.kto}}: {{fields.kwestia}}'
             label_singular: Kwestia
@@ -5334,8 +5349,8 @@ collections:
         hint: 110–155 znaków. Pierwsze zdanie samo mówi, o czym jest strona (Google i AI). Bez Entera.
         maxlength: 160
         pattern:
-        - ^[^\n]{0,160}$
-        - Do 160 znaków, bez Entera
+        - ^([^\n]{110,160})?$
+        - 110–160 znaków, bez Entera
       - label: Obraz do udostępniania (1200 × 630)
         name: obraz_og
         widget: object
@@ -5460,7 +5475,7 @@ collections:
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
-          required: false
+          required: true
           hint: Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków.
             Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka.
           maxlength: 125
@@ -5504,7 +5519,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -5529,7 +5544,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -5584,7 +5599,7 @@ collections:
             - label: Zasada (nagłówek H3)
               name: naglowek
               widget: string
-              required: false
+              required: true
               hint: Bez numeru, szablon go dopisuje.
             - label: Lid H3
               name: lid
@@ -5626,7 +5641,7 @@ collections:
             - label: Kwestia
               name: kwestia
               widget: text
-              required: false
+              required: true
               hint: Bez cudzysłowu, szablon go dodaje.
             summary: '{{fields.kto}}: {{fields.kwestia}}'
             label_singular: Kwestia
@@ -5905,11 +5920,14 @@ collections:
       - label: Nagłówek H2
         name: h2
         widget: text
-        required: false
+        required: true
         hint: 'Jedno pełne zdanie, które samo odpowiada na pytanie rozdziału (cytowalne przez AI). Bez Entera. Słowa
           zakazane: senior, aktywny senior, podopieczny, osoba w wieku senioralnym, złota jesień, jesień życia,
           srebrna gospodarka, aktywizacja, monitoring, kontrola, nadzór, opiekun, kompleksowy, dedykowany, innowacyjny,
           nowoczesny, rewolucyjny.'
+        pattern:
+        - ^[^\n]+$
+        - Bez Entera
       - label: Zdjęcie rozdziału
         name: zdjecie
         widget: object
@@ -5925,7 +5943,7 @@ collections:
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
-          required: false
+          required: true
           hint: Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków.
             Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka.
           maxlength: 125
@@ -5969,7 +5987,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -5994,7 +6012,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -6049,7 +6067,7 @@ collections:
             - label: Zasada (nagłówek H3)
               name: naglowek
               widget: string
-              required: false
+              required: true
               hint: Bez numeru, szablon go dopisuje.
             - label: Lid H3
               name: lid
@@ -6091,7 +6109,7 @@ collections:
             - label: Kwestia
               name: kwestia
               widget: text
-              required: false
+              required: true
               hint: Bez cudzysłowu, szablon go dodaje.
             summary: '{{fields.kto}}: {{fields.kwestia}}'
             label_singular: Kwestia
@@ -6408,8 +6426,8 @@ collections:
         hint: 110–155 znaków. Pierwsze zdanie samo mówi, o czym jest strona (Google i AI). Bez Entera.
         maxlength: 160
         pattern:
-        - ^[^\n]{0,160}$
-        - Do 160 znaków, bez Entera
+        - ^([^\n]{110,160})?$
+        - 110–160 znaków, bez Entera
       - label: Obraz do udostępniania (1200 × 630)
         name: obraz_og
         widget: object
@@ -6534,7 +6552,7 @@ collections:
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
-          required: false
+          required: true
           hint: Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków.
             Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka.
           maxlength: 125
@@ -6578,7 +6596,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -6603,7 +6621,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -6658,7 +6676,7 @@ collections:
             - label: Zasada (nagłówek H3)
               name: naglowek
               widget: string
-              required: false
+              required: true
               hint: Bez numeru, szablon go dopisuje.
             - label: Lid H3
               name: lid
@@ -6700,7 +6718,7 @@ collections:
             - label: Kwestia
               name: kwestia
               widget: text
-              required: false
+              required: true
               hint: Bez cudzysłowu, szablon go dodaje.
             summary: '{{fields.kto}}: {{fields.kwestia}}'
             label_singular: Kwestia
@@ -6979,11 +6997,14 @@ collections:
       - label: Nagłówek H2
         name: h2
         widget: text
-        required: false
+        required: true
         hint: 'Jedno pełne zdanie, które samo odpowiada na pytanie rozdziału (cytowalne przez AI). Bez Entera. Słowa
           zakazane: senior, aktywny senior, podopieczny, osoba w wieku senioralnym, złota jesień, jesień życia,
           srebrna gospodarka, aktywizacja, monitoring, kontrola, nadzór, opiekun, kompleksowy, dedykowany, innowacyjny,
           nowoczesny, rewolucyjny.'
+        pattern:
+        - ^[^\n]+$
+        - Bez Entera
       - label: Zdjęcie rozdziału
         name: zdjecie
         widget: object
@@ -6999,7 +7020,7 @@ collections:
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
-          required: false
+          required: true
           hint: Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków.
             Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka.
           maxlength: 125
@@ -7043,7 +7064,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -7068,7 +7089,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -7123,7 +7144,7 @@ collections:
             - label: Zasada (nagłówek H3)
               name: naglowek
               widget: string
-              required: false
+              required: true
               hint: Bez numeru, szablon go dopisuje.
             - label: Lid H3
               name: lid
@@ -7165,7 +7186,7 @@ collections:
             - label: Kwestia
               name: kwestia
               widget: text
-              required: false
+              required: true
               hint: Bez cudzysłowu, szablon go dodaje.
             summary: '{{fields.kto}}: {{fields.kwestia}}'
             label_singular: Kwestia
@@ -7482,8 +7503,8 @@ collections:
         hint: 110–155 znaków. Pierwsze zdanie samo mówi, o czym jest strona (Google i AI). Bez Entera.
         maxlength: 160
         pattern:
-        - ^[^\n]{0,160}$
-        - Do 160 znaków, bez Entera
+        - ^([^\n]{110,160})?$
+        - 110–160 znaków, bez Entera
       - label: Obraz do udostępniania (1200 × 630)
         name: obraz_og
         widget: object
@@ -7608,7 +7629,7 @@ collections:
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
-          required: false
+          required: true
           hint: Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków.
             Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka.
           maxlength: 125
@@ -7652,7 +7673,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -7677,7 +7698,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -7732,7 +7753,7 @@ collections:
             - label: Zasada (nagłówek H3)
               name: naglowek
               widget: string
-              required: false
+              required: true
               hint: Bez numeru, szablon go dopisuje.
             - label: Lid H3
               name: lid
@@ -7774,7 +7795,7 @@ collections:
             - label: Kwestia
               name: kwestia
               widget: text
-              required: false
+              required: true
               hint: Bez cudzysłowu, szablon go dodaje.
             summary: '{{fields.kto}}: {{fields.kwestia}}'
             label_singular: Kwestia
@@ -8053,11 +8074,14 @@ collections:
       - label: Nagłówek H2
         name: h2
         widget: text
-        required: false
+        required: true
         hint: 'Jedno pełne zdanie, które samo odpowiada na pytanie rozdziału (cytowalne przez AI). Bez Entera. Słowa
           zakazane: senior, aktywny senior, podopieczny, osoba w wieku senioralnym, złota jesień, jesień życia,
           srebrna gospodarka, aktywizacja, monitoring, kontrola, nadzór, opiekun, kompleksowy, dedykowany, innowacyjny,
           nowoczesny, rewolucyjny.'
+        pattern:
+        - ^[^\n]+$
+        - Bez Entera
       - label: Zdjęcie rozdziału
         name: zdjecie
         widget: object
@@ -8073,7 +8097,7 @@ collections:
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
-          required: false
+          required: true
           hint: Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków.
             Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka.
           maxlength: 125
@@ -8117,7 +8141,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -8142,7 +8166,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -8197,7 +8221,7 @@ collections:
             - label: Zasada (nagłówek H3)
               name: naglowek
               widget: string
-              required: false
+              required: true
               hint: Bez numeru, szablon go dopisuje.
             - label: Lid H3
               name: lid
@@ -8239,7 +8263,7 @@ collections:
             - label: Kwestia
               name: kwestia
               widget: text
-              required: false
+              required: true
               hint: Bez cudzysłowu, szablon go dodaje.
             summary: '{{fields.kto}}: {{fields.kwestia}}'
             label_singular: Kwestia
@@ -8556,8 +8580,8 @@ collections:
         hint: 110–155 znaków. Pierwsze zdanie samo mówi, o czym jest strona (Google i AI). Bez Entera.
         maxlength: 160
         pattern:
-        - ^[^\n]{0,160}$
-        - Do 160 znaków, bez Entera
+        - ^([^\n]{110,160})?$
+        - 110–160 znaków, bez Entera
       - label: Obraz do udostępniania (1200 × 630)
         name: obraz_og
         widget: object
@@ -8682,7 +8706,7 @@ collections:
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
-          required: false
+          required: true
           hint: Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków.
             Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka.
           maxlength: 125
@@ -8726,7 +8750,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -8751,7 +8775,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -8806,7 +8830,7 @@ collections:
             - label: Zasada (nagłówek H3)
               name: naglowek
               widget: string
-              required: false
+              required: true
               hint: Bez numeru, szablon go dopisuje.
             - label: Lid H3
               name: lid
@@ -8848,7 +8872,7 @@ collections:
             - label: Kwestia
               name: kwestia
               widget: text
-              required: false
+              required: true
               hint: Bez cudzysłowu, szablon go dodaje.
             summary: '{{fields.kto}}: {{fields.kwestia}}'
             label_singular: Kwestia
@@ -9127,11 +9151,14 @@ collections:
       - label: Nagłówek H2
         name: h2
         widget: text
-        required: false
+        required: true
         hint: 'Jedno pełne zdanie, które samo odpowiada na pytanie rozdziału (cytowalne przez AI). Bez Entera. Słowa
           zakazane: senior, aktywny senior, podopieczny, osoba w wieku senioralnym, złota jesień, jesień życia,
           srebrna gospodarka, aktywizacja, monitoring, kontrola, nadzór, opiekun, kompleksowy, dedykowany, innowacyjny,
           nowoczesny, rewolucyjny.'
+        pattern:
+        - ^[^\n]+$
+        - Bez Entera
       - label: Zdjęcie rozdziału
         name: zdjecie
         widget: object
@@ -9147,7 +9174,7 @@ collections:
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
-          required: false
+          required: true
           hint: Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków.
             Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka.
           maxlength: 125
@@ -9191,7 +9218,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -9216,7 +9243,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -9271,7 +9298,7 @@ collections:
             - label: Zasada (nagłówek H3)
               name: naglowek
               widget: string
-              required: false
+              required: true
               hint: Bez numeru, szablon go dopisuje.
             - label: Lid H3
               name: lid
@@ -9313,7 +9340,7 @@ collections:
             - label: Kwestia
               name: kwestia
               widget: text
-              required: false
+              required: true
               hint: Bez cudzysłowu, szablon go dodaje.
             summary: '{{fields.kto}}: {{fields.kwestia}}'
             label_singular: Kwestia
@@ -9630,8 +9657,8 @@ collections:
         hint: 110–155 znaków. Pierwsze zdanie samo mówi, o czym jest strona (Google i AI). Bez Entera.
         maxlength: 160
         pattern:
-        - ^[^\n]{0,160}$
-        - Do 160 znaków, bez Entera
+        - ^([^\n]{110,160})?$
+        - 110–160 znaków, bez Entera
       - label: Obraz do udostępniania (1200 × 630)
         name: obraz_og
         widget: object
@@ -9756,7 +9783,7 @@ collections:
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
-          required: false
+          required: true
           hint: Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków.
             Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka.
           maxlength: 125
@@ -9800,7 +9827,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -9825,7 +9852,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -9880,7 +9907,7 @@ collections:
             - label: Zasada (nagłówek H3)
               name: naglowek
               widget: string
-              required: false
+              required: true
               hint: Bez numeru, szablon go dopisuje.
             - label: Lid H3
               name: lid
@@ -9922,7 +9949,7 @@ collections:
             - label: Kwestia
               name: kwestia
               widget: text
-              required: false
+              required: true
               hint: Bez cudzysłowu, szablon go dodaje.
             summary: '{{fields.kto}}: {{fields.kwestia}}'
             label_singular: Kwestia
@@ -10201,11 +10228,14 @@ collections:
       - label: Nagłówek H2
         name: h2
         widget: text
-        required: false
+        required: true
         hint: 'Jedno pełne zdanie, które samo odpowiada na pytanie rozdziału (cytowalne przez AI). Bez Entera. Słowa
           zakazane: senior, aktywny senior, podopieczny, osoba w wieku senioralnym, złota jesień, jesień życia,
           srebrna gospodarka, aktywizacja, monitoring, kontrola, nadzór, opiekun, kompleksowy, dedykowany, innowacyjny,
           nowoczesny, rewolucyjny.'
+        pattern:
+        - ^[^\n]+$
+        - Bez Entera
       - label: Zdjęcie rozdziału
         name: zdjecie
         widget: object
@@ -10221,7 +10251,7 @@ collections:
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
-          required: false
+          required: true
           hint: Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków.
             Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka.
           maxlength: 125
@@ -10265,7 +10295,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -10290,7 +10320,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -10345,7 +10375,7 @@ collections:
             - label: Zasada (nagłówek H3)
               name: naglowek
               widget: string
-              required: false
+              required: true
               hint: Bez numeru, szablon go dopisuje.
             - label: Lid H3
               name: lid
@@ -10387,7 +10417,7 @@ collections:
             - label: Kwestia
               name: kwestia
               widget: text
-              required: false
+              required: true
               hint: Bez cudzysłowu, szablon go dodaje.
             summary: '{{fields.kto}}: {{fields.kwestia}}'
             label_singular: Kwestia
@@ -10704,8 +10734,8 @@ collections:
         hint: 110–155 znaków. Pierwsze zdanie samo mówi, o czym jest strona (Google i AI). Bez Entera.
         maxlength: 160
         pattern:
-        - ^[^\n]{0,160}$
-        - Do 160 znaków, bez Entera
+        - ^([^\n]{110,160})?$
+        - 110–160 znaków, bez Entera
       - label: Obraz do udostępniania (1200 × 630)
         name: obraz_og
         widget: object
@@ -10830,7 +10860,7 @@ collections:
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
-          required: false
+          required: true
           hint: Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków.
             Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka.
           maxlength: 125
@@ -11027,7 +11057,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -11052,7 +11082,7 @@ collections:
           - label: Tekst
             name: tekst
             widget: markdown
-            required: false
+            required: true
             modes:
             - rich_text
             - raw
@@ -11107,7 +11137,7 @@ collections:
             - label: Zasada (nagłówek H3)
               name: naglowek
               widget: string
-              required: false
+              required: true
               hint: Bez numeru, szablon go dopisuje.
             - label: Lid H3
               name: lid
@@ -11149,7 +11179,7 @@ collections:
             - label: Kwestia
               name: kwestia
               widget: text
-              required: false
+              required: true
               hint: Bez cudzysłowu, szablon go dodaje.
             summary: '{{fields.kto}}: {{fields.kwestia}}'
             label_singular: Kwestia
@@ -11445,8 +11475,8 @@ collections:
         hint: 110–155 znaków. Pierwsze zdanie samo mówi, o czym jest strona (Google i AI). Bez Entera.
         maxlength: 160
         pattern:
-        - ^[^\n]{0,160}$
-        - Do 160 znaków, bez Entera
+        - ^([^\n]{110,160})?$
+        - 110–160 znaków, bez Entera
       - label: Obraz do udostępniania (1200 × 630)
         name: obraz_og
         widget: object
@@ -11607,7 +11637,7 @@ collections:
       - label: Tekst alternatywny (alt)
         name: alt
         widget: string
-        required: false
+        required: true
         hint: Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków. Nigdy
           „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka.
         maxlength: 125
@@ -11652,7 +11682,7 @@ collections:
         - label: Tekst
           name: tekst
           widget: markdown
-          required: false
+          required: true
           modes:
           - rich_text
           - raw
@@ -11677,7 +11707,7 @@ collections:
         - label: Tekst
           name: tekst
           widget: markdown
-          required: false
+          required: true
           modes:
           - rich_text
           - raw
@@ -11732,7 +11762,7 @@ collections:
           - label: Zasada (nagłówek H3)
             name: naglowek
             widget: string
-            required: false
+            required: true
             hint: Bez numeru, szablon go dopisuje.
           - label: Lid H3
             name: lid
@@ -11774,7 +11804,7 @@ collections:
           - label: Kwestia
             name: kwestia
             widget: text
-            required: false
+            required: true
             hint: Bez cudzysłowu, szablon go dodaje.
           summary: '{{fields.kto}}: {{fields.kwestia}}'
           label_singular: Kwestia
@@ -12017,11 +12047,14 @@ collections:
     - label: Nagłówek H2
       name: h2
       widget: text
-      required: false
+      required: true
       hint: 'Jedno pełne zdanie, które samo odpowiada na pytanie rozdziału (cytowalne przez AI). Bez Entera. Słowa
         zakazane: senior, aktywny senior, podopieczny, osoba w wieku senioralnym, złota jesień, jesień życia, srebrna
         gospodarka, aktywizacja, monitoring, kontrola, nadzór, opiekun, kompleksowy, dedykowany, innowacyjny, nowoczesny,
         rewolucyjny.'
+      pattern:
+      - ^[^\n]+$
+      - Bez Entera
     - label: Zdjęcie rozdziału
       name: zdjecie
       widget: object
@@ -12037,7 +12070,7 @@ collections:
       - label: Tekst alternatywny (alt)
         name: alt
         widget: string
-        required: false
+        required: true
         hint: Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków. Nigdy
           „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka.
         maxlength: 125
@@ -12081,7 +12114,7 @@ collections:
         - label: Tekst
           name: tekst
           widget: markdown
-          required: false
+          required: true
           modes:
           - rich_text
           - raw
@@ -12106,7 +12139,7 @@ collections:
         - label: Tekst
           name: tekst
           widget: markdown
-          required: false
+          required: true
           modes:
           - rich_text
           - raw
@@ -12161,7 +12194,7 @@ collections:
           - label: Zasada (nagłówek H3)
             name: naglowek
             widget: string
-            required: false
+            required: true
             hint: Bez numeru, szablon go dopisuje.
           - label: Lid H3
             name: lid
@@ -12203,7 +12236,7 @@ collections:
           - label: Kwestia
             name: kwestia
             widget: text
-            required: false
+            required: true
             hint: Bez cudzysłowu, szablon go dodaje.
           summary: '{{fields.kto}}: {{fields.kwestia}}'
           label_singular: Kwestia
@@ -12494,8 +12527,8 @@ collections:
       hint: 110–155 znaków. Pierwsze zdanie samo mówi, o czym jest strona (Google i AI). Bez Entera.
       maxlength: 160
       pattern:
-      - ^[^\n]{0,160}$
-      - Do 160 znaków, bez Entera
+      - ^([^\n]{110,160})?$
+      - 110–160 znaków, bez Entera
     - label: Obraz do udostępniania (1200 × 630)
       name: obraz_og
       widget: object

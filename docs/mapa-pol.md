@@ -43,7 +43,7 @@
 
 | Nr | Rozdział (spis treści) | Kotwica | Zdjęcie | Lid | Bloki w kolejności |
 |---|---|---|---|---|---|
-| 0 | Wejście | — | tak | — | Voice aside |
+| 0 | Wejście | — | tak | tak | — |
 | 1 | Czym są sezony | #czym-sa-sezony | — | tak | Tekst akapitu |
 | 2 | Tematy sezonów | #tematy-sezonow | tak | tak | Tekst akapitu, Karta cytatu |
 | 3 | Po sezonie | #po-sezonie | — | tak | Tekst akapitu, Karta cytatu |
