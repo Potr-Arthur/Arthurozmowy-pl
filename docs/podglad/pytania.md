@@ -4,7 +4,7 @@
 
 ## Metryczka warstwy wyszukiwarki
 
-- **Tytuł strony (61 zn.):** Pytania o arthurozmowy – cena, rozmowy z Arthurem, zgoda mamy  `seo.tytul`
+- **Tytuł strony (60 zn.):** Pytania o arthurozmowy: cena, rozmowy z Arthurem, zgoda mamy  `seo.tytul`
 - **Opis w wynikach (136 zn.):** Czym są arthurozmowy, ile kosztują, jak często Arthur dzwoni do mamy i czym różnią się od teleopieki? Odpowiadamy też na trudne pytania.  `seo.opis`
 - **Obraz do udostępniania:** `/images/og/arthurozmowy-og-mama-portret-usmiech.jpg` · alt: Mama o siwych włosach, w błękitnej jedwabnej bluzce, lekko się uśmiecha, patrząc prosto w obiektyw  `seo.obraz_og`
 - **Dane dla wyszukiwarek:** FAQPage, BreadcrumbList  `seo.schemat`
