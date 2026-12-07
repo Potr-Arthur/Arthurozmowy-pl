@@ -67,9 +67,9 @@ Na cenę składają się dwie rzeczy: liczba rozmów w tygodniu i długość jed
 
 **Karty ceny** `sekcje[1].bloki[1]`
 
-- Pakiet ekonomiczny – 279 zł miesięcznie, z VAT: 4–5 rozmów pełnych w miesiącu (co tydzień 1 rozmowa pełna)
-- Pakiet optymalny – 299 zł miesięcznie, z VAT: 4–5 rozmów pełnych i 4–5 rozmów podtrzymujących w miesiącu (co tydzień 1 rozmowa pełna i 1 podtrzymująca)
-- Pakiet rozszerzony – 349 zł miesięcznie, z VAT: 4–5 rozmów pełnych i 8–10 rozmów podtrzymujących w miesiącu (co tydzień 1 rozmowa pełna i 2 podtrzymujące)
+- Pakiet ekonomiczny – 279 zł miesięcznie, z VAT: 4–5 rozmów w miesiącu (w każdym tygodniu 1 rozmowa pełna)
+- Pakiet optymalny – 299 zł miesięcznie, z VAT: 8–10 rozmów w miesiącu (w każdym tygodniu 1 rozmowa pełna i 1 rozmowa podtrzymująca)
+- Pakiet rozszerzony – 349 zł miesięcznie, z VAT: 12–15 rozmów w miesiącu (w każdym tygodniu 1 rozmowa pełna i 2 podtrzymujące)
 
 Rozmowa pełna trwa około 30 minut, a rozmowa podtrzymująca około 10 minut.
 

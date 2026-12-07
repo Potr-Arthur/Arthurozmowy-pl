@@ -68,7 +68,7 @@ wezwania:
     przycisk: Umów mamie próbne arthurozmowy
     adres: /umow               # zamówienie jeszcze nie istnieje: przycisk nieaktywny
     # Druga linia zatwierdzonego wezwania (Księga, rozdz. 18). Pokazujemy ją tylko w sekcji ceny (objasnienie: true).
-    dopisek: Zobacz, ile będzie miała Ci do opowiedzenia.
+    dopisek: Zobacz, ile będzie miała Ci po nich do opowiedzenia.
   napisz:
     # Otwiera okienko „Napisz do nas” (okno_kontaktu).
     przycisk: Napisz do nas
@@ -108,8 +108,8 @@ okno_kontaktu:
 
 # Jedno źródło cen dla kart ceny na stronie głównej i na stronie Jak korzystać oraz dla danych strukturalnych (Offer).
 # Jednostką jest tydzień (decyzja z 16.11.2026): pola liczbowe to liczba rozmów w tygodniu i muszą się zgadzać z polem „rytm”.
-# Pole „opis” to liczby w miesiącu (4–5 tygodni), gotowy tekst karty, bo polska odmiana liczebników
-# nie powinna zależeć od kodu szablonu. W miesiącu z pięcioma tygodniami mama ma pięć terminów bez dopłaty.
+# Pole „opis” to łączna liczba rozmów w miesiącu (4–5 tygodni), gotowy tekst karty, bo polska odmiana liczebników
+# nie powinna zależeć od kodu szablonu. Na karcie stoi wyżej i większe niż rytm (redakcja Piotra z 7.12.2026). W miesiącu z pięcioma tygodniami mama ma pięć terminów bez dopłaty.
 pakiety:
   waluta: PLN
   okres: miesięcznie, z VAT
@@ -119,22 +119,22 @@ pakiety:
     - cena: 279
       rozmowy_pelne: 1
       rozmowy_podtrzymujace: 0
-      opis: 4–5 rozmów pełnych w miesiącu
-      rytm: co tydzień 1 rozmowa pełna
+      opis: 4–5 rozmów w miesiącu
+      rytm: W każdym tygodniu 1 rozmowa pełna
       nazwa: pakiet ekonomiczny
       polecany: false
     - cena: 299
       rozmowy_pelne: 1
       rozmowy_podtrzymujace: 1
-      opis: 4–5 rozmów pełnych i 4–5 rozmów podtrzymujących w miesiącu
-      rytm: co tydzień 1 rozmowa pełna i 1 podtrzymująca
+      opis: 8–10 rozmów w miesiącu
+      rytm: W każdym tygodniu 1 rozmowa pełna i 1 rozmowa podtrzymująca
       nazwa: pakiet optymalny
       polecany: true
     - cena: 349
       rozmowy_pelne: 1
       rozmowy_podtrzymujace: 2
-      opis: 4–5 rozmów pełnych i 8–10 rozmów podtrzymujących w miesiącu
-      rytm: co tydzień 1 rozmowa pełna i 2 podtrzymujące
+      opis: 12–15 rozmów w miesiącu
+      rytm: W każdym tygodniu 1 rozmowa pełna i 2 podtrzymujące
       nazwa: pakiet rozszerzony
       polecany: false
 

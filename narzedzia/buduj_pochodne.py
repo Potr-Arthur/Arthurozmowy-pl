@@ -65,6 +65,10 @@ def czysty(tx):
     tx = tx.replace("**", "")
     return re.sub(r"\n{2,}", "\n\n", tx).strip()
 
+def mala(tx):
+    return tx[:1].lower() + tx[1:] if tx else tx
+
+
 def wielka(tx):
     return tx[:1].upper() + tx[1:]
 
@@ -114,7 +118,7 @@ def bloki_md(bloki, pref):
                 o += [bl["wstep"], ""]
             o += [f"> {x}  " for x in repliki_txt(bl)] + [""]
         elif typ == "cennik":
-            o += [f"- {wielka(pk['nazwa'])} – {pk['cena']} zł {ust['pakiety']['okres']}: {pk['opis']} ({pk['rytm']})" for pk in ust["pakiety"]["lista"]]
+            o += [f"- {wielka(pk['nazwa'])} – {pk['cena']} zł {ust['pakiety']['okres']}: {pk['opis']} ({mala(pk['rytm'])})" for pk in ust["pakiety"]["lista"]]
             o += ["", ust["pakiety"]["dlugosc"]]
             o += ["", "*Pakiety z Ustawień → Pakiety i ceny*", ""]
         elif typ == "link":
@@ -238,7 +242,7 @@ org = {"@type": "Organization", "@id": ORG_ID, "name": F["nazwa"], "url": DOM + 
        "founder": {"@id": OS_ID}}
 witryna = {"@type": "WebSite", "@id": WEB_ID, "url": DOM + "/", "name": ust["marka"]["nazwa"],
            "inLanguage": ust["marka"]["jezyk"], "publisher": {"@id": ORG_ID}}
-oferty = [{"@type": "Offer", "name": f"{wielka(p['nazwa'])}: {p['cena']} zł miesięcznie, {p['rytm']} ({p['opis']})",
+oferty = [{"@type": "Offer", "name": f"{wielka(p['nazwa'])}: {p['cena']} zł miesięcznie, {p['opis']} ({mala(p['rytm'])})",
            "price": str(p["cena"]), "priceCurrency": ust["pakiety"]["waluta"],
            "priceSpecification": {"@type": "UnitPriceSpecification", "price": p["cena"],
                                   "priceCurrency": ust["pakiety"]["waluta"], "unitCode": "MON",
@@ -311,7 +315,7 @@ l = [f"# {ust['marka']['nazwa']}", "", f"> {ust['marka']['definicja']}", "",
      f"- Usługę świadczy firma {FIRMA}.",
      "- Usługę zamawia i opłaca osoba dorosła, zwykle córka albo syn, a z Arthurem rozmawia mama, tylko za swoją zgodą.",
      "- Arthur jest programem opartym na sztucznej inteligencji i nigdy nie udaje człowieka.",
-     "- Pakiety: " + "; ".join(f"{p['nazwa']} {p['cena']} zł miesięcznie z VAT: {p['rytm']}, czyli {p['opis']}" for p in ust["pakiety"]["lista"]) + ".",
+     "- Pakiety: " + "; ".join(f"{p['nazwa']} {p['cena']} zł miesięcznie z VAT: {p['opis']} ({mala(p['rytm'])})" for p in ust["pakiety"]["lista"]) + ".",
      "- Arthur dzwoni w stałym dniu i o stałej godzinie, które wybiera mama. " + ust["pakiety"]["dlugosc"],
      "- Dwie pierwsze rozmowy są próbne i bezpłatne, bez wyboru pakietu i bez karty. Rezygnacja w panelu klienta (kliknięcie i potwierdzenie) ma 14-dniowy okres wypowiedzenia.",
      "- Granice: Arthur nie zastępuje pomocy w domu, przycisku SOS ani lekarza, nie wie, co dzieje się u mamy między rozmowami, "
