@@ -6,18 +6,17 @@
 
 | Nr | Rozdział (spis treści) | Kotwica | Zdjęcie | Lid | Bloki w kolejności |
 |---|---|---|---|---|---|
-| 0 | Wejście | #jej-sprawy | tak | tak | Tekst akapitu, Voice aside, Przycisk CTA (Porozmawiaj z Arthurem) |
-| 1 | Jak działa Arthur | #jak-dziala-arthur | tak | tak | Tekst akapitu, Lista, Karta cytatu, Link wewnętrzny |
+| 0 | Wejście | #arthurozmowy-rozmowy-z-arthurem | tak | tak | Tekst akapitu, Voice aside, Przycisk CTA (Porozmawiaj z Arthurem) |
+| 1 | Jak działa Arthur | #jak-dziala-arthur | tak | tak | Tekst akapitu, Karta cytatu, Link wewnętrzny |
 | 2 | Sezony | #sezony | — | tak | Tekst akapitu, Link wewnętrzny |
 | 3 | Czemu służą arthurozmowy? | #czemu-sluza-arthurozmowy | tak | tak | Tekst akapitu, Voice aside |
-| 4 | Dostępność | #dostepnosc | — | tak | Tekst akapitu |
-| 5 | Spokój | #spokoj | tak | tak | Tekst akapitu, Link wewnętrzny |
-| 6 | Porozmawiaj z Arthurem | #porozmawiaj-z-arthurem | — | tak | Tekst akapitu, Voice aside, Przycisk CTA (Porozmawiaj z Arthurem) |
-| 7 | Czego nie obiecujemy | #czego-nie-obiecujemy | — | tak | Tekst akapitu, Link wewnętrzny |
-| 8 | Bezpieczeństwo | #bezpieczenstwo | — | tak | Tekst akapitu, Voice aside, Link wewnętrzny |
-| 9 | Jak korzystać | #jak-korzystac | — | tak | Tekst akapitu, Link wewnętrzny |
-| 10 | Cena | #cena | — | tak | Karty ceny, Tekst akapitu, Przycisk CTA (Umów mamie próbne arthurozmowy) |
-| 11 | Jak rozmawiać z mamą | #jak-rozmawiac-z-mama | — | tak | Tekst akapitu, Link wewnętrzny, Przycisk CTA (Umów mamie próbne arthurozmowy) |
+| 4 | Spokój | #spokoj | tak | tak | Tekst akapitu, Voice aside, Link wewnętrzny |
+| 5 | Porozmawiaj z Arthurem | #porozmawiaj-z-arthurem | — | tak | Tekst akapitu, Przycisk CTA (Porozmawiaj z Arthurem) |
+| 6 | Czego nie obiecujemy | #czego-nie-obiecujemy | — | tak | Tekst akapitu, Link wewnętrzny |
+| 7 | Bezpieczeństwo | #bezpieczenstwo | — | tak | Tekst akapitu, Voice aside, Link wewnętrzny |
+| 8 | Jak korzystać | #jak-korzystac | — | tak | Tekst akapitu, Link wewnętrzny |
+| 9 | Cena | #cena | — | tak | Karty ceny, Tekst akapitu, Przycisk CTA (Umów mamie próbne arthurozmowy) |
+| 10 | Jak rozmawiać z mamą | #jak-rozmawiac-z-mama | — | tak | Tekst akapitu, Voice aside, Link wewnętrzny, Przycisk CTA (Umów mamie próbne arthurozmowy) |
 
 ## O nas · `/o-nas` · `src/content/strony/o-nas.yml`
 

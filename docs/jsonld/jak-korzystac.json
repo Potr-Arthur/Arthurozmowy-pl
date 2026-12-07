@@ -34,7 +34,7 @@
       "offers": [
         {
           "@type": "Offer",
-          "name": "Pakiet ekonomiczny: 279 zł miesięcznie, co tydzień 1 rozmowa pełna (4–5 rozmów pełnych w miesiącu)",
+          "name": "Pakiet ekonomiczny: 279 zł miesięcznie, 4–5 rozmów w miesiącu (w każdym tygodniu 1 rozmowa pełna)",
           "price": "279",
           "priceCurrency": "PLN",
           "priceSpecification": {
@@ -51,7 +51,7 @@
         },
         {
           "@type": "Offer",
-          "name": "Pakiet optymalny: 299 zł miesięcznie, co tydzień 1 rozmowa pełna i 1 podtrzymująca (4–5 rozmów pełnych i 4–5 rozmów podtrzymujących w miesiącu)",
+          "name": "Pakiet optymalny: 299 zł miesięcznie, 8–10 rozmów w miesiącu (w każdym tygodniu 1 rozmowa pełna i 1 rozmowa podtrzymująca)",
           "price": "299",
           "priceCurrency": "PLN",
           "priceSpecification": {
@@ -68,7 +68,7 @@
         },
         {
           "@type": "Offer",
-          "name": "Pakiet rozszerzony: 349 zł miesięcznie, co tydzień 1 rozmowa pełna i 2 podtrzymujące (4–5 rozmów pełnych i 8–10 rozmów podtrzymujących w miesiącu)",
+          "name": "Pakiet rozszerzony: 349 zł miesięcznie, 12–15 rozmów w miesiącu (w każdym tygodniu 1 rozmowa pełna i 2 podtrzymujące)",
           "price": "349",
           "priceCurrency": "PLN",
           "priceSpecification": {
