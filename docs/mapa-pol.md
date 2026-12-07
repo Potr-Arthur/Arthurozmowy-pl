@@ -31,11 +31,11 @@
 
 | Nr | Rozdział (spis treści) | Kotwica | Zdjęcie | Lid | Bloki w kolejności |
 |---|---|---|---|---|---|
-| 0 | Wejście | — | tak | tak | Tekst akapitu, Voice aside, Tekst akapitu, Przycisk CTA (Porozmawiaj z Arthurem) |
+| 0 | Wejście | — | tak | tak | Tekst akapitu, Voice aside, Przycisk CTA (Porozmawiaj z Arthurem) |
 | 1 | Stały termin | #staly-termin | — | tak | Tekst akapitu, Voice aside |
 | 2 | Zasady rozmowy | #zasady-rozmowy | — | — | Zasady (H3) |
 | 3 | Ciągłość rozmów | #ciaglosc-rozmow | tak | tak | Tekst akapitu, Karta cytatu, Link wewnętrzny |
-| 4 | Poufność | #poufnosc | — | tak | Tekst akapitu, Link wewnętrzny |
+| 4 | Poufność | #poufnosc | — | tak | Tekst akapitu, Voice aside, Link wewnętrzny |
 | 5 | (poza spisem) | #najczestsze-pytania | — | — | Najczęstsze pytania (akordeon), Przycisk CTA (Porozmawiaj z Arthurem) |
 
 ## Sezony · `/sezony` · `src/content/strony/sezony.yml`

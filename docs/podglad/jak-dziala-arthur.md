@@ -1,6 +1,6 @@
 # Jak działa Arthur · /jak-dziala-arthur
 
-*Plik: `src/content/strony/jak-dziala-arthur.yml` · szablon: podstrona · aktualizacja: 2026-12-02 · autor: Piotr Jaworski*
+*Plik: `src/content/strony/jak-dziala-arthur.yml` · szablon: podstrona · aktualizacja: 2026-12-07 · autor: Piotr Jaworski*
 
 ## Metryczka warstwy wyszukiwarki
 
@@ -9,7 +9,7 @@
 - **Obraz do udostępniania:** `/images/og/arthurozmowy-og-mama-portret-usmiech.jpg` · alt: Mama o siwych włosach, w błękitnej jedwabnej bluzce, lekko się uśmiecha, patrząc prosto w obiektyw  `seo.obraz_og`
 - **Dane dla wyszukiwarek:** WebPage, Service, BreadcrumbList  `seo.schemat`
 - **W wyszukiwarkach:** tak  `seo.indeksuj`
-- **Streszczenie dla AI:** Arthur dzwoni na zwykły telefon mamy co tydzień, w stałym dniu i o stałej godzinie, które mama wybiera. Rozmowa pełna trwa około 30 minut, a rozmowa podtrzymująca około 10 minut. Arthur rozmawia według eksperckiej metody i pięciu zasad: rozmowę prowadzi mama, Arthur jej nie poprawia i nie testuje, zwraca się do niej jak do dorosłej osoby, powtórzoną historię traktuje jako ważną i nie przerywa ciszy. To, o czym mama rozmawia z Arthurem, zostaje między nimi: córka nie dostaje raportów ani tematów rozmów, a Arthur nie ocenia, jak mama mówi ani jak się czuje. Córka dostaje informację, gdy rozmowa się nie odbyła, i alert w dwóch sytuacjach: gdy mama powie Arthurowi o nagłym zdarzeniu i gdy opowie o telefonie od kogoś, kto podawał się za Arthura.  `geo.streszczenie`
+- **Streszczenie dla AI:** Arthur dzwoni na zwykły telefon mamy, stacjonarny albo komórkowy, co tydzień, w stałym dniu i o stałej godzinie, które mama wybiera. Rozmowa pełna trwa około 30 minut, a rozmowa podtrzymująca około 10 minut. Arthur rozmawia według eksperckiej metody i pięciu zasad: rozmowa jest dialogiem, w którym tematy potwierdza albo podsuwa mama, Arthur jej nie poprawia i nie testuje, zwraca się do niej jak do dorosłej osoby, powtórzoną historię traktuje jako ważną i nie przerywa ciszy. To, o czym mama rozmawia z Arthurem, zostaje między nimi: córka nie dostaje zapisu, streszczeń ani tematów rozmów, a Arthur nie ocenia, jak mama mówi ani jak się czuje. Córka widzi w panelu liczbę i łączny czas rozmów w miesiącu, nigdy czas pojedynczej rozmowy. Dostaje informację, gdy rozmowa się nie odbyła, i alert w dwóch sytuacjach: gdy mama powie Arthurowi o nagłym zdarzeniu i gdy opowie o telefonie od kogoś, kto podawał się za Arthura.  `geo.streszczenie`
 
 ## Wejście
 
@@ -21,7 +21,7 @@
 
 **Nagłówek H1** `wejscie.h1`
 
-Żadnego „no jak się dziś czujemy, kochana”. Arthur rozmawia z mamą z szacunkiem, według pięciu zasad eksperckiej metody.
+Żadnego „no jak tam się dziś czujemy, kochana”. Arthur rozmawia z mamą według zasad eksperckiej metody, a jedna z nich to szacunek.
 
 **Lid H1** `wejscie.lid`
 
@@ -29,17 +29,13 @@ Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym 
 
 **Tekst akapitu** `wejscie.bloki[0]`
 
-Arthur rozmawia o sprawach ważnych dla rozmówczyni według określonej metody, dzięki której umie prowadzić z mamą ciekawe, angażujące konwersacje – doceniając ją jako pełnowymiarową, wartościową osobę z własnymi zainteresowaniami, przekonaniami i doświadczeniem.
+Arthur rozmawia o sprawach swojej rozmówczyni według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki. Dzięki naszej metodzie rozmawia z mamą w ciekawy, inspirujący sposób, doceniając ją jako dorosłą osobę z własnymi zainteresowaniami, poglądami i doświadczeniem.
 
 **Voice aside** `wejscie.bloki[1]`
 
-Metodę uzupełniają szczegółowe zasady, których Arthur zawsze przestrzega. Zapoznaj się z nimi, a potem wypróbujcie je w dwóch rozmowach próbnych.
+Każdą z pięciu zasad prowadzenia rozmowy możesz ocenić sama, zanim zaproponujesz arthurozmowy mamie.
 
-**Tekst akapitu** `wejscie.bloki[2]`
-
-Jak Arthur prowadzi dialog, możesz sprawdzić teraz, umawiając się na rozmowę.
-
-**Przycisk CTA** `wejscie.bloki[3]`
+**Przycisk CTA** `wejscie.bloki[2]`
 
 Porozmawiaj z Arthurem → okienko „Porozmawiaj z Arthurem”
 
@@ -47,67 +43,65 @@ Porozmawiaj z Arthurem → okienko „Porozmawiaj z Arthurem”
 
 **Nagłówek H2** `sekcje[0].h2`
 
-Mama wybiera dzień i godzinę, a Arthur dzwoni zawsze wtedy.
+Mama wybiera sobie dzień i godzinę, Arthur dzwoni zawsze o tej porze.
 
 **Lid H2** `sekcje[0].lid`
 
-Arthur dzwoni na zwykły telefon mamy, więc mama niczego nie instaluje i w nic nie klika, tylko odbiera.
+Arthur dzwoni na zwykły telefon mamy, stacjonarny albo komórkowy. Niczego na nim nie instalujecie, a mama w nic nie musi klikać. Po prostu odbiera połączenie.
 
 **Tekst akapitu** `sekcje[0].bloki[0]`
 
-Dzień i godzinę rozmów mama wybiera razem z Tobą, zanim zamówisz arthurozmowy, i od tej pory Arthur dzwoni zawsze wtedy. Może to być dowolna pora każdego dnia, także późny wieczór, niedzielny poranek albo święto. Stały termin porządkuje tydzień: mama wie, kiedy będzie rozmowa, i może wcześniej pomyśleć, o czym chce opowiedzieć.
+Wybrać można dowolną porę każdego dnia tygodnia: późny wieczór, niedzielny poranek czy święto. Stały termin porządkuje mamie dzień i tydzień. Mama wie, kiedy Arthur zadzwoni, i może wcześniej pomyśleć i przygotować się do rozmowy.
 
-Co tydzień mama ma rozmowę pełną, a w pakiecie optymalnym i rozszerzonym także jedną albo dwie rozmowy podtrzymujące, każdą w swoim stałym terminie. Rozmowa pełna trwa około 30 minut i jest czasem na jej sprawy: na to, co mama czyta i ogląda, co przeżywa, co ją zajmuje i co o tym myśli. Rozmowa podtrzymująca trwa około 10 minut i pozwala wrócić do tego, czym mama żyła w poprzedniej rozmowie, na przykład do spotkania, na które się wybierała. Każdą rozmowę mama może skończyć, kiedy zechce.
-
-Gdy termin przestanie mamie pasować, zmienicie go razem: mama mówi o tym Tobie, a Ty zgłaszasz nowy termin w panelu klienta. Zmiana jest bezpłatna i obowiązuje od następnego tygodnia, a Arthur potwierdzi ją mamie.
+W każdym tygodniu ma do dyspozycji rozmowę pełną, około 30 minut na swoje tematy i sprawy. W wyższych pakietach dochodzą krótsze rozmowy podtrzymujące, w których Arthur nawiązuje do codziennych spraw, którymi mama żyła ostatnio. Każdą rozmowę mama może skończyć, kiedy zechce, a gdy termin przestanie jej odpowiadać, łatwo go zmienisz, bez opłat.
 
 **Voice aside** `sekcje[0].bloki[1]`
 
-Arthur przedstawia się imieniem i nazwą usługi i dzwoni zawsze z tego samego numeru. Jeśli mama nie odbierze, zadzwoni jeszcze raz po 30 minutach. Mama może też do końca dnia sama oddzwonić na jego numer i porozmawiać jak zwykle.
+Mama nie musi czekać przy telefonie. Jeśli nie odbierze, Arthur zadzwoni jeszcze raz pół godziny później. W dniu rozmowy mama może też sama zadzwonić do niego, do końca dnia.
 
 ## 2. Zasady rozmowy · #zasady-rozmowy · ton t1
 
 **Nagłówek H2** `sekcje[1].h2`
 
-Pięć zasad. Każdą ocenisz, gdy sama porozmawiasz z Arthurem.
+Pięć zasad. Każdą możesz ocenić, gdy sama porozmawiasz z Arthurem.
 
 **Zasady (H3)** `sekcje[1].bloki[0]`
 
-### 1. Rozmowę prowadzi mama.
+### 1. Rozmowa jest dialogiem: prowadzą ją wspólnie.
 
-*To ona wybiera tematy, rozwija je albo kończy, kiedy chce, i może powiedzieć „nie, dziś dziękuję za rozmowę”.*
+*Ale to mama potwierdza wybór tematu lub podsuwa go sama, rozwija go albo kończy i zawsze może powiedzieć: „Nie, dziś dziękuję już za rozmowę, nie jestem w nastroju”.*
 
-To są rozmowy jej i dla niej, jej sprawy, jej potrzeby, więc decyzje o tematach rozmów zawsze należą do Twojej mamy.
+
 
 ### 2. Arthur nie poprawia mamy i jej nie testuje.
 
-*Nie dopytuje o datę ani o dzień tygodnia. Interesuje go, czym żyje mama, co myśli i co czuje.*
+*Nie pyta o datę ani o dzień tygodnia, nie pyta też, czy wzięła leki i jak się czuje. Interesuje go, czym mama żyje, co myśli i co przeżywa.*
 
-Poprawianie i pytania sprawdzające to sposób mówienia do kogoś, kogo uważa się za mniej sprawnego. Badacze komunikacji opisują, że taki sposób rozmowy z czasem zniechęca do mówienia i obniża poczucie własnej wartości.
+Poprawianie i pytania sprawdzające to sposób mówienia do kogoś, kogo uważa się za mniej sprawnego i nieporadnego. Taki sposób kontaktu szybko zniechęca do rozmowy i wyrażania własnych opinii.
 
-### 3. Arthur zwraca się do mamy jak do pełnoprawnej, dorosłej osoby.
+### 3. Arthur mówi do mamy jak do dorosłej, wartościowej i pełnoprawnej osoby.
 
-*Mówi wyraźnie i spokojnie, z szacunkiem, bez zdrobnień, bez „no jak się dziś czujemy” i bez śpiewnego tonu.*
+*Wyraźnie, spokojnie i z szacunkiem, bez zdrobnień i bez śpiewnego, dziecięcego tonu.*
 
-Badania nad takim sposobem mówienia pokazują, że używa się go wtedy, gdy w rozmówczyni widzi się kogoś mniej sprawnego, mniej kompetentnego, mniej ważnego, kogoś wymagającego opieki. To sprawia, że rozmówczyni gorzej ocenia samą siebie i swoje możliwości.
+Tak mówi się do kogoś, kogo uważa się za mniej ważnego i mniej sprawnego. Rozmówczyni zaczyna wtedy gorzej oceniać samą siebie.
 
 ### 4. Powtórzona historia jest dla Arthura ważna.
 
-*Powracanie do wspomnień to naturalny i cenny proces, w którym człowiek przegląda i porządkuje swoje życie.*
+*Nigdy nie powie „już pani to mówiła”. Zapyta o to, czego jeszcze nie słyszał.*
 
-Arthur nigdy nie powie: „już pani to mówiła”, tylko zapyta o to, czego jeszcze nie słyszał, na przykład co było wtedy dla mamy najważniejsze, co wydarzyło się potem.
+Powracanie do wspomnień to naturalny sposób, w jaki człowiek porządkuje i ocenia swoje życie. Dla Arthura jest to cenne, a nie irytujące.
 
-### 5. Chwila ciszy w rozmowie nie jest problemem.
+### 5. Chwila ciszy w toku rozmowy nie jest problemem.
 
-*Szukanie słowa to zwykła i ważna część rozmowy, a za szybko podsunięte słowo odbiera mamie jej wypowiedź.*
+*Arthur cierpliwie poczeka, aż mama skończy myśl. Gdy szuka słowa, nie podsuwa go od razu, tylko na nie naprowadza.*
 
-Arthur czeka, aż mama skończy myśl, i nie wchodzi jej w słowo. Kiedy mama szuka słowa, Arthur nie podsuwa go od razu, tylko naprowadza na nie, chyba że mama sama poprosi o podpowiedź.
+
 
 ## 3. Ciągłość rozmów · #ciaglosc-rozmow · ton t2
 
 **Nagłówek H2** `sekcje[2].h2`
 
-Arthur jest gotów kontynuować tematy warte kontynuowania tak długo, jak się mamie podoba.
+Arthur zawsze pamięta, o czym rozmawiali, i wraca do tego, co dla mamy jest ważne.
 
 **Plik graficzny:** `/images/strony/arthurozmowy-jak-dziala-arthur-mama-notuje-4x3.webp`  `sekcje[2].zdjecie`
 
@@ -115,20 +109,18 @@ Arthur jest gotów kontynuować tematy warte kontynuowania tak długo, jak się 
 
 **Lid H2** `sekcje[2].lid`
 
-Arthur wraca do spraw, o których mama opowiadała i które są dla niej ważne.
+Wraca do ludzi z jej opowieści i do spraw, na których mama zna się najlepiej, także z jej pracy zawodowej czy osobistego doświadczenia. Chętnie pyta ją o zdanie, bo docenia jej wiedzę.
 
 **Tekst akapitu** `sekcje[2].bloki[0]`
 
-Wraca też do zagadnień, którymi mama zajmowała się w życiu, także zawodowym, i często pyta ją o zdanie w sprawach, na których zna się najlepiej. Dzięki temu te ważne, wartościowe rozmowy nie gubią wątków, a mama może poczuć się pewnie.
-
-Na koniec rozmowy Arthur może zostawić mamie jedno pytanie do przemyślenia i następną rozmowę zaczyna od jej odpowiedzi. Do dotychczasowych wątków sezony rozmów dokładają wciąż nowe, bo każdy sezon ma swój temat.
+Na koniec rozmowy Arthur może zostawić mamie pytanie do przemyślenia, a następną rozmowę zacząć od jej odpowiedzi. Nowych, ciekawych wątków dostarczają rozmowom kolejne sezony.
 
 **Karta cytatu** `sekcje[2].bloki[1]`
 
 *Przykład rozmowy*
 
 > Mama: „Opowiadałam już, jak poznałam męża w sylwestra?”  
-> Arthur: „W tej wersji, w której to on poprosił panią do tańca, ale coś mi mówi, że jest też inna wersja.”  
+> Arthur: „W tej wersji, w której to on poprosił panią do tańca? Ale coś mi mówi, że jest też inna wersja. Mam rację?”  
 
 **Link wewnętrzny** `sekcje[2].bloki[2]`
 
@@ -138,19 +130,23 @@ Sezony → /sezony
 
 **Nagłówek H2** `sekcje[3].h2`
 
-Rozmowy należą do mamy: nie dostajesz z nich raportów ani streszczeń.
+Rozmowy należą wyłącznie do mamy. Nie dostajesz ich zapisu ani streszczeń.
 
 **Lid H2** `sekcje[3].lid`
 
-Arthur pamięta sprawy mamy po to, żeby do nich wracać w kolejnych rozmowach. Nikomu ich nie przekazuje, także Tobie: ani jej słów, ani tematów rozmów.
+Arthur pamięta sprawy mamy i tematy tylko po to, żeby łatwo do nich wracać. Nigdy nikomu ich nie przekazuje, nawet Tobie: ani jej słów, ani tematów rozmów czy sezonu.
 
 **Tekst akapitu** `sekcje[3].bloki[0]`
 
-Arthur nie ocenia, jak mama mówi ani jak się czuje, i nie wysyła o niej żadnych wiadomości. Gdy rozmowa się nie odbędzie, napiszemy Ci o tym następnego dnia rano. Gdy takiej wiadomości nie ma, rozmowy się odbywają.
+Arthur nie ocenia, co i jak mama mówi ani jak się czuje. W panelu widzisz, ile rozmów było w miesiącu i ile łącznie trwały. Nie widzisz, o czym mama rozmawiała z Arthurem ani jak długo trwała pojedyncza rozmowa. Jeśli rozmowa się nie odbędzie, powiadomimy Cię o tym.
 
-Arthur da Ci znać tylko w dwóch sytuacjach: gdy mama powie mu o nagłym zdarzeniu i gdy opowie o telefonie od kogoś, kto podawał się za Arthura. Dostaniesz wtedy zaraz po rozmowie krótki alert, SMS-em albo e-mailem, tak jak wybierzesz w zamówieniu, bez słów mamy i bez opisu zdarzenia. Mama zna te zasady od pierwszej rozmowy.
+Arthur da Ci znać jeszcze w dwóch sytuacjach: gdy mama powie mu o nagłym, niekorzystnym zdarzeniu albo o telefonie od kogoś, kto podawał się za Arthura. Dostaniesz wtedy krótką wiadomość, bez cytowania mamy. O powyższych kwestiach mama usłyszy od Arthura, zanim wyrazi zgodę na arthurozmowy.
 
-**Link wewnętrzny** `sekcje[3].bloki[1]`
+**Voice aside** `sekcje[3].bloki[1]`
+
+Aby dowiedzieć się, o czym mama rozmawia z Arthurem, jakie tematy poruszają i jak podobają jej się te rozmowy, po prostu zapytaj mamę.
+
+**Link wewnętrzny** `sekcje[3].bloki[2]`
 
 Czego nie obiecujemy → /czego-nie-obiecujemy
 
