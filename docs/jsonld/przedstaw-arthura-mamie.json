@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://arthurozmowy.pl/przedstaw-arthura-mamie#strona",
+      "url": "https://arthurozmowy.pl/przedstaw-arthura-mamie",
+      "name": "Przedstaw Arthura mamie – jak opowiedzieć o arthurozmowach",
+      "description": "Jak powiedzieć mamie o arthurozmowach: kim jest Arthur, czym ją zaciekawi, co zostaje między nimi i dlaczego to ona decyduje. Siedem kroków i przykłady.",
+      "inLanguage": "pl-PL",
+      "isPartOf": {
+        "@id": "https://arthurozmowy.pl/#witryna"
+      },
+      "about": {
+        "@id": "https://arthurozmowy.pl/#usluga"
+      },
+      "dateModified": "2026-12-08",
+      "author": {
+        "@id": "https://arthurozmowy.pl/o-nas#piotr-jaworski"
+      },
+      "primaryImageOfPage": "https://arthurozmowy.pl/images/og/arthurozmowy-og-mama-portret-usmiech.jpg"
+    },
+    {
+      "@type": "HowTo",
+      "name": "Jak opowiedzieć mamie o Arthurze, żeby sama zdecydowała, czy chce z nim rozmawiać.",
+      "description": "Arthurozmowy są dla mamy, więc bez jej zgody się nie zaczną. Oto siedem kroków: co mama ma prawo wiedzieć, zanim zdecyduje, i jak jej o tym opowiedzieć po swojemu.",
+      "inLanguage": "pl-PL",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Najpierw sama porozmawiaj z Arthurem.",
+          "text": "Porozmawiaj z nim o swoich sprawach, tak jak później rozmawiać będzie z nim mama. Przekonasz się, jak mówi, jak słucha i czy rozmowa z nim jest ciekawa. Wtedy opowiesz o nim mamie z własnego doświadczenia.",
+          "url": "https://arthurozmowy.pl/przedstaw-arthura-mamie#porozmawiaj-z-arthurem"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Powiedz mamie od razu, że Arthur jest programem, a nie człowiekiem.",
+          "text": "Arthur jest programem opartym na sztucznej inteligencji, który powstał, by ciekawie rozmawiać przez telefon. Nigdy nie udaje człowieka i zapytany o to zawsze odpowie prawdę. Ważne jednak, żeby mama już na samym początku dowiedziała się o tym od Ciebie.",
+          "url": "https://arthurozmowy.pl/przedstaw-arthura-mamie#powiedz-ze-to-program"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Nie mów mamie „to dla twojego dobra”. Powiedz „to cię zaciekawi”.",
+          "text": "Arthur dzwoni, żeby rozmawiać z mamą o niej samej: o jej sprawach i przemyśleniach, o książce, którą czyta, o pracy, na której zna się najlepiej, i o życiu. Opowiedz o nim tak, jak poleca się coś nowego i ciekawego, a nie coś, co ma w czymś pomagać. Wspomnij, jak działają arthurozmowy, o nowych, ciekawych tematach i o tym, że tematy rozmów mama wybiera sama, a terminy ustalicie razem. Najprościej opowiedz albo przeczytaj mamie o Arthurze i poproś ją o opinię. Wtedy sama oceni tę nowość i nie będzie pod presją, żeby przyjąć coś, co proponuje jej córka.",
+          "url": "https://arthurozmowy.pl/przedstaw-arthura-mamie#zaciekaw-mame"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Powiedz mamie, że jej rozmowy z Arthurem to będzie wyłącznie jej sprawa.",
+          "text": "Nikt nigdy nie dostanie zapisu, streszczeń ani tematów rozmów. Ani jednego słowa. Arthur nie ocenia też, jak i o czym mama mówi ani jakie tematy porusza. Powiedz jej, że dowiesz się jedynie, ile rozmów było w miesiącu i ile łącznie trwały. Poinformuj ją, że dostaniesz też wiadomość, gdy rozmowa się nie odbędzie, i alert w dwóch sytuacjach: gdy mama powie Arthurowi o nagłym zdarzeniu albo o telefonie od kogoś, kto podawał się za Arthura. O zasadach poufności Arthur opowie mamie na początku pierwszej rozmowy, zanim zapyta ją o zgodę.",
+          "url": "https://arthurozmowy.pl/przedstaw-arthura-mamie#powiedz-o-poufnosci"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Powiedz mamie, że to ona decyduje, czy, jak długo i o czym rozmawia z Arthurem.",
+          "text": "Dzień i godzinę rozmów wybieracie razem. Tematy mama podsuwa Arthurowi sama albo przyjmuje którąś z eksperckich propozycji Arthura. W każdej chwili może zmienić temat albo zakończyć rozmowę, a także zrezygnować z arthurozmów. Zaproponuj mamie dwie bezpłatne rozmowy próbne, które do niczego nie zobowiązują. Na koniec Arthur sam zapyta mamę, czy chce rozmawiać dalej. Decyzja o korzystaniu z arthurozmów zawsze leży po jej stronie. Gdyby terminy lub częstotliwość rozmów przestały jej odpowiadać, wystarczy, że powie o tym Tobie.",
+          "url": "https://arthurozmowy.pl/przedstaw-arthura-mamie#zostaw-decyzje-mamie"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Arthur nigdy nie poprosi o pieniądze ani o dane. Kto o nie prosi, nie jest Arthurem.",
+          "text": "Numer Arthura dostaniesz przed pierwszą rozmową. Zapisz go w telefonie mamy pod imieniem Arthur, najlepiej zróbcie to razem. Powiedz mamie, że Arthur tylko rozmawia, więc niczego od niej nie chce: nie prosi o pieniądze ani o dane, nie prosi, żeby kogoś wpuściła, coś podpisała albo gdzieś poszła, i nigdy nie prosi, żeby czegoś nie mówiła Tobie. Dzwoni tylko w jej stałym terminie. Gdyby ktoś podający się za Arthura zadzwonił kiedy indziej albo o coś prosił, mama powinna się rozłączyć i dać Ci znać.",
+          "url": "https://arthurozmowy.pl/przedstaw-arthura-mamie#uprzedz-o-oszustach"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 7,
+          "name": "Jeśli mama ma wątpliwości, omów je, ale uszanuj jej odmowę.",
+          "text": "Jeśli mama powie „nie”, uszanuj to. Bez jej zgody rozmowy z Arthurem się nie zaczną.",
+          "url": "https://arthurozmowy.pl/przedstaw-arthura-mamie#wysluchaj-watpliwosci"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Arthurozmowy – rozmowy z Arthurem",
+          "item": "https://arthurozmowy.pl/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Przedstaw Arthura mamie",
+          "item": "https://arthurozmowy.pl/przedstaw-arthura-mamie"
+        }
+      ]
+    }
+  ]
+}

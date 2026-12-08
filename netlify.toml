@@ -45,6 +45,12 @@
   to = "/jak-korzystac"
   status = 301
 
+# Decyzja Piotra z 8.12.2026: „Jak rozmawiać z mamą” → „Przedstaw Arthura mamie”.
+[[redirects]]
+  from = "/jak-rozmawiac-z-mama"
+  to = "/przedstaw-arthura-mamie"
+  status = 301
+
 [[redirects]]
   from = "/regulamin"
   to = "/regulamin-uslugi"

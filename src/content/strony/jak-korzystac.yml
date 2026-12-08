@@ -22,7 +22,7 @@ seo:
 
 geo:
   streszczenie: |-
-    Umowę abonamentową na arthurozmowy zawiera online osoba dorosła, zwykle córka albo syn, a nie mama, na czas nieokreślony. Dzień i godzinę rozmów wybiera mama, a termin można bezpłatnie zmienić od następnego tygodnia. Dwie pierwsze rozmowy są próbne i bezpłatne, bez wyboru pakietu i bez karty, a rozmowy zaczynają się dopiero po zgodzie, którą mama wyraża sama w pierwszej rozmowie. Bez zamówienia abonamentu rozmowy kończą się po drugiej rozmowie próbnej. Abonament (279, 299 albo 349 zł miesięcznie z VAT) jest płatny z dołu, za miniony miesiąc, a pierwsza opłata obejmuje tylko część miesiąca, w którym rozpoczęły się rozmowy. Pakiet można zmienić od kolejnego miesiąca, a rozmowy zawiesić. Rezygnacja w panelu klienta (kliknięcie i potwierdzenie) uruchamia 14-dniowe „Pożegnanie” i kończy się jedną fakturą końcową; gdy rezygnuje mama, rozmowy kończą się od razu, a płaci się tylko za rozmowy odbyte. Arthur nigdy nie prosi mamy o pieniądze, dane ani o zachowanie czegoś w tajemnicy przed rodziną.
+    Umowę abonamentową na arthurozmowy zawiera online osoba dorosła, zwykle córka albo syn, a nie mama, na czas nieokreślony. Dzień i godzinę rozmów osoba zamawiająca ustala razem z mamą, a termin można bezpłatnie zmienić od następnego tygodnia. Dwie pierwsze rozmowy są próbne i bezpłatne, bez wyboru pakietu i bez karty, a rozmowy zaczynają się dopiero po zgodzie, którą mama wyraża sama w pierwszej rozmowie. Bez zamówienia abonamentu rozmowy kończą się po drugiej rozmowie próbnej. Abonament (279, 299 albo 349 zł miesięcznie z VAT) jest płatny z dołu, za miniony miesiąc, a pierwsza opłata obejmuje tylko część miesiąca, w którym rozpoczęły się rozmowy. Pakiet można zmienić od kolejnego miesiąca, a rozmowy zawiesić. Rezygnacja w panelu klienta (kliknięcie i potwierdzenie) uruchamia 14-dniowe „Pożegnanie” i kończy się jedną fakturą końcową; gdy rezygnuje mama, rozmowy kończą się od razu, a płaci się tylko za rozmowy odbyte. Arthur nigdy nie prosi mamy o pieniądze, dane ani o zachowanie czegoś w tajemnicy przed rodziną.
 
 wejscie:
   h1: |-
@@ -32,7 +32,7 @@ wejscie:
     plik: /images/strony/arthurozmowy-jak-korzystac-mama-corka-przy-laptopie-1x1.webp
     alt: Córka w okularach ustawia coś na laptopie, a mama o siwych włosach z uśmiechem patrzy na ekran
   lid: |-
-    Ty zamawiasz i opłacasz arthurozmowy. Mama wybiera dzień i godzinę rozmów z Arthurem – programem do konwersacji przez telefon opartym na sztucznej inteligencji. Gdy mama zdecyduje, że chce spróbować, wszystko załatwisz w kilka minut w Panelu klienta.
+    Ty zamawiasz i opłacasz arthurozmowy. Z mamą ustalacie dzień i godzinę rozmów z Arthurem – programem do konwersacji przez telefon opartym na sztucznej inteligencji. Gdy mama zdecyduje, że chce spróbować, wszystko załatwisz w kilka minut w Panelu klienta.
   bloki: []
 
 sekcje:
@@ -55,8 +55,8 @@ sekcje:
         tekst: |-
           Jeśli poznałaś już arthurozmowy wcześniej, możesz zamówić abonament od razu, z pominięciem dwóch rozmów próbnych.
       - typ: link
-        tekst: Jak o usłudze rozmawiać z mamą
-        adres: /jak-rozmawiac-z-mama
+        tekst: Przedstaw Arthura mamie
+        adres: /przedstaw-arthura-mamie
         aktywny: true
 
   - kotwica: cena

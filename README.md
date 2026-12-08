@@ -19,7 +19,7 @@ Treści w tym repozytorium są w stanie z 3.12.2026 (makieta V2, stały termin r
 src/content/
   strony/                 11 plików, po jednym na stronę (treść, SEO, GEO, zdjęcia, bloki)
     strona-glowna.yml (Arthurozmowy – rozmowy z Arthurem)  o-nas.yml  jak-dziala-arthur.yml  sezony.yml
-    jak-korzystac.yml  jak-rozmawiac-z-mama.yml  czego-nie-obiecujemy.yml  bezpieczenstwo.yml  pytania.yml
+    jak-korzystac.yml  przedstaw-arthura-mamie.yml  czego-nie-obiecujemy.yml  bezpieczenstwo.yml  pytania.yml
     kontakt.yml  404.yml
   kampanie/               strony kampanii pod reklamy, poza menu, mapą strony i llms.txt (dodaje je redaktor)
   pytania/baza.yml        24 pytania i odpowiedzi, jedno źródło dla strony Pytania i akordeonów

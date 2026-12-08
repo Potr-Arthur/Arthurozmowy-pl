@@ -16,8 +16,8 @@
 | Sezony | 2 | Tematy sezonów | arthurozmowy-sezony-teatr-4x3.webp | Mama o siwych włosach, w zielonej bluzce, trzyma pod ręką książki i z zaciekawieniem patrzy w bok | 4:3 · 1200 × 900 | gotowe |
 | Jak korzystać | 1 | wejście (H1) | arthurozmowy-jak-korzystac-mama-corka-przy-laptopie-1x1.webp | Córka w okularach ustawia coś na laptopie, a mama o siwych włosach z uśmiechem patrzy na ekran | 1:1 · 1200 × 1200 | gotowe |
 | Jak korzystać | 2 | Rezygnacja | arthurozmowy-jak-korzystac-mama-po-rozmowie-4x3.webp | Mama o siwych włosach siedzi w fotelu z telefonem w dłoni i z lekkim uśmiechem patrzy przed siebie | 4:3 · 1200 × 900 | gotowe |
-| Jak rozmawiać z mamą | 1 | wejście (H1) | arthurozmowy-jak-rozmawiac-z-mama-dialog-przy-stole-1x1.webp | Rozmowa z mamą przy stole: córka w okularach opowiada, gestykulując, a mama słucha jej z uwagą | 1:1 · 1200 × 1200 | gotowe |
-| Jak rozmawiać z mamą | 2 | Zaciekaw mamę | arthurozmowy-jak-rozmawiac-z-mama-corka-pokazuje-matce-4x3.webp | Córka pokazuje mamie coś na ekranie telefonu, a mama patrzy na ekran z szerokim uśmiechem | 4:3 · 1200 × 900 | gotowe |
+| Przedstaw Arthura mamie | 1 | wejście (H1) | arthurozmowy-jak-rozmawiac-z-mama-dialog-przy-stole-1x1.webp | Rozmowa z mamą przy stole: córka w okularach opowiada, gestykulując, a mama słucha jej z uwagą | 1:1 · 1200 × 1200 | gotowe |
+| Przedstaw Arthura mamie | 2 | Zaciekaw mamę | arthurozmowy-jak-rozmawiac-z-mama-corka-pokazuje-matce-4x3.webp | Córka pokazuje mamie coś na ekranie telefonu, a mama patrzy na ekran z szerokim uśmiechem | 4:3 · 1200 × 900 | gotowe |
 | Czego nie obiecujemy | 1 | wejście (H1) | arthurozmowy-czego-nie-obiecujemy-kawa-1x1.webp | W przedpokoju córka w płaszczu podaje mamie kawę na wynos, a mama trzyma papierową torebkę z croissantem | 1:1 · 1200 × 1200 | gotowe |
 | Czego nie obiecujemy | 2 | Twoja rola | arthurozmowy-czego-nie-obiecujemy-uklada-wlosy-4x3.webp | Córka poprawia mamie włosy, a mama w fuksjowym żakiecie uśmiecha się z aprobatą | 4:3 · 1200 × 900 | gotowe |
 | Bezpieczeństwo | 1 | wejście (H1) | arthurozmowy-bezpieczenstwo-trzymaja-sie-za-rece-1x1.webp | Mama i córka stoją przy oknie, trzymają się za ręce i z czułością patrzą na siebie | 1:1 · 1200 × 1200 | gotowe |
@@ -35,7 +35,7 @@ Razem zdjęć: 22.
 |---|---|---|---|---|
 | arthurozmowy-og-glowna.jpg | Arthurozmowy – rozmowy z Arthurem, Sezony | Rozmowa z mamą przy stole: mama o siwych włosach z ożywieniem opowiada coś rozmówczyni widocznej od tyłu | JPG · 1200 × 630 | gotowe |
 | arthurozmowy-og-o-nas.jpg | O nas | Mama o siwych włosach siedzi wyprostowana i z uwagą patrzy w bok, poza kadr | JPG · 1200 × 630 | gotowe |
-| arthurozmowy-og-mama-portret-usmiech.jpg | Jak działa Arthur, Jak korzystać, Jak rozmawiać z mamą, Czego nie obiecujemy, Bezpieczeństwo, Pytania, Kontakt | Mama o siwych włosach, w błękitnej jedwabnej bluzce, lekko się uśmiecha, patrząc prosto w obiektyw | JPG · 1200 × 630 | gotowe |
+| arthurozmowy-og-mama-portret-usmiech.jpg | Jak działa Arthur, Jak korzystać, Przedstaw Arthura mamie, Czego nie obiecujemy, Bezpieczeństwo, Pytania, Kontakt | Mama o siwych włosach, w błękitnej jedwabnej bluzce, lekko się uśmiecha, patrząc prosto w obiektyw | JPG · 1200 × 630 | gotowe |
 | arthur-logo.svg | belka górna każdej strony | arthurozmowy | SVG | gotowe |
 | arthur-logo.png | miejsca, w których SVG nie działa (np. e-mail) | — | PNG · 1025 × 566 | gotowe |
 | favicon.ico | karta przeglądarki | — | ICO · 16, 32 i 48 px | gotowe |
