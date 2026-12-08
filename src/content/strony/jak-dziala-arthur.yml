@@ -18,7 +18,7 @@ seo:
   schemat: [WebPage, Service, BreadcrumbList]
   indeksuj: true
   autor: Piotr Jaworski
-  zaktualizowano: 2026-12-07
+  zaktualizowano: 2026-12-08
 
 geo:
   streszczenie: |-
@@ -136,7 +136,7 @@ sekcje:
           Arthur da Ci znać jeszcze w dwóch sytuacjach: gdy mama powie mu o nagłym, niekorzystnym zdarzeniu albo o telefonie od kogoś, kto podawał się za Arthura. Dostaniesz wtedy krótką wiadomość, bez cytowania mamy. O powyższych kwestiach mama usłyszy od Arthura, zanim wyrazi zgodę na arthurozmowy.
       - typ: glos
         tekst: |-
-          Aby dowiedzieć się, o czym mama rozmawia z Arthurem, jakie tematy poruszają i jak podobają jej się te rozmowy, po prostu zapytaj mamę.
+          O tym, o czym mama rozmawia z Arthurem, jakie tematy poruszają i jak jej się te rozmowy podobają, może Ci opowiedzieć tylko ona.
       - typ: link
         tekst: Czego nie obiecujemy
         adres: /czego-nie-obiecujemy

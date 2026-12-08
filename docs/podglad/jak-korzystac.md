@@ -1,15 +1,15 @@
 # Jak korzystać · /jak-korzystac
 
-*Plik: `src/content/strony/jak-korzystac.yml` · szablon: podstrona · aktualizacja: 2026-12-02 · autor: Piotr Jaworski*
+*Plik: `src/content/strony/jak-korzystac.yml` · szablon: podstrona · aktualizacja: 2026-12-08 · autor: Piotr Jaworski*
 
 ## Metryczka warstwy wyszukiwarki
 
 - **Tytuł strony (58 zn.):** Jak korzystać z arthurozmów – abonament, cena i rezygnacja  `seo.tytul`
-- **Opis w wynikach (154 zn.):** Arthurozmowy zamawiasz online, gdy mama się zgodzi. Dwie pierwsze rozmowy są bezpłatne, potem płacisz 279, 299 albo 349 zł i rezygnujesz w panelu klienta.  `seo.opis`
+- **Opis w wynikach (146 zn.):** Zaczynasz od dwóch bezpłatnych rozmów próbnych, bez karty. Potem płacisz z dołu 279, 299 albo 349 zł miesięcznie i rezygnujesz jednym kliknięciem.  `seo.opis`
 - **Obraz do udostępniania:** `/images/og/arthurozmowy-og-mama-portret-usmiech.jpg` · alt: Mama o siwych włosach, w błękitnej jedwabnej bluzce, lekko się uśmiecha, patrząc prosto w obiektyw  `seo.obraz_og`
 - **Dane dla wyszukiwarek:** WebPage, Offer, BreadcrumbList  `seo.schemat`
 - **W wyszukiwarkach:** tak  `seo.indeksuj`
-- **Streszczenie dla AI:** Umowę abonamentową na arthurozmowy zawiera online osoba dorosła, zwykle córka albo syn, a nie mama, na czas nieokreślony i dopiero po zgodzie mamy. Przy zamówieniu podaje stały dzień i godzinę rozmów wybrane przez mamę, a termin można bezpłatnie zmienić od następnego tygodnia. Dwie pierwsze rozmowy są próbne i bezpłatne, bez wyboru pakietu i bez karty; potem opłata (279, 299 albo 349 zł miesięcznie z VAT) odnawia się co miesiąc, a pakiet można zmienić od kolejnego miesiąca. Rezygnacja w panelu klienta (kliknięcie i potwierdzenie) ma 14-dniowy okres wypowiedzenia, a rozliczenie liczy się w rozmowach, nie w dniach. Arthur nigdy nie prosi mamy o pieniądze, dane ani o zachowanie czegoś w tajemnicy przed rodziną.  `geo.streszczenie`
+- **Streszczenie dla AI:** Umowę abonamentową na arthurozmowy zawiera online osoba dorosła, zwykle córka albo syn, a nie mama, na czas nieokreślony. Dzień i godzinę rozmów wybiera mama, a termin można bezpłatnie zmienić od następnego tygodnia. Dwie pierwsze rozmowy są próbne i bezpłatne, bez wyboru pakietu i bez karty, a rozmowy zaczynają się dopiero po zgodzie, którą mama wyraża sama w pierwszej rozmowie. Bez zamówienia abonamentu rozmowy kończą się po drugiej rozmowie próbnej. Abonament (279, 299 albo 349 zł miesięcznie z VAT) jest płatny z dołu, za miniony miesiąc, a pierwsza opłata obejmuje tylko część miesiąca, w którym rozpoczęły się rozmowy. Pakiet można zmienić od kolejnego miesiąca, a rozmowy zawiesić. Rezygnacja w panelu klienta (kliknięcie i potwierdzenie) uruchamia 14-dniowe „Pożegnanie” i kończy się jedną fakturą końcową; gdy rezygnuje mama, rozmowy kończą się od razu, a płaci się tylko za rozmowy odbyte. Arthur nigdy nie prosi mamy o pieniądze, dane ani o zachowanie czegoś w tajemnicy przed rodziną.  `geo.streszczenie`
 
 ## Wejście
 
@@ -21,51 +21,49 @@
 
 **Nagłówek H1** `wejscie.h1`
 
-Formalności online są po Twojej stronie. Rozmowy należą do mamy.
+Formalności online są po Twojej stronie. Wszystkie rozmowy należą do mamy.
 
 **Lid H1** `wejscie.lid`
 
-Arthurozmowy zamawiasz i opłacasz Ty, a mama decyduje o tym, kiedy i o czym rozmawia przez telefon z Arthurem – programem opartym na sztucznej inteligencji. Piszemy tu, jak zawrzeć umowę, ile i kiedy zapłacisz, jak zrezygnować i jakich zasad Arthur trzyma się w rozmowach z mamą.
+Ty zamawiasz i opłacasz arthurozmowy. Mama wybiera dzień i godzinę rozmów z Arthurem – programem do konwersacji przez telefon opartym na sztucznej inteligencji. Gdy mama zdecyduje, że chce spróbować, wszystko załatwisz w kilka minut w Panelu klienta.
 
 ## 1. Abonament · #abonament · ton t2
 
 **Nagłówek H2** `sekcje[0].h2`
 
-Umowę abonamentową zawierasz z nami online, a rezygnujesz, kiedy chcesz.
+Zaczynacie od dwóch bezpłatnych rozmów próbnych. Sam abonament zamówisz później.
 
 **Lid H2** `sekcje[0].lid`
 
-Zamówienie składasz dopiero wtedy, gdy mama zgodzi się na rozmowy z Arthurem, bo bez jej zgody nie będą możliwe. Podajesz numer telefonu mamy oraz dzień i godzinę rozmów, które wybrała, potwierdzasz jej zgodę i akceptujesz umowę. Zaczynasz od dwóch bezpłatnych rozmów próbnych, bez wyboru pakietu i bez karty.
+Zanim zamówisz rozmowy próbne, a potem abonament, przedstaw mamie pomysł na rozmowy z Arthurem i ustal z nią, kiedy chce rozmawiać. Rozmowy będą jednak możliwe dopiero wtedy, gdy mama potwierdzi chęć rozmawiania na początku pierwszej rozmowy.
 
 **Tekst akapitu** `sekcje[0].bloki[0]`
 
-Umowa nie wiąże Cię na żaden określony czas, więc z usługi łatwo możesz zrezygnować. Pierwsza rozmowa odbędzie się w ciągu kilku dni od zamówienia, w terminie wybranym przez mamę.
+Dla dwóch pierwszych rozmów – rozmów próbnych – nie wybierasz pakietu i nie podpinasz karty. Dopiero po ich odbyciu, gdy mama stwierdzi, że chce kontynuować rozmowy, zamówisz abonament, wybierzesz pakiet i podepniesz kartę. Jeśli mama nie zechce rozmawiać dalej, rozmowy po prostu się kończą i nic nie płacisz.
 
-Rozmowy próbne odbywają się w terminie mamy, w odstępie tygodnia, a druga dokańcza pierwszą. Na jej koniec Arthur zapyta mamę, czy chce rozmawiać dalej. Jeśli chcecie kontynuować, zamawiasz abonament: wybierasz pakiet i podpinasz kartę. Pierwszą opłatę pobierzemy dopiero na początku pierwszego pełnego miesiąca, razem z rozmowami z miesiąca niepełnego, a potem opłata odnawia się co miesiąc, dopóki nie zrezygnujesz. Bez zamówienia rozmowy kończą się po drugiej rozmowie próbnej i nic nie płacisz.
+Umowa abonamentu nie wiąże Cię żadnym terminem. Swoją kartę, rozliczenia i faktury, wybrany pakiet i terminy rozmów masz dostępne w Panelu klienta.
 
-Gdy rozmowa się nie odbędzie, napiszemy Ci o tym następnego dnia rano. W panelu klienta zobaczysz faktury, zmienisz kartę, pakiet na kolejny miesiąc i termin rozmów, a gdy zechcesz, zrezygnujesz: klikasz i potwierdzasz. Wszystko załatwisz na naszych stronach. Sprawy abonamentu i płatności załatwiamy wyłącznie z Tobą, więc Arthur nigdy nie rozmawia z mamą o pieniądzach.
+Rozmowy możesz też zawiesić, na przykład na czas wyjazdu mamy. Opłata za ten miesiąc będzie wtedy niższa, najwyżej o rozmowy z jednego tygodnia. Gdy termin przestanie mamie odpowiadać, łatwo zmienisz go bez opłat, od następnego tygodnia.
 
-Gdy termin rozmów przestanie mamie pasować, zgłoś nowy w panelu klienta, w Biurze Obsługi albo odpowiadając na naszą wiadomość. Zmiana jest bezpłatna, bez limitu i obowiązuje od następnego tygodnia. Jeśli mama wyjeżdża albo jest w szpitalu i nie chce w tym czasie rozmawiać, rozmowy można zawiesić. Zgłaszasz to Ty w panelu klienta albo mama w Biurze Obsługi. Za rozmowy, które przez zawieszenie się nie odbędą, obniżamy następną opłatę, ale najwyżej o jeden tydzień rozmów.
+**Voice aside** `sekcje[0].bloki[1]`
 
-**Link wewnętrzny** `sekcje[0].bloki[1]`
+Jeśli poznałaś już arthurozmowy wcześniej, możesz zamówić abonament od razu, z pominięciem dwóch rozmów próbnych.
 
-Jak rozmawiać z mamą → /jak-rozmawiac-z-mama
+**Link wewnętrzny** `sekcje[0].bloki[2]`
+
+Jak o usłudze rozmawiać z mamą → /jak-rozmawiac-z-mama
 
 ## 2. Cena · #cena · ton t5
 
 **Nagłówek H2** `sekcje[1].h2`
 
-Pakiety nie różnią się jakością, a wyłącznie liczbą rozmów w tygodniu.
+Pakiety nie różnią się metodą i jakością, tylko liczbą rozmów w tygodniu.
 
 **Lid H2** `sekcje[1].lid`
 
-W każdym pakiecie Arthur rozmawia z mamą według tej samej eksperckiej metody i na tych samych zasadach.
+W każdym pakiecie Arthur rozmawia z mamą według tej samej eksperckiej metody. Co tydzień mama ma jedną rozmowę pełną, a w wyższych pakietach także jedną albo dwie krótsze rozmowy podtrzymujące.
 
-**Tekst akapitu** `sekcje[1].bloki[0]`
-
-Na cenę składają się dwie rzeczy: liczba rozmów w tygodniu i długość jednej rozmowy. Rozmowa pełna trwa około 30 minut, a rozmowa podtrzymująca około 10 minut, tak samo w każdym pakiecie. W każdym pakiecie mama ma co tydzień rozmowę pełną w stałym terminie, a pakiety różnią się liczbą rozmów podtrzymujących:
-
-**Karty ceny** `sekcje[1].bloki[1]`
+**Karty ceny** `sekcje[1].bloki[0]`
 
 - Pakiet ekonomiczny – 279 zł miesięcznie, z VAT: 4–5 rozmów w miesiącu (w każdym tygodniu 1 rozmowa pełna)
 - Pakiet optymalny – 299 zł miesięcznie, z VAT: 8–10 rozmów w miesiącu (w każdym tygodniu 1 rozmowa pełna i 1 rozmowa podtrzymująca)
@@ -75,19 +73,21 @@ Rozmowa pełna trwa około 30 minut, a rozmowa podtrzymująca około 10 minut.
 
 *Pakiety z Ustawień → Pakiety i ceny*
 
-**Tekst akapitu** `sekcje[1].bloki[2]`
+**Tekst akapitu** `sekcje[1].bloki[1]`
 
-Liczymy tygodnie, a nie miesiące: w miesiącu, w którym jest pięć tygodni, mama ma pięć terminów rozmów, a opłata się nie zmienia.
+Opłata abonamentowa pobierana jest z karty z dołu, za miniony miesiąc. Pierwsza opłata obejmuje tylko część miesiąca, w którym rozpoczęły się rozmowy, więc będzie niższa od ceny pakietu. Należność obowiązuje w cyklu miesięcznym i nie zależy od liczby tygodni w miesiącu.
 
-**Voice aside** `sekcje[1].bloki[3]`
+Po każdym sezonie tematycznym wspólnie z mamą możecie zdecydować, czy Arthur ma dzwonić dalej i ile razy w tygodniu. Przypomnimy Ci o tym na koniec sezonu. Pakiet możesz zmienić na wyższy albo niższy od kolejnego miesiąca.
 
-Na początek proponujemy pakiet optymalny za 299 zł. Ceny zawierają VAT. Pakiet zmienisz na wyższy albo niższy od kolejnego miesiąca – nigdy nie będzie to problemem.
+**Voice aside** `sekcje[1].bloki[2]`
+
+Na początek polecamy pakiet optymalny za 299 zł, by wypróbować i docenić wartość rozmów podtrzymujących.
 
 ## 3. Rezygnacja · #rezygnacja · ton t2
 
 **Nagłówek H2** `sekcje[2].h2`
 
-Zrezygnujesz w panelu klienta, a Arthur pożegna się z mamą w ciągu 14 dni.
+Rezygnujecie jednym kliknięciem, Arthur może mieć 14 dni, żeby pożegnać się z mamą.
 
 **Plik graficzny:** `/images/strony/arthurozmowy-jak-korzystac-mama-po-rozmowie-4x3.webp`  `sekcje[2].zdjecie`
 
@@ -95,19 +95,19 @@ Zrezygnujesz w panelu klienta, a Arthur pożegna się z mamą w ciągu 14 dni.
 
 **Lid H2** `sekcje[2].lid`
 
-Rezygnację klikasz w panelu klienta i potwierdzasz, bez dzwonienia i pisania do nas. Obowiązuje 14-dniowy okres wypowiedzenia. Arthur nie przerwie rozmów z dnia na dzień, bo mama ma prawo przygotować się do zakończenia rozmów, szczególnie jeśli je polubiła.
+Zaplanowaliśmy dwie drogi rezygnacji: natychmiastową, gdy rezygnuje mama, i z 14-dniowym „Pożegnaniem”, gdy rezygnacja to Twoja decyzja.
 
 **Tekst akapitu** `sekcje[2].bloki[0]`
 
-Przez 14 dni wypowiedzenia Arthur dzwoni do mamy w jej stałym terminie. W pierwszej z tych rozmów powie jej spokojnie, kiedy rozmowy się skończą, a w ostatniej pożegna się z nią.
+Rezygnację klikasz w Panelu klienta i potwierdzasz, bez dzwonienia i pisania do nas. Rozmowy nie kończą się jednak z dnia na dzień, bo mama ma prawo przygotować się do ich zakończenia – zwłaszcza jeśli je polubiła. Rezygnacją uruchamiasz 14-dniowe „Pożegnanie”. W pierwszej z tych rozmów Arthur powie mamie, kiedy rozmowy się skończą, a w ostatniej się z nią pożegna. Za rozmowy z bieżącego miesiąca i z dni „Pożegnania” dostaniesz jedną, ostatnią fakturę.
 
-Rozliczamy się za rozmowy, nie za dni: za opłacone rozmowy, które po końcu wypowiedzenia już się nie odbędą, zwracamy pieniądze. Okres wypowiedzenia nie dotyczy rozmów próbnych: jeśli zrezygnujesz w ich trakcie, rozmowy po prostu się zakończą.
+Mama może z jakiegokolwiek powodu zrezygnować sama i zakończyć rozmowy w każdej chwili. Wystarczy, że powie o tym Arthurowi. Wtedy rozmowy kończą się z dnia na dzień, a Ty płacisz tylko za te, które się odbyły.
 
-Gdy płatność za kolejny miesiąc się nie uda, wyślemy Ci link do płatności, a Arthur będzie dzwonił do mamy jak zwykle.
+**Voice aside** `sekcje[2].bloki[1]`
 
-Przez 3 miesiące od ostatniej rozmowy Arthur zachowuje pamięć spraw mamy. Jeśli w tym czasie wrócicie, podejmie rozmowy tam, gdzie je przerwał. Po 3 miesiącach usuwamy tę pamięć, a na prośbę Twoją albo mamy usuniemy ją wcześniej.
+Przez 3 miesiące od ostatniej rozmowy Arthur pamięta, o czym rozmawiali. Jeśli w tym czasie wrócicie do usługi, odnowi rozmowy w miejscu, w którym zostały zakończone.
 
-**Przycisk CTA** `sekcje[2].bloki[1]`
+**Przycisk CTA** `sekcje[2].bloki[2]`
 
 Porozmawiaj z Arthurem → okienko „Porozmawiaj z Arthurem”
 
