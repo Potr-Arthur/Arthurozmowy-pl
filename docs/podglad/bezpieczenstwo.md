@@ -77,7 +77,7 @@ Jeśli taki telefon się zdarzy, najważniejsze jest, żeby mama powiedziała o 
 
 **Link wewnętrzny** `sekcje[0].bloki[3]`
 
-Uprzedź o oszustach → /jak-rozmawiac-z-mama#uprzedz-o-oszustach
+Uprzedź o oszustach → /przedstaw-arthura-mamie#uprzedz-o-oszustach
 
 ## 2. Dane mamy · #dane-mamy · ton t1
 

@@ -101,8 +101,8 @@ pytania:
     odpowiedz: |-
       Tak, bez zgody mamy rozmowy z Arthurem nie będą możliwe. O arthurozmowach decydujecie razem, a potem to mama wybiera, kiedy, jak długo i o czym z nim rozmawia. Najlepiej, żeby mama usłyszała o nim najpierw od Ciebie, zanim Arthur zadzwoni do niej po raz pierwszy.
     link:
-      tekst: Jak rozmawiać z mamą
-      adres: /jak-rozmawiac-z-mama
+      tekst: Przedstaw Arthura mamie
+      adres: /przedstaw-arthura-mamie
 
   - id: czy-dowiem-sie-o-czym-rozmawiaja
     pytanie: Czy dowiem się, o czym mama rozmawia z Arthurem?

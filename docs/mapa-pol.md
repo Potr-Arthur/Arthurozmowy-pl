@@ -16,7 +16,7 @@
 | 7 | Bezpieczeństwo | #bezpieczenstwo | — | tak | Tekst akapitu, Voice aside, Link wewnętrzny |
 | 8 | Jak korzystać | #jak-korzystac | — | tak | Tekst akapitu, Link wewnętrzny |
 | 9 | Cena | #cena | — | tak | Karty ceny, Tekst akapitu, Przycisk CTA (Umów mamie próbne arthurozmowy) |
-| 10 | Jak rozmawiać z mamą | #jak-rozmawiac-z-mama | — | tak | Tekst akapitu, Voice aside, Link wewnętrzny, Przycisk CTA (Umów mamie próbne arthurozmowy) |
+| 10 | Przedstaw Arthura mamie | #przedstaw-arthura-mamie | — | tak | Tekst akapitu, Voice aside, Link wewnętrzny, Przycisk CTA (Umów mamie próbne arthurozmowy) |
 
 ## O nas · `/o-nas` · `src/content/strony/o-nas.yml`
 
@@ -57,15 +57,15 @@
 | 3 | Rezygnacja | #rezygnacja | tak | tak | Tekst akapitu, Voice aside, Przycisk CTA (Porozmawiaj z Arthurem) |
 | 4 | (poza spisem) | #najczestsze-pytania | — | — | Najczęstsze pytania (akordeon) |
 
-## Jak rozmawiać z mamą · `/jak-rozmawiac-z-mama` · `src/content/strony/jak-rozmawiac-z-mama.yml`
+## Przedstaw Arthura mamie · `/przedstaw-arthura-mamie` · `src/content/strony/przedstaw-arthura-mamie.yml`
 
 | Nr | Rozdział (spis treści) | Kotwica | Zdjęcie | Lid | Bloki w kolejności |
 |---|---|---|---|---|---|
 | 0 | Wejście | — | tak | tak | — |
-| 1 | Porozmawiaj z Arthurem | #porozmawiaj-z-arthurem | — | tak | Tekst akapitu, Karta cytatu, Przycisk CTA (Porozmawiaj z Arthurem) |
-| 2 | Powiedz, że to program | #powiedz-ze-to-program | — | tak | Tekst akapitu, Karta cytatu |
+| 1 | Porozmawiaj z Arthurem | #porozmawiaj-z-arthurem | — | tak | Karta cytatu, Przycisk CTA (Porozmawiaj z Arthurem) |
+| 2 | Powiedz mamie, że to AI | #powiedz-ze-to-program | — | tak | Karta cytatu |
 | 3 | Zaciekaw mamę | #zaciekaw-mame | tak | tak | Tekst akapitu, Karta cytatu |
-| 4 | Powiedz o poufności | #powiedz-o-poufnosci | — | tak | Tekst akapitu, Karta cytatu |
+| 4 | Powiedz o poufności | #powiedz-o-poufnosci | — | tak | Tekst akapitu, Karta cytatu, Voice aside |
 | 5 | Zostaw decyzję mamie | #zostaw-decyzje-mamie | — | tak | Tekst akapitu, Karta cytatu |
 | 6 | Uprzedź o oszustach | #uprzedz-o-oszustach | — | tak | Tekst akapitu, Karta cytatu, Link wewnętrzny |
 | 7 | Wysłuchaj wątpliwości | #wysluchaj-watpliwosci | — | — | Karta cytatu, Tekst akapitu, Przycisk CTA (Porozmawiaj z Arthurem) |
@@ -144,7 +144,7 @@
 | `w-czym-arthur-nie-pomoze` | W czym Arthur nie będzie mógł pomóc? | Arthurozmowy | — |
 | `arthurozmowy-a-teleopieka` | Czym arthurozmowy różnią się od teleopieki i opaski SOS? | Arthurozmowy | — |
 | `jak-czesto-rozmowy` | Jak często mama rozmawiać będzie z Arthurem? | Rozmowy z Arthurem | — |
-| `ile-trwa-rozmowa` | Ile trwa jedna rozmowa? | Rozmowy z Arthurem | Jak rozmawiać z mamą |
+| `ile-trwa-rozmowa` | Ile trwa jedna rozmowa? | Rozmowy z Arthurem | Przedstaw Arthura mamie |
 | `czego-mama-potrzebuje` | Czego mama potrzebuje, żeby rozmawiać z Arthurem? | Rozmowy z Arthurem | Jak działa Arthur |
 | `co-jesli-mama-nie-odbierze` | Co się dzieje, gdy mama nie odbierze telefonu od Arthura? | Rozmowy z Arthurem | — |
 | `jak-zmienic-termin` | Jak zmienić dzień albo godzinę rozmów z Arthurem? | Rozmowy z Arthurem | Jak korzystać |
@@ -157,7 +157,7 @@
 | `ile-kosztuja` | Ile kosztują arthurozmowy? | Cena i rezygnacja | — |
 | `miesiac-probny` | Czy będziemy mogły najpierw wypróbować arthurozmowy? | Cena i rezygnacja | Jak działa Arthur |
 | `jak-zrezygnowac` | Jak zrezygnować z arthurozmów? | Cena i rezygnacja | Jak działa Arthur |
-| `rozmowa-z-programem` | Czy to w porządku, że mama będzie rozmawiać z programem, a nie z człowiekiem? | Trudne pytania | Jak rozmawiać z mamą, Czego nie obiecujemy |
-| `czy-nie-wyreczam-sie` | Czy aby nie wyręczam się Arthurem w rozmowach z mamą? | Trudne pytania | Jak rozmawiać z mamą, Czego nie obiecujemy |
+| `rozmowa-z-programem` | Czy to w porządku, że mama będzie rozmawiać z programem, a nie z człowiekiem? | Trudne pytania | Przedstaw Arthura mamie, Czego nie obiecujemy |
+| `czy-nie-wyreczam-sie` | Czy aby nie wyręczam się Arthurem w rozmowach z mamą? | Trudne pytania | Przedstaw Arthura mamie, Czego nie obiecujemy |
 | `arthur-czy-oszust` | Skąd mama będzie wiedziała, że dzwoni Arthur, a nie oszust? | Trudne pytania | Bezpieczeństwo |
 | `gdy-mama-polubi-rozmowy` | A co, jeśli mama polubi rozmowy z Arthurem, a jednak Ty z nich zrezygnujesz? | Trudne pytania | — |

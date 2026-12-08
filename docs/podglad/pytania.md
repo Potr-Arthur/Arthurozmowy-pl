@@ -125,7 +125,7 @@ Tak, jeśli kłopoty z pamięcią są łagodne, a mama dobrze rozmawia przez tel
 
 Tak, bez zgody mamy rozmowy z Arthurem nie będą możliwe. O arthurozmowach decydujecie razem, a potem to mama wybiera, kiedy, jak długo i o czym z nim rozmawia. Najlepiej, żeby mama usłyszała o nim najpierw od Ciebie, zanim Arthur zadzwoni do niej po raz pierwszy.
 
-**Link wewnętrzny:** Jak rozmawiać z mamą → /jak-rozmawiac-z-mama
+**Link wewnętrzny:** Przedstaw Arthura mamie → /przedstaw-arthura-mamie
 
 ### Czy dowiem się, o czym mama rozmawia z Arthurem?  `baza:czy-dowiem-sie-o-czym-rozmawiaja`
 

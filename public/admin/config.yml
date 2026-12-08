@@ -318,8 +318,8 @@ collections:
               value: /#jak-korzystac
             - label: Arthurozmowy – rozmowy z Arthurem › Cena
               value: /#cena
-            - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-              value: /#jak-rozmawiac-z-mama
+            - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+              value: /#przedstaw-arthura-mamie
             - label: O nas
               value: /o-nas
             - label: O nas › Nasze credo
@@ -360,24 +360,24 @@ collections:
               value: /jak-korzystac#rezygnacja
             - label: Jak korzystać › Najczęstsze pytania
               value: /jak-korzystac#najczestsze-pytania
-            - label: Jak rozmawiać z mamą
-              value: /jak-rozmawiac-z-mama
-            - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-              value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-            - label: Jak rozmawiać z mamą › Powiedz, że to program
-              value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-            - label: Jak rozmawiać z mamą › Zaciekaw mamę
-              value: /jak-rozmawiac-z-mama#zaciekaw-mame
-            - label: Jak rozmawiać z mamą › Powiedz o poufności
-              value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-            - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-              value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-            - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-              value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-            - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-              value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-            - label: Jak rozmawiać z mamą › Najczęstsze pytania
-              value: /jak-rozmawiac-z-mama#najczestsze-pytania
+            - label: Przedstaw Arthura mamie
+              value: /przedstaw-arthura-mamie
+            - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+              value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+            - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+              value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+            - label: Przedstaw Arthura mamie › Zaciekaw mamę
+              value: /przedstaw-arthura-mamie#zaciekaw-mame
+            - label: Przedstaw Arthura mamie › Powiedz o poufności
+              value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+            - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+              value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+            - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+              value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+            - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+              value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+            - label: Przedstaw Arthura mamie › Najczęstsze pytania
+              value: /przedstaw-arthura-mamie#najczestsze-pytania
             - label: Czego nie obiecujemy
               value: /czego-nie-obiecujemy
             - label: Czego nie obiecujemy › Pomoc w domu
@@ -783,8 +783,8 @@ collections:
               value: /#jak-korzystac
             - label: Arthurozmowy – rozmowy z Arthurem › Cena
               value: /#cena
-            - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-              value: /#jak-rozmawiac-z-mama
+            - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+              value: /#przedstaw-arthura-mamie
             - label: O nas
               value: /o-nas
             - label: O nas › Nasze credo
@@ -825,24 +825,24 @@ collections:
               value: /jak-korzystac#rezygnacja
             - label: Jak korzystać › Najczęstsze pytania
               value: /jak-korzystac#najczestsze-pytania
-            - label: Jak rozmawiać z mamą
-              value: /jak-rozmawiac-z-mama
-            - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-              value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-            - label: Jak rozmawiać z mamą › Powiedz, że to program
-              value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-            - label: Jak rozmawiać z mamą › Zaciekaw mamę
-              value: /jak-rozmawiac-z-mama#zaciekaw-mame
-            - label: Jak rozmawiać z mamą › Powiedz o poufności
-              value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-            - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-              value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-            - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-              value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-            - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-              value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-            - label: Jak rozmawiać z mamą › Najczęstsze pytania
-              value: /jak-rozmawiac-z-mama#najczestsze-pytania
+            - label: Przedstaw Arthura mamie
+              value: /przedstaw-arthura-mamie
+            - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+              value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+            - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+              value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+            - label: Przedstaw Arthura mamie › Zaciekaw mamę
+              value: /przedstaw-arthura-mamie#zaciekaw-mame
+            - label: Przedstaw Arthura mamie › Powiedz o poufności
+              value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+            - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+              value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+            - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+              value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+            - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+              value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+            - label: Przedstaw Arthura mamie › Najczęstsze pytania
+              value: /przedstaw-arthura-mamie#najczestsze-pytania
             - label: Czego nie obiecujemy
               value: /czego-nie-obiecujemy
             - label: Czego nie obiecujemy › Pomoc w domu
@@ -1387,8 +1387,8 @@ collections:
               value: /#jak-korzystac
             - label: Arthurozmowy – rozmowy z Arthurem › Cena
               value: /#cena
-            - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-              value: /#jak-rozmawiac-z-mama
+            - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+              value: /#przedstaw-arthura-mamie
             - label: O nas
               value: /o-nas
             - label: O nas › Nasze credo
@@ -1429,24 +1429,24 @@ collections:
               value: /jak-korzystac#rezygnacja
             - label: Jak korzystać › Najczęstsze pytania
               value: /jak-korzystac#najczestsze-pytania
-            - label: Jak rozmawiać z mamą
-              value: /jak-rozmawiac-z-mama
-            - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-              value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-            - label: Jak rozmawiać z mamą › Powiedz, że to program
-              value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-            - label: Jak rozmawiać z mamą › Zaciekaw mamę
-              value: /jak-rozmawiac-z-mama#zaciekaw-mame
-            - label: Jak rozmawiać z mamą › Powiedz o poufności
-              value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-            - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-              value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-            - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-              value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-            - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-              value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-            - label: Jak rozmawiać z mamą › Najczęstsze pytania
-              value: /jak-rozmawiac-z-mama#najczestsze-pytania
+            - label: Przedstaw Arthura mamie
+              value: /przedstaw-arthura-mamie
+            - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+              value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+            - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+              value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+            - label: Przedstaw Arthura mamie › Zaciekaw mamę
+              value: /przedstaw-arthura-mamie#zaciekaw-mame
+            - label: Przedstaw Arthura mamie › Powiedz o poufności
+              value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+            - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+              value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+            - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+              value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+            - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+              value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+            - label: Przedstaw Arthura mamie › Najczęstsze pytania
+              value: /przedstaw-arthura-mamie#najczestsze-pytania
             - label: Czego nie obiecujemy
               value: /czego-nie-obiecujemy
             - label: Czego nie obiecujemy › Pomoc w domu
@@ -1852,8 +1852,8 @@ collections:
               value: /#jak-korzystac
             - label: Arthurozmowy – rozmowy z Arthurem › Cena
               value: /#cena
-            - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-              value: /#jak-rozmawiac-z-mama
+            - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+              value: /#przedstaw-arthura-mamie
             - label: O nas
               value: /o-nas
             - label: O nas › Nasze credo
@@ -1894,24 +1894,24 @@ collections:
               value: /jak-korzystac#rezygnacja
             - label: Jak korzystać › Najczęstsze pytania
               value: /jak-korzystac#najczestsze-pytania
-            - label: Jak rozmawiać z mamą
-              value: /jak-rozmawiac-z-mama
-            - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-              value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-            - label: Jak rozmawiać z mamą › Powiedz, że to program
-              value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-            - label: Jak rozmawiać z mamą › Zaciekaw mamę
-              value: /jak-rozmawiac-z-mama#zaciekaw-mame
-            - label: Jak rozmawiać z mamą › Powiedz o poufności
-              value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-            - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-              value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-            - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-              value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-            - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-              value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-            - label: Jak rozmawiać z mamą › Najczęstsze pytania
-              value: /jak-rozmawiac-z-mama#najczestsze-pytania
+            - label: Przedstaw Arthura mamie
+              value: /przedstaw-arthura-mamie
+            - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+              value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+            - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+              value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+            - label: Przedstaw Arthura mamie › Zaciekaw mamę
+              value: /przedstaw-arthura-mamie#zaciekaw-mame
+            - label: Przedstaw Arthura mamie › Powiedz o poufności
+              value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+            - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+              value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+            - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+              value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+            - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+              value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+            - label: Przedstaw Arthura mamie › Najczęstsze pytania
+              value: /przedstaw-arthura-mamie#najczestsze-pytania
             - label: Czego nie obiecujemy
               value: /czego-nie-obiecujemy
             - label: Czego nie obiecujemy › Pomoc w domu
@@ -2456,8 +2456,8 @@ collections:
               value: /#jak-korzystac
             - label: Arthurozmowy – rozmowy z Arthurem › Cena
               value: /#cena
-            - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-              value: /#jak-rozmawiac-z-mama
+            - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+              value: /#przedstaw-arthura-mamie
             - label: O nas
               value: /o-nas
             - label: O nas › Nasze credo
@@ -2498,24 +2498,24 @@ collections:
               value: /jak-korzystac#rezygnacja
             - label: Jak korzystać › Najczęstsze pytania
               value: /jak-korzystac#najczestsze-pytania
-            - label: Jak rozmawiać z mamą
-              value: /jak-rozmawiac-z-mama
-            - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-              value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-            - label: Jak rozmawiać z mamą › Powiedz, że to program
-              value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-            - label: Jak rozmawiać z mamą › Zaciekaw mamę
-              value: /jak-rozmawiac-z-mama#zaciekaw-mame
-            - label: Jak rozmawiać z mamą › Powiedz o poufności
-              value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-            - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-              value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-            - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-              value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-            - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-              value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-            - label: Jak rozmawiać z mamą › Najczęstsze pytania
-              value: /jak-rozmawiac-z-mama#najczestsze-pytania
+            - label: Przedstaw Arthura mamie
+              value: /przedstaw-arthura-mamie
+            - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+              value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+            - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+              value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+            - label: Przedstaw Arthura mamie › Zaciekaw mamę
+              value: /przedstaw-arthura-mamie#zaciekaw-mame
+            - label: Przedstaw Arthura mamie › Powiedz o poufności
+              value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+            - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+              value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+            - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+              value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+            - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+              value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+            - label: Przedstaw Arthura mamie › Najczęstsze pytania
+              value: /przedstaw-arthura-mamie#najczestsze-pytania
             - label: Czego nie obiecujemy
               value: /czego-nie-obiecujemy
             - label: Czego nie obiecujemy › Pomoc w domu
@@ -2921,8 +2921,8 @@ collections:
               value: /#jak-korzystac
             - label: Arthurozmowy – rozmowy z Arthurem › Cena
               value: /#cena
-            - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-              value: /#jak-rozmawiac-z-mama
+            - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+              value: /#przedstaw-arthura-mamie
             - label: O nas
               value: /o-nas
             - label: O nas › Nasze credo
@@ -2963,24 +2963,24 @@ collections:
               value: /jak-korzystac#rezygnacja
             - label: Jak korzystać › Najczęstsze pytania
               value: /jak-korzystac#najczestsze-pytania
-            - label: Jak rozmawiać z mamą
-              value: /jak-rozmawiac-z-mama
-            - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-              value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-            - label: Jak rozmawiać z mamą › Powiedz, że to program
-              value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-            - label: Jak rozmawiać z mamą › Zaciekaw mamę
-              value: /jak-rozmawiac-z-mama#zaciekaw-mame
-            - label: Jak rozmawiać z mamą › Powiedz o poufności
-              value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-            - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-              value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-            - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-              value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-            - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-              value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-            - label: Jak rozmawiać z mamą › Najczęstsze pytania
-              value: /jak-rozmawiac-z-mama#najczestsze-pytania
+            - label: Przedstaw Arthura mamie
+              value: /przedstaw-arthura-mamie
+            - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+              value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+            - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+              value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+            - label: Przedstaw Arthura mamie › Zaciekaw mamę
+              value: /przedstaw-arthura-mamie#zaciekaw-mame
+            - label: Przedstaw Arthura mamie › Powiedz o poufności
+              value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+            - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+              value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+            - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+              value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+            - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+              value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+            - label: Przedstaw Arthura mamie › Najczęstsze pytania
+              value: /przedstaw-arthura-mamie#najczestsze-pytania
             - label: Czego nie obiecujemy
               value: /czego-nie-obiecujemy
             - label: Czego nie obiecujemy › Pomoc w domu
@@ -3525,8 +3525,8 @@ collections:
               value: /#jak-korzystac
             - label: Arthurozmowy – rozmowy z Arthurem › Cena
               value: /#cena
-            - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-              value: /#jak-rozmawiac-z-mama
+            - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+              value: /#przedstaw-arthura-mamie
             - label: O nas
               value: /o-nas
             - label: O nas › Nasze credo
@@ -3567,24 +3567,24 @@ collections:
               value: /jak-korzystac#rezygnacja
             - label: Jak korzystać › Najczęstsze pytania
               value: /jak-korzystac#najczestsze-pytania
-            - label: Jak rozmawiać z mamą
-              value: /jak-rozmawiac-z-mama
-            - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-              value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-            - label: Jak rozmawiać z mamą › Powiedz, że to program
-              value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-            - label: Jak rozmawiać z mamą › Zaciekaw mamę
-              value: /jak-rozmawiac-z-mama#zaciekaw-mame
-            - label: Jak rozmawiać z mamą › Powiedz o poufności
-              value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-            - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-              value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-            - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-              value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-            - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-              value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-            - label: Jak rozmawiać z mamą › Najczęstsze pytania
-              value: /jak-rozmawiac-z-mama#najczestsze-pytania
+            - label: Przedstaw Arthura mamie
+              value: /przedstaw-arthura-mamie
+            - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+              value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+            - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+              value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+            - label: Przedstaw Arthura mamie › Zaciekaw mamę
+              value: /przedstaw-arthura-mamie#zaciekaw-mame
+            - label: Przedstaw Arthura mamie › Powiedz o poufności
+              value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+            - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+              value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+            - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+              value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+            - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+              value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+            - label: Przedstaw Arthura mamie › Najczęstsze pytania
+              value: /przedstaw-arthura-mamie#najczestsze-pytania
             - label: Czego nie obiecujemy
               value: /czego-nie-obiecujemy
             - label: Czego nie obiecujemy › Pomoc w domu
@@ -3990,8 +3990,8 @@ collections:
               value: /#jak-korzystac
             - label: Arthurozmowy – rozmowy z Arthurem › Cena
               value: /#cena
-            - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-              value: /#jak-rozmawiac-z-mama
+            - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+              value: /#przedstaw-arthura-mamie
             - label: O nas
               value: /o-nas
             - label: O nas › Nasze credo
@@ -4032,24 +4032,24 @@ collections:
               value: /jak-korzystac#rezygnacja
             - label: Jak korzystać › Najczęstsze pytania
               value: /jak-korzystac#najczestsze-pytania
-            - label: Jak rozmawiać z mamą
-              value: /jak-rozmawiac-z-mama
-            - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-              value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-            - label: Jak rozmawiać z mamą › Powiedz, że to program
-              value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-            - label: Jak rozmawiać z mamą › Zaciekaw mamę
-              value: /jak-rozmawiac-z-mama#zaciekaw-mame
-            - label: Jak rozmawiać z mamą › Powiedz o poufności
-              value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-            - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-              value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-            - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-              value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-            - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-              value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-            - label: Jak rozmawiać z mamą › Najczęstsze pytania
-              value: /jak-rozmawiac-z-mama#najczestsze-pytania
+            - label: Przedstaw Arthura mamie
+              value: /przedstaw-arthura-mamie
+            - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+              value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+            - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+              value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+            - label: Przedstaw Arthura mamie › Zaciekaw mamę
+              value: /przedstaw-arthura-mamie#zaciekaw-mame
+            - label: Przedstaw Arthura mamie › Powiedz o poufności
+              value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+            - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+              value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+            - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+              value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+            - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+              value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+            - label: Przedstaw Arthura mamie › Najczęstsze pytania
+              value: /przedstaw-arthura-mamie#najczestsze-pytania
             - label: Czego nie obiecujemy
               value: /czego-nie-obiecujemy
             - label: Czego nie obiecujemy › Pomoc w domu
@@ -4594,8 +4594,8 @@ collections:
               value: /#jak-korzystac
             - label: Arthurozmowy – rozmowy z Arthurem › Cena
               value: /#cena
-            - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-              value: /#jak-rozmawiac-z-mama
+            - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+              value: /#przedstaw-arthura-mamie
             - label: O nas
               value: /o-nas
             - label: O nas › Nasze credo
@@ -4636,24 +4636,24 @@ collections:
               value: /jak-korzystac#rezygnacja
             - label: Jak korzystać › Najczęstsze pytania
               value: /jak-korzystac#najczestsze-pytania
-            - label: Jak rozmawiać z mamą
-              value: /jak-rozmawiac-z-mama
-            - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-              value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-            - label: Jak rozmawiać z mamą › Powiedz, że to program
-              value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-            - label: Jak rozmawiać z mamą › Zaciekaw mamę
-              value: /jak-rozmawiac-z-mama#zaciekaw-mame
-            - label: Jak rozmawiać z mamą › Powiedz o poufności
-              value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-            - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-              value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-            - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-              value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-            - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-              value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-            - label: Jak rozmawiać z mamą › Najczęstsze pytania
-              value: /jak-rozmawiac-z-mama#najczestsze-pytania
+            - label: Przedstaw Arthura mamie
+              value: /przedstaw-arthura-mamie
+            - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+              value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+            - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+              value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+            - label: Przedstaw Arthura mamie › Zaciekaw mamę
+              value: /przedstaw-arthura-mamie#zaciekaw-mame
+            - label: Przedstaw Arthura mamie › Powiedz o poufności
+              value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+            - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+              value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+            - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+              value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+            - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+              value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+            - label: Przedstaw Arthura mamie › Najczęstsze pytania
+              value: /przedstaw-arthura-mamie#najczestsze-pytania
             - label: Czego nie obiecujemy
               value: /czego-nie-obiecujemy
             - label: Czego nie obiecujemy › Pomoc w domu
@@ -5059,8 +5059,8 @@ collections:
               value: /#jak-korzystac
             - label: Arthurozmowy – rozmowy z Arthurem › Cena
               value: /#cena
-            - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-              value: /#jak-rozmawiac-z-mama
+            - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+              value: /#przedstaw-arthura-mamie
             - label: O nas
               value: /o-nas
             - label: O nas › Nasze credo
@@ -5101,24 +5101,24 @@ collections:
               value: /jak-korzystac#rezygnacja
             - label: Jak korzystać › Najczęstsze pytania
               value: /jak-korzystac#najczestsze-pytania
-            - label: Jak rozmawiać z mamą
-              value: /jak-rozmawiac-z-mama
-            - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-              value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-            - label: Jak rozmawiać z mamą › Powiedz, że to program
-              value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-            - label: Jak rozmawiać z mamą › Zaciekaw mamę
-              value: /jak-rozmawiac-z-mama#zaciekaw-mame
-            - label: Jak rozmawiać z mamą › Powiedz o poufności
-              value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-            - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-              value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-            - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-              value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-            - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-              value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-            - label: Jak rozmawiać z mamą › Najczęstsze pytania
-              value: /jak-rozmawiac-z-mama#najczestsze-pytania
+            - label: Przedstaw Arthura mamie
+              value: /przedstaw-arthura-mamie
+            - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+              value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+            - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+              value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+            - label: Przedstaw Arthura mamie › Zaciekaw mamę
+              value: /przedstaw-arthura-mamie#zaciekaw-mame
+            - label: Przedstaw Arthura mamie › Powiedz o poufności
+              value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+            - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+              value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+            - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+              value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+            - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+              value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+            - label: Przedstaw Arthura mamie › Najczęstsze pytania
+              value: /przedstaw-arthura-mamie#najczestsze-pytania
             - label: Czego nie obiecujemy
               value: /czego-nie-obiecujemy
             - label: Czego nie obiecujemy › Pomoc w domu
@@ -5384,11 +5384,11 @@ collections:
         widget: text
         required: false
         hint: 2–5 zdań faktów z tej strony, w trzeciej osobie. Trafia do llms.txt.
-  - name: jak-rozmawiac-z-mama
-    label: Jak rozmawiać z mamą
-    file: src/content/strony/jak-rozmawiac-z-mama.yml
+  - name: przedstaw-arthura-mamie
+    label: Przedstaw Arthura mamie
+    file: src/content/strony/przedstaw-arthura-mamie.yml
     format: yml
-    preview_path: /jak-rozmawiac-z-mama
+    preview_path: /przedstaw-arthura-mamie
     fields:
     - label: Nazwa strony
       name: strona
@@ -5663,8 +5663,8 @@ collections:
               value: /#jak-korzystac
             - label: Arthurozmowy – rozmowy z Arthurem › Cena
               value: /#cena
-            - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-              value: /#jak-rozmawiac-z-mama
+            - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+              value: /#przedstaw-arthura-mamie
             - label: O nas
               value: /o-nas
             - label: O nas › Nasze credo
@@ -5705,24 +5705,24 @@ collections:
               value: /jak-korzystac#rezygnacja
             - label: Jak korzystać › Najczęstsze pytania
               value: /jak-korzystac#najczestsze-pytania
-            - label: Jak rozmawiać z mamą
-              value: /jak-rozmawiac-z-mama
-            - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-              value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-            - label: Jak rozmawiać z mamą › Powiedz, że to program
-              value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-            - label: Jak rozmawiać z mamą › Zaciekaw mamę
-              value: /jak-rozmawiac-z-mama#zaciekaw-mame
-            - label: Jak rozmawiać z mamą › Powiedz o poufności
-              value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-            - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-              value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-            - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-              value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-            - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-              value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-            - label: Jak rozmawiać z mamą › Najczęstsze pytania
-              value: /jak-rozmawiac-z-mama#najczestsze-pytania
+            - label: Przedstaw Arthura mamie
+              value: /przedstaw-arthura-mamie
+            - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+              value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+            - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+              value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+            - label: Przedstaw Arthura mamie › Zaciekaw mamę
+              value: /przedstaw-arthura-mamie#zaciekaw-mame
+            - label: Przedstaw Arthura mamie › Powiedz o poufności
+              value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+            - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+              value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+            - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+              value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+            - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+              value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+            - label: Przedstaw Arthura mamie › Najczęstsze pytania
+              value: /przedstaw-arthura-mamie#najczestsze-pytania
             - label: Czego nie obiecujemy
               value: /czego-nie-obiecujemy
             - label: Czego nie obiecujemy › Pomoc w domu
@@ -6128,8 +6128,8 @@ collections:
               value: /#jak-korzystac
             - label: Arthurozmowy – rozmowy z Arthurem › Cena
               value: /#cena
-            - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-              value: /#jak-rozmawiac-z-mama
+            - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+              value: /#przedstaw-arthura-mamie
             - label: O nas
               value: /o-nas
             - label: O nas › Nasze credo
@@ -6170,24 +6170,24 @@ collections:
               value: /jak-korzystac#rezygnacja
             - label: Jak korzystać › Najczęstsze pytania
               value: /jak-korzystac#najczestsze-pytania
-            - label: Jak rozmawiać z mamą
-              value: /jak-rozmawiac-z-mama
-            - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-              value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-            - label: Jak rozmawiać z mamą › Powiedz, że to program
-              value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-            - label: Jak rozmawiać z mamą › Zaciekaw mamę
-              value: /jak-rozmawiac-z-mama#zaciekaw-mame
-            - label: Jak rozmawiać z mamą › Powiedz o poufności
-              value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-            - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-              value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-            - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-              value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-            - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-              value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-            - label: Jak rozmawiać z mamą › Najczęstsze pytania
-              value: /jak-rozmawiac-z-mama#najczestsze-pytania
+            - label: Przedstaw Arthura mamie
+              value: /przedstaw-arthura-mamie
+            - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+              value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+            - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+              value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+            - label: Przedstaw Arthura mamie › Zaciekaw mamę
+              value: /przedstaw-arthura-mamie#zaciekaw-mame
+            - label: Przedstaw Arthura mamie › Powiedz o poufności
+              value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+            - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+              value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+            - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+              value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+            - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+              value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+            - label: Przedstaw Arthura mamie › Najczęstsze pytania
+              value: /przedstaw-arthura-mamie#najczestsze-pytania
             - label: Czego nie obiecujemy
               value: /czego-nie-obiecujemy
             - label: Czego nie obiecujemy › Pomoc w domu
@@ -6732,8 +6732,8 @@ collections:
               value: /#jak-korzystac
             - label: Arthurozmowy – rozmowy z Arthurem › Cena
               value: /#cena
-            - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-              value: /#jak-rozmawiac-z-mama
+            - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+              value: /#przedstaw-arthura-mamie
             - label: O nas
               value: /o-nas
             - label: O nas › Nasze credo
@@ -6774,24 +6774,24 @@ collections:
               value: /jak-korzystac#rezygnacja
             - label: Jak korzystać › Najczęstsze pytania
               value: /jak-korzystac#najczestsze-pytania
-            - label: Jak rozmawiać z mamą
-              value: /jak-rozmawiac-z-mama
-            - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-              value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-            - label: Jak rozmawiać z mamą › Powiedz, że to program
-              value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-            - label: Jak rozmawiać z mamą › Zaciekaw mamę
-              value: /jak-rozmawiac-z-mama#zaciekaw-mame
-            - label: Jak rozmawiać z mamą › Powiedz o poufności
-              value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-            - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-              value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-            - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-              value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-            - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-              value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-            - label: Jak rozmawiać z mamą › Najczęstsze pytania
-              value: /jak-rozmawiac-z-mama#najczestsze-pytania
+            - label: Przedstaw Arthura mamie
+              value: /przedstaw-arthura-mamie
+            - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+              value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+            - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+              value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+            - label: Przedstaw Arthura mamie › Zaciekaw mamę
+              value: /przedstaw-arthura-mamie#zaciekaw-mame
+            - label: Przedstaw Arthura mamie › Powiedz o poufności
+              value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+            - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+              value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+            - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+              value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+            - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+              value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+            - label: Przedstaw Arthura mamie › Najczęstsze pytania
+              value: /przedstaw-arthura-mamie#najczestsze-pytania
             - label: Czego nie obiecujemy
               value: /czego-nie-obiecujemy
             - label: Czego nie obiecujemy › Pomoc w domu
@@ -7197,8 +7197,8 @@ collections:
               value: /#jak-korzystac
             - label: Arthurozmowy – rozmowy z Arthurem › Cena
               value: /#cena
-            - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-              value: /#jak-rozmawiac-z-mama
+            - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+              value: /#przedstaw-arthura-mamie
             - label: O nas
               value: /o-nas
             - label: O nas › Nasze credo
@@ -7239,24 +7239,24 @@ collections:
               value: /jak-korzystac#rezygnacja
             - label: Jak korzystać › Najczęstsze pytania
               value: /jak-korzystac#najczestsze-pytania
-            - label: Jak rozmawiać z mamą
-              value: /jak-rozmawiac-z-mama
-            - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-              value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-            - label: Jak rozmawiać z mamą › Powiedz, że to program
-              value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-            - label: Jak rozmawiać z mamą › Zaciekaw mamę
-              value: /jak-rozmawiac-z-mama#zaciekaw-mame
-            - label: Jak rozmawiać z mamą › Powiedz o poufności
-              value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-            - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-              value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-            - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-              value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-            - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-              value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-            - label: Jak rozmawiać z mamą › Najczęstsze pytania
-              value: /jak-rozmawiac-z-mama#najczestsze-pytania
+            - label: Przedstaw Arthura mamie
+              value: /przedstaw-arthura-mamie
+            - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+              value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+            - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+              value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+            - label: Przedstaw Arthura mamie › Zaciekaw mamę
+              value: /przedstaw-arthura-mamie#zaciekaw-mame
+            - label: Przedstaw Arthura mamie › Powiedz o poufności
+              value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+            - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+              value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+            - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+              value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+            - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+              value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+            - label: Przedstaw Arthura mamie › Najczęstsze pytania
+              value: /przedstaw-arthura-mamie#najczestsze-pytania
             - label: Czego nie obiecujemy
               value: /czego-nie-obiecujemy
             - label: Czego nie obiecujemy › Pomoc w domu
@@ -7801,8 +7801,8 @@ collections:
               value: /#jak-korzystac
             - label: Arthurozmowy – rozmowy z Arthurem › Cena
               value: /#cena
-            - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-              value: /#jak-rozmawiac-z-mama
+            - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+              value: /#przedstaw-arthura-mamie
             - label: O nas
               value: /o-nas
             - label: O nas › Nasze credo
@@ -7843,24 +7843,24 @@ collections:
               value: /jak-korzystac#rezygnacja
             - label: Jak korzystać › Najczęstsze pytania
               value: /jak-korzystac#najczestsze-pytania
-            - label: Jak rozmawiać z mamą
-              value: /jak-rozmawiac-z-mama
-            - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-              value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-            - label: Jak rozmawiać z mamą › Powiedz, że to program
-              value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-            - label: Jak rozmawiać z mamą › Zaciekaw mamę
-              value: /jak-rozmawiac-z-mama#zaciekaw-mame
-            - label: Jak rozmawiać z mamą › Powiedz o poufności
-              value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-            - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-              value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-            - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-              value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-            - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-              value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-            - label: Jak rozmawiać z mamą › Najczęstsze pytania
-              value: /jak-rozmawiac-z-mama#najczestsze-pytania
+            - label: Przedstaw Arthura mamie
+              value: /przedstaw-arthura-mamie
+            - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+              value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+            - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+              value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+            - label: Przedstaw Arthura mamie › Zaciekaw mamę
+              value: /przedstaw-arthura-mamie#zaciekaw-mame
+            - label: Przedstaw Arthura mamie › Powiedz o poufności
+              value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+            - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+              value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+            - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+              value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+            - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+              value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+            - label: Przedstaw Arthura mamie › Najczęstsze pytania
+              value: /przedstaw-arthura-mamie#najczestsze-pytania
             - label: Czego nie obiecujemy
               value: /czego-nie-obiecujemy
             - label: Czego nie obiecujemy › Pomoc w domu
@@ -8266,8 +8266,8 @@ collections:
               value: /#jak-korzystac
             - label: Arthurozmowy – rozmowy z Arthurem › Cena
               value: /#cena
-            - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-              value: /#jak-rozmawiac-z-mama
+            - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+              value: /#przedstaw-arthura-mamie
             - label: O nas
               value: /o-nas
             - label: O nas › Nasze credo
@@ -8308,24 +8308,24 @@ collections:
               value: /jak-korzystac#rezygnacja
             - label: Jak korzystać › Najczęstsze pytania
               value: /jak-korzystac#najczestsze-pytania
-            - label: Jak rozmawiać z mamą
-              value: /jak-rozmawiac-z-mama
-            - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-              value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-            - label: Jak rozmawiać z mamą › Powiedz, że to program
-              value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-            - label: Jak rozmawiać z mamą › Zaciekaw mamę
-              value: /jak-rozmawiac-z-mama#zaciekaw-mame
-            - label: Jak rozmawiać z mamą › Powiedz o poufności
-              value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-            - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-              value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-            - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-              value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-            - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-              value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-            - label: Jak rozmawiać z mamą › Najczęstsze pytania
-              value: /jak-rozmawiac-z-mama#najczestsze-pytania
+            - label: Przedstaw Arthura mamie
+              value: /przedstaw-arthura-mamie
+            - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+              value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+            - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+              value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+            - label: Przedstaw Arthura mamie › Zaciekaw mamę
+              value: /przedstaw-arthura-mamie#zaciekaw-mame
+            - label: Przedstaw Arthura mamie › Powiedz o poufności
+              value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+            - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+              value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+            - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+              value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+            - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+              value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+            - label: Przedstaw Arthura mamie › Najczęstsze pytania
+              value: /przedstaw-arthura-mamie#najczestsze-pytania
             - label: Czego nie obiecujemy
               value: /czego-nie-obiecujemy
             - label: Czego nie obiecujemy › Pomoc w domu
@@ -8870,8 +8870,8 @@ collections:
               value: /#jak-korzystac
             - label: Arthurozmowy – rozmowy z Arthurem › Cena
               value: /#cena
-            - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-              value: /#jak-rozmawiac-z-mama
+            - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+              value: /#przedstaw-arthura-mamie
             - label: O nas
               value: /o-nas
             - label: O nas › Nasze credo
@@ -8912,24 +8912,24 @@ collections:
               value: /jak-korzystac#rezygnacja
             - label: Jak korzystać › Najczęstsze pytania
               value: /jak-korzystac#najczestsze-pytania
-            - label: Jak rozmawiać z mamą
-              value: /jak-rozmawiac-z-mama
-            - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-              value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-            - label: Jak rozmawiać z mamą › Powiedz, że to program
-              value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-            - label: Jak rozmawiać z mamą › Zaciekaw mamę
-              value: /jak-rozmawiac-z-mama#zaciekaw-mame
-            - label: Jak rozmawiać z mamą › Powiedz o poufności
-              value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-            - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-              value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-            - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-              value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-            - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-              value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-            - label: Jak rozmawiać z mamą › Najczęstsze pytania
-              value: /jak-rozmawiac-z-mama#najczestsze-pytania
+            - label: Przedstaw Arthura mamie
+              value: /przedstaw-arthura-mamie
+            - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+              value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+            - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+              value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+            - label: Przedstaw Arthura mamie › Zaciekaw mamę
+              value: /przedstaw-arthura-mamie#zaciekaw-mame
+            - label: Przedstaw Arthura mamie › Powiedz o poufności
+              value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+            - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+              value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+            - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+              value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+            - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+              value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+            - label: Przedstaw Arthura mamie › Najczęstsze pytania
+              value: /przedstaw-arthura-mamie#najczestsze-pytania
             - label: Czego nie obiecujemy
               value: /czego-nie-obiecujemy
             - label: Czego nie obiecujemy › Pomoc w domu
@@ -9335,8 +9335,8 @@ collections:
               value: /#jak-korzystac
             - label: Arthurozmowy – rozmowy z Arthurem › Cena
               value: /#cena
-            - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-              value: /#jak-rozmawiac-z-mama
+            - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+              value: /#przedstaw-arthura-mamie
             - label: O nas
               value: /o-nas
             - label: O nas › Nasze credo
@@ -9377,24 +9377,24 @@ collections:
               value: /jak-korzystac#rezygnacja
             - label: Jak korzystać › Najczęstsze pytania
               value: /jak-korzystac#najczestsze-pytania
-            - label: Jak rozmawiać z mamą
-              value: /jak-rozmawiac-z-mama
-            - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-              value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-            - label: Jak rozmawiać z mamą › Powiedz, że to program
-              value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-            - label: Jak rozmawiać z mamą › Zaciekaw mamę
-              value: /jak-rozmawiac-z-mama#zaciekaw-mame
-            - label: Jak rozmawiać z mamą › Powiedz o poufności
-              value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-            - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-              value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-            - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-              value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-            - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-              value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-            - label: Jak rozmawiać z mamą › Najczęstsze pytania
-              value: /jak-rozmawiac-z-mama#najczestsze-pytania
+            - label: Przedstaw Arthura mamie
+              value: /przedstaw-arthura-mamie
+            - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+              value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+            - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+              value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+            - label: Przedstaw Arthura mamie › Zaciekaw mamę
+              value: /przedstaw-arthura-mamie#zaciekaw-mame
+            - label: Przedstaw Arthura mamie › Powiedz o poufności
+              value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+            - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+              value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+            - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+              value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+            - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+              value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+            - label: Przedstaw Arthura mamie › Najczęstsze pytania
+              value: /przedstaw-arthura-mamie#najczestsze-pytania
             - label: Czego nie obiecujemy
               value: /czego-nie-obiecujemy
             - label: Czego nie obiecujemy › Pomoc w domu
@@ -9939,8 +9939,8 @@ collections:
               value: /#jak-korzystac
             - label: Arthurozmowy – rozmowy z Arthurem › Cena
               value: /#cena
-            - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-              value: /#jak-rozmawiac-z-mama
+            - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+              value: /#przedstaw-arthura-mamie
             - label: O nas
               value: /o-nas
             - label: O nas › Nasze credo
@@ -9981,24 +9981,24 @@ collections:
               value: /jak-korzystac#rezygnacja
             - label: Jak korzystać › Najczęstsze pytania
               value: /jak-korzystac#najczestsze-pytania
-            - label: Jak rozmawiać z mamą
-              value: /jak-rozmawiac-z-mama
-            - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-              value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-            - label: Jak rozmawiać z mamą › Powiedz, że to program
-              value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-            - label: Jak rozmawiać z mamą › Zaciekaw mamę
-              value: /jak-rozmawiac-z-mama#zaciekaw-mame
-            - label: Jak rozmawiać z mamą › Powiedz o poufności
-              value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-            - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-              value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-            - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-              value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-            - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-              value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-            - label: Jak rozmawiać z mamą › Najczęstsze pytania
-              value: /jak-rozmawiac-z-mama#najczestsze-pytania
+            - label: Przedstaw Arthura mamie
+              value: /przedstaw-arthura-mamie
+            - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+              value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+            - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+              value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+            - label: Przedstaw Arthura mamie › Zaciekaw mamę
+              value: /przedstaw-arthura-mamie#zaciekaw-mame
+            - label: Przedstaw Arthura mamie › Powiedz o poufności
+              value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+            - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+              value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+            - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+              value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+            - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+              value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+            - label: Przedstaw Arthura mamie › Najczęstsze pytania
+              value: /przedstaw-arthura-mamie#najczestsze-pytania
             - label: Czego nie obiecujemy
               value: /czego-nie-obiecujemy
             - label: Czego nie obiecujemy › Pomoc w domu
@@ -10404,8 +10404,8 @@ collections:
               value: /#jak-korzystac
             - label: Arthurozmowy – rozmowy z Arthurem › Cena
               value: /#cena
-            - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-              value: /#jak-rozmawiac-z-mama
+            - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+              value: /#przedstaw-arthura-mamie
             - label: O nas
               value: /o-nas
             - label: O nas › Nasze credo
@@ -10446,24 +10446,24 @@ collections:
               value: /jak-korzystac#rezygnacja
             - label: Jak korzystać › Najczęstsze pytania
               value: /jak-korzystac#najczestsze-pytania
-            - label: Jak rozmawiać z mamą
-              value: /jak-rozmawiac-z-mama
-            - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-              value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-            - label: Jak rozmawiać z mamą › Powiedz, że to program
-              value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-            - label: Jak rozmawiać z mamą › Zaciekaw mamę
-              value: /jak-rozmawiac-z-mama#zaciekaw-mame
-            - label: Jak rozmawiać z mamą › Powiedz o poufności
-              value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-            - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-              value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-            - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-              value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-            - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-              value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-            - label: Jak rozmawiać z mamą › Najczęstsze pytania
-              value: /jak-rozmawiac-z-mama#najczestsze-pytania
+            - label: Przedstaw Arthura mamie
+              value: /przedstaw-arthura-mamie
+            - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+              value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+            - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+              value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+            - label: Przedstaw Arthura mamie › Zaciekaw mamę
+              value: /przedstaw-arthura-mamie#zaciekaw-mame
+            - label: Przedstaw Arthura mamie › Powiedz o poufności
+              value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+            - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+              value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+            - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+              value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+            - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+              value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+            - label: Przedstaw Arthura mamie › Najczęstsze pytania
+              value: /przedstaw-arthura-mamie#najczestsze-pytania
             - label: Czego nie obiecujemy
               value: /czego-nie-obiecujemy
             - label: Czego nie obiecujemy › Pomoc w domu
@@ -10844,8 +10844,8 @@ collections:
             value: /#jak-korzystac
           - label: Arthurozmowy – rozmowy z Arthurem › Cena
             value: /#cena
-          - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-            value: /#jak-rozmawiac-z-mama
+          - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+            value: /#przedstaw-arthura-mamie
           - label: O nas
             value: /o-nas
           - label: O nas › Nasze credo
@@ -10886,24 +10886,24 @@ collections:
             value: /jak-korzystac#rezygnacja
           - label: Jak korzystać › Najczęstsze pytania
             value: /jak-korzystac#najczestsze-pytania
-          - label: Jak rozmawiać z mamą
-            value: /jak-rozmawiac-z-mama
-          - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-            value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-          - label: Jak rozmawiać z mamą › Powiedz, że to program
-            value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-          - label: Jak rozmawiać z mamą › Zaciekaw mamę
-            value: /jak-rozmawiac-z-mama#zaciekaw-mame
-          - label: Jak rozmawiać z mamą › Powiedz o poufności
-            value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-          - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-            value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-          - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-            value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-          - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-            value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-          - label: Jak rozmawiać z mamą › Najczęstsze pytania
-            value: /jak-rozmawiac-z-mama#najczestsze-pytania
+          - label: Przedstaw Arthura mamie
+            value: /przedstaw-arthura-mamie
+          - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+            value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+          - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+            value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+          - label: Przedstaw Arthura mamie › Zaciekaw mamę
+            value: /przedstaw-arthura-mamie#zaciekaw-mame
+          - label: Przedstaw Arthura mamie › Powiedz o poufności
+            value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+          - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+            value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+          - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+            value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+          - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+            value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+          - label: Przedstaw Arthura mamie › Najczęstsze pytania
+            value: /przedstaw-arthura-mamie#najczestsze-pytania
           - label: Czego nie obiecujemy
             value: /czego-nie-obiecujemy
           - label: Czego nie obiecujemy › Pomoc w domu
@@ -11159,8 +11159,8 @@ collections:
               value: /#jak-korzystac
             - label: Arthurozmowy – rozmowy z Arthurem › Cena
               value: /#cena
-            - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-              value: /#jak-rozmawiac-z-mama
+            - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+              value: /#przedstaw-arthura-mamie
             - label: O nas
               value: /o-nas
             - label: O nas › Nasze credo
@@ -11201,24 +11201,24 @@ collections:
               value: /jak-korzystac#rezygnacja
             - label: Jak korzystać › Najczęstsze pytania
               value: /jak-korzystac#najczestsze-pytania
-            - label: Jak rozmawiać z mamą
-              value: /jak-rozmawiac-z-mama
-            - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-              value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-            - label: Jak rozmawiać z mamą › Powiedz, że to program
-              value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-            - label: Jak rozmawiać z mamą › Zaciekaw mamę
-              value: /jak-rozmawiac-z-mama#zaciekaw-mame
-            - label: Jak rozmawiać z mamą › Powiedz o poufności
-              value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-            - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-              value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-            - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-              value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-            - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-              value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-            - label: Jak rozmawiać z mamą › Najczęstsze pytania
-              value: /jak-rozmawiac-z-mama#najczestsze-pytania
+            - label: Przedstaw Arthura mamie
+              value: /przedstaw-arthura-mamie
+            - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+              value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+            - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+              value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+            - label: Przedstaw Arthura mamie › Zaciekaw mamę
+              value: /przedstaw-arthura-mamie#zaciekaw-mame
+            - label: Przedstaw Arthura mamie › Powiedz o poufności
+              value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+            - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+              value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+            - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+              value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+            - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+              value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+            - label: Przedstaw Arthura mamie › Najczęstsze pytania
+              value: /przedstaw-arthura-mamie#najczestsze-pytania
             - label: Czego nie obiecujemy
               value: /czego-nie-obiecujemy
             - label: Czego nie obiecujemy › Pomoc w domu
@@ -11781,8 +11781,8 @@ collections:
             value: /#jak-korzystac
           - label: Arthurozmowy – rozmowy z Arthurem › Cena
             value: /#cena
-          - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-            value: /#jak-rozmawiac-z-mama
+          - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+            value: /#przedstaw-arthura-mamie
           - label: O nas
             value: /o-nas
           - label: O nas › Nasze credo
@@ -11823,24 +11823,24 @@ collections:
             value: /jak-korzystac#rezygnacja
           - label: Jak korzystać › Najczęstsze pytania
             value: /jak-korzystac#najczestsze-pytania
-          - label: Jak rozmawiać z mamą
-            value: /jak-rozmawiac-z-mama
-          - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-            value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-          - label: Jak rozmawiać z mamą › Powiedz, że to program
-            value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-          - label: Jak rozmawiać z mamą › Zaciekaw mamę
-            value: /jak-rozmawiac-z-mama#zaciekaw-mame
-          - label: Jak rozmawiać z mamą › Powiedz o poufności
-            value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-          - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-            value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-          - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-            value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-          - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-            value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-          - label: Jak rozmawiać z mamą › Najczęstsze pytania
-            value: /jak-rozmawiac-z-mama#najczestsze-pytania
+          - label: Przedstaw Arthura mamie
+            value: /przedstaw-arthura-mamie
+          - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+            value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+          - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+            value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+          - label: Przedstaw Arthura mamie › Zaciekaw mamę
+            value: /przedstaw-arthura-mamie#zaciekaw-mame
+          - label: Przedstaw Arthura mamie › Powiedz o poufności
+            value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+          - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+            value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+          - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+            value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+          - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+            value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+          - label: Przedstaw Arthura mamie › Najczęstsze pytania
+            value: /przedstaw-arthura-mamie#najczestsze-pytania
           - label: Czego nie obiecujemy
             value: /czego-nie-obiecujemy
           - label: Czego nie obiecujemy › Pomoc w domu
@@ -12213,8 +12213,8 @@ collections:
             value: /#jak-korzystac
           - label: Arthurozmowy – rozmowy z Arthurem › Cena
             value: /#cena
-          - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-            value: /#jak-rozmawiac-z-mama
+          - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+            value: /#przedstaw-arthura-mamie
           - label: O nas
             value: /o-nas
           - label: O nas › Nasze credo
@@ -12255,24 +12255,24 @@ collections:
             value: /jak-korzystac#rezygnacja
           - label: Jak korzystać › Najczęstsze pytania
             value: /jak-korzystac#najczestsze-pytania
-          - label: Jak rozmawiać z mamą
-            value: /jak-rozmawiac-z-mama
-          - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-            value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-          - label: Jak rozmawiać z mamą › Powiedz, że to program
-            value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-          - label: Jak rozmawiać z mamą › Zaciekaw mamę
-            value: /jak-rozmawiac-z-mama#zaciekaw-mame
-          - label: Jak rozmawiać z mamą › Powiedz o poufności
-            value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-          - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-            value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-          - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-            value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-          - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-            value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-          - label: Jak rozmawiać z mamą › Najczęstsze pytania
-            value: /jak-rozmawiac-z-mama#najczestsze-pytania
+          - label: Przedstaw Arthura mamie
+            value: /przedstaw-arthura-mamie
+          - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+            value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+          - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+            value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+          - label: Przedstaw Arthura mamie › Zaciekaw mamę
+            value: /przedstaw-arthura-mamie#zaciekaw-mame
+          - label: Przedstaw Arthura mamie › Powiedz o poufności
+            value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+          - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+            value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+          - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+            value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+          - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+            value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+          - label: Przedstaw Arthura mamie › Najczęstsze pytania
+            value: /przedstaw-arthura-mamie#najczestsze-pytania
           - label: Czego nie obiecujemy
             value: /czego-nie-obiecujemy
           - label: Czego nie obiecujemy › Pomoc w domu
@@ -12556,8 +12556,8 @@ singletons:
           value: /#jak-korzystac
         - label: Arthurozmowy – rozmowy z Arthurem › Cena
           value: /#cena
-        - label: Arthurozmowy – rozmowy z Arthurem › Jak rozmawiać z mamą
-          value: /#jak-rozmawiac-z-mama
+        - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+          value: /#przedstaw-arthura-mamie
         - label: O nas
           value: /o-nas
         - label: O nas › Nasze credo
@@ -12598,24 +12598,24 @@ singletons:
           value: /jak-korzystac#rezygnacja
         - label: Jak korzystać › Najczęstsze pytania
           value: /jak-korzystac#najczestsze-pytania
-        - label: Jak rozmawiać z mamą
-          value: /jak-rozmawiac-z-mama
-        - label: Jak rozmawiać z mamą › Porozmawiaj z Arthurem
-          value: /jak-rozmawiac-z-mama#porozmawiaj-z-arthurem
-        - label: Jak rozmawiać z mamą › Powiedz, że to program
-          value: /jak-rozmawiac-z-mama#powiedz-ze-to-program
-        - label: Jak rozmawiać z mamą › Zaciekaw mamę
-          value: /jak-rozmawiac-z-mama#zaciekaw-mame
-        - label: Jak rozmawiać z mamą › Powiedz o poufności
-          value: /jak-rozmawiac-z-mama#powiedz-o-poufnosci
-        - label: Jak rozmawiać z mamą › Zostaw decyzję mamie
-          value: /jak-rozmawiac-z-mama#zostaw-decyzje-mamie
-        - label: Jak rozmawiać z mamą › Uprzedź o oszustach
-          value: /jak-rozmawiac-z-mama#uprzedz-o-oszustach
-        - label: Jak rozmawiać z mamą › Wysłuchaj wątpliwości
-          value: /jak-rozmawiac-z-mama#wysluchaj-watpliwosci
-        - label: Jak rozmawiać z mamą › Najczęstsze pytania
-          value: /jak-rozmawiac-z-mama#najczestsze-pytania
+        - label: Przedstaw Arthura mamie
+          value: /przedstaw-arthura-mamie
+        - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+          value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+        - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+          value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+        - label: Przedstaw Arthura mamie › Zaciekaw mamę
+          value: /przedstaw-arthura-mamie#zaciekaw-mame
+        - label: Przedstaw Arthura mamie › Powiedz o poufności
+          value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+        - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+          value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+        - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+          value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+        - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+          value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+        - label: Przedstaw Arthura mamie › Najczęstsze pytania
+          value: /przedstaw-arthura-mamie#najczestsze-pytania
         - label: Czego nie obiecujemy
           value: /czego-nie-obiecujemy
         - label: Czego nie obiecujemy › Pomoc w domu

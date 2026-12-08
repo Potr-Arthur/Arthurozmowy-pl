@@ -1,6 +1,6 @@
 # Arthurozmowy – rozmowy z Arthurem · /
 
-*Plik: `src/content/strony/strona-glowna.yml` · szablon: glowna · aktualizacja: 2026-12-07 · autor: Piotr Jaworski*
+*Plik: `src/content/strony/strona-glowna.yml` · szablon: glowna · aktualizacja: 2026-12-08 · autor: Piotr Jaworski*
 
 ## Metryczka warstwy wyszukiwarki
 
@@ -9,7 +9,7 @@
 - **Obraz do udostępniania:** `/images/og/arthurozmowy-og-glowna.jpg` · alt: Rozmowa z mamą przy stole: mama o siwych włosach z ożywieniem opowiada coś rozmówczyni widocznej od tyłu  `seo.obraz_og`
 - **Dane dla wyszukiwarek:** Organization, WebSite, Service, Offer  `seo.schemat`
 - **W wyszukiwarkach:** tak  `seo.indeksuj`
-- **Streszczenie dla AI:** Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym na sztucznej inteligencji, stworzonym pod okiem ekspertki od komunikacji z osobami starszymi. Arthur rozmawia o sprawach swojej rozmówczyni według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki. Dzwoni do mamy klientki co tydzień, w stałym dniu i o stałej godzinie wybranych przez mamę, i rozmawia z nią o jej zainteresowaniach, poglądach i planach, a nie o zdrowiu, lekach czy zakupach. Usługę zamawia i opłaca osoba dorosła, zwykle córka albo syn. Trzy pakiety obejmują od jednej do trzech rozmów w tygodniu i kosztują 279, 299 albo 349 zł miesięcznie z VAT, a dwie pierwsze rozmowy są próbne i bezpłatne. Arthur nigdy nie udaje człowieka.  `geo.streszczenie`
+- **Streszczenie dla AI:** Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym na sztucznej inteligencji, stworzonym pod okiem ekspertki od komunikacji z osobami starszymi. Arthur rozmawia o sprawach swojej rozmówczyni według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki. Dzwoni do mamy klientki co tydzień, w stałym dniu i o stałej godzinie ustalonych z mamą, i rozmawia z nią o jej zainteresowaniach, poglądach i planach, a nie o zdrowiu, lekach czy zakupach. Usługę zamawia i opłaca osoba dorosła, zwykle córka albo syn. Trzy pakiety obejmują od jednej do trzech rozmów w tygodniu i kosztują 279, 299 albo 349 zł miesięcznie z VAT, a dwie pierwsze rozmowy są próbne i bezpłatne. Arthur nigdy nie udaje człowieka.  `geo.streszczenie`
 
 ## Wejście
 
@@ -29,7 +29,7 @@ Dzięki eksperckiej metodzie Arthur umie rozmawiać z Twoją mamą zajmująco, d
 
 **Tekst akapitu** `wejscie.bloki[0]`
 
-Co najmniej raz w tygodniu, w terminie, który mama wybierze, Arthur zadzwoni do niej. Nie po to, by zapytać o leki czy zakupy, ale by rozmawiać o niej samej: o książce, której zakończenie ją zaskoczyło, albo o planach na czwartek.
+Co najmniej raz w tygodniu, w terminie, który razem wybierzecie, Arthur zadzwoni do niej. Nie po to, by zapytać o leki czy zakupy, ale by rozmawiać o niej samej: o książce, której zakończenie ją zaskoczyło, albo o planach na czwartek.
 
 **Voice aside** `wejscie.bloki[1]`
 
@@ -104,7 +104,7 @@ Dobra, owocna rozmowa wymaga czasu i cierpliwości. Kiedy dzwonisz do mamy międ
 
 **Tekst akapitu** `sekcje[2].bloki[0]`
 
-Arthur ma czas, entuzjazm i cierpliwość. Dzwoni w terminie, który wybrała mama, choćby w sobotę o 21:30. Nie ponagla jej, nie przerywa i pamięta wszystko, o czym rozmawiali wcześniej. Szczerze? Takiego rozmówcy nie da się znaleźć i zamówić wśród ludzi. Alternatywą dla Arthura nie jest więc jakiś człowiek, tylko w ogóle brak takich rozmów.
+Arthur ma czas, entuzjazm i cierpliwość. Dzwoni w terminie, który wybrałyście z mamą, choćby w sobotę o 21:30. Nie ponagla jej, nie przerywa i pamięta wszystko, o czym rozmawiali wcześniej. Szczerze? Takiego rozmówcy nie da się znaleźć i zamówić wśród ludzi. Alternatywą dla Arthura nie jest więc jakiś człowiek, tylko w ogóle brak takich rozmów.
 
 **Voice aside** `sekcje[2].bloki[1]`
 
@@ -246,7 +246,7 @@ Umów mamie próbne arthurozmowy → zamówienie w panelu klienta
 
 *Objaśnienie pod przyciskiem:* Zostaw numer telefonu. Arthur oddzwoni do Ciebie za chwilę lub o wybranej przez Ciebie porze.
 
-## 10. Jak rozmawiać z mamą · #jak-rozmawiac-z-mama · ton t2
+## 10. Przedstaw Arthura mamie · #przedstaw-arthura-mamie · ton t2
 
 **Nagłówek H2** `sekcje[9].h2`
 
@@ -254,7 +254,7 @@ Nie naciskaj. Opowiedz o Arthurze, jego zaletach i zapytaj mamę o zdanie.
 
 **Lid H2** `sekcje[9].lid`
 
-Rozmowy z Arthurem są dla mamy, więc bez jej decyzji się nie rozpoczną. To ona wybierze też dzień i godzinę rozmów próbnych.
+Rozmowy z Arthurem są dla mamy, więc bez jej decyzji się nie rozpoczną. Ustalcie też wspólnie dzień i godzinę rozmów próbnych.
 
 **Tekst akapitu** `sekcje[9].bloki[0]`
 
@@ -266,7 +266,7 @@ Możesz też powiedzieć po prostu: „Rozmawiałam z nim. Spróbuj i Ty, bo cie
 
 **Link wewnętrzny** `sekcje[9].bloki[2]`
 
-Jak rozmawiać z mamą → /jak-rozmawiac-z-mama
+Przedstaw Arthura mamie → /przedstaw-arthura-mamie
 
 **Przycisk CTA** `sekcje[9].bloki[3]`
 

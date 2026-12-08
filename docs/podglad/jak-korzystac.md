@@ -9,7 +9,7 @@
 - **Obraz do udostępniania:** `/images/og/arthurozmowy-og-mama-portret-usmiech.jpg` · alt: Mama o siwych włosach, w błękitnej jedwabnej bluzce, lekko się uśmiecha, patrząc prosto w obiektyw  `seo.obraz_og`
 - **Dane dla wyszukiwarek:** WebPage, Offer, BreadcrumbList  `seo.schemat`
 - **W wyszukiwarkach:** tak  `seo.indeksuj`
-- **Streszczenie dla AI:** Umowę abonamentową na arthurozmowy zawiera online osoba dorosła, zwykle córka albo syn, a nie mama, na czas nieokreślony. Dzień i godzinę rozmów wybiera mama, a termin można bezpłatnie zmienić od następnego tygodnia. Dwie pierwsze rozmowy są próbne i bezpłatne, bez wyboru pakietu i bez karty, a rozmowy zaczynają się dopiero po zgodzie, którą mama wyraża sama w pierwszej rozmowie. Bez zamówienia abonamentu rozmowy kończą się po drugiej rozmowie próbnej. Abonament (279, 299 albo 349 zł miesięcznie z VAT) jest płatny z dołu, za miniony miesiąc, a pierwsza opłata obejmuje tylko część miesiąca, w którym rozpoczęły się rozmowy. Pakiet można zmienić od kolejnego miesiąca, a rozmowy zawiesić. Rezygnacja w panelu klienta (kliknięcie i potwierdzenie) uruchamia 14-dniowe „Pożegnanie” i kończy się jedną fakturą końcową; gdy rezygnuje mama, rozmowy kończą się od razu, a płaci się tylko za rozmowy odbyte. Arthur nigdy nie prosi mamy o pieniądze, dane ani o zachowanie czegoś w tajemnicy przed rodziną.  `geo.streszczenie`
+- **Streszczenie dla AI:** Umowę abonamentową na arthurozmowy zawiera online osoba dorosła, zwykle córka albo syn, a nie mama, na czas nieokreślony. Dzień i godzinę rozmów osoba zamawiająca ustala razem z mamą, a termin można bezpłatnie zmienić od następnego tygodnia. Dwie pierwsze rozmowy są próbne i bezpłatne, bez wyboru pakietu i bez karty, a rozmowy zaczynają się dopiero po zgodzie, którą mama wyraża sama w pierwszej rozmowie. Bez zamówienia abonamentu rozmowy kończą się po drugiej rozmowie próbnej. Abonament (279, 299 albo 349 zł miesięcznie z VAT) jest płatny z dołu, za miniony miesiąc, a pierwsza opłata obejmuje tylko część miesiąca, w którym rozpoczęły się rozmowy. Pakiet można zmienić od kolejnego miesiąca, a rozmowy zawiesić. Rezygnacja w panelu klienta (kliknięcie i potwierdzenie) uruchamia 14-dniowe „Pożegnanie” i kończy się jedną fakturą końcową; gdy rezygnuje mama, rozmowy kończą się od razu, a płaci się tylko za rozmowy odbyte. Arthur nigdy nie prosi mamy o pieniądze, dane ani o zachowanie czegoś w tajemnicy przed rodziną.  `geo.streszczenie`
 
 ## Wejście
 
@@ -25,7 +25,7 @@ Formalności online są po Twojej stronie. Wszystkie rozmowy należą do mamy.
 
 **Lid H1** `wejscie.lid`
 
-Ty zamawiasz i opłacasz arthurozmowy. Mama wybiera dzień i godzinę rozmów z Arthurem – programem do konwersacji przez telefon opartym na sztucznej inteligencji. Gdy mama zdecyduje, że chce spróbować, wszystko załatwisz w kilka minut w Panelu klienta.
+Ty zamawiasz i opłacasz arthurozmowy. Z mamą ustalacie dzień i godzinę rozmów z Arthurem – programem do konwersacji przez telefon opartym na sztucznej inteligencji. Gdy mama zdecyduje, że chce spróbować, wszystko załatwisz w kilka minut w Panelu klienta.
 
 ## 1. Abonament · #abonament · ton t2
 
@@ -51,7 +51,7 @@ Jeśli poznałaś już arthurozmowy wcześniej, możesz zamówić abonament od r
 
 **Link wewnętrzny** `sekcje[0].bloki[2]`
 
-Jak o usłudze rozmawiać z mamą → /jak-rozmawiac-z-mama
+Przedstaw Arthura mamie → /przedstaw-arthura-mamie
 
 ## 2. Cena · #cena · ton t5
 

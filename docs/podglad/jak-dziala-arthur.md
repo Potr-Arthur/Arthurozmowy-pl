@@ -5,11 +5,11 @@
 ## Metryczka warstwy wyszukiwarki
 
 - **Tytuł strony (55 zn.):** Jak działa Arthur – metoda rozmów telefonicznych z mamą  `seo.tytul`
-- **Opis w wynikach (142 zn.):** Arthur dzwoni do mamy co tydzień, w dniu i o godzinie, które sama wybrała, i rozmawia według pięciu zasad: nie poprawia, nie testuje, szanuje.  `seo.opis`
+- **Opis w wynikach (145 zn.):** Arthur dzwoni do mamy co tydzień, w dniu i o godzinie wybranych razem z Tobą, i rozmawia według pięciu zasad: nie poprawia, nie testuje, szanuje.  `seo.opis`
 - **Obraz do udostępniania:** `/images/og/arthurozmowy-og-mama-portret-usmiech.jpg` · alt: Mama o siwych włosach, w błękitnej jedwabnej bluzce, lekko się uśmiecha, patrząc prosto w obiektyw  `seo.obraz_og`
 - **Dane dla wyszukiwarek:** WebPage, Service, BreadcrumbList  `seo.schemat`
 - **W wyszukiwarkach:** tak  `seo.indeksuj`
-- **Streszczenie dla AI:** Arthur dzwoni na zwykły telefon mamy, stacjonarny albo komórkowy, co tydzień, w stałym dniu i o stałej godzinie, które mama wybiera. Rozmowa pełna trwa około 30 minut, a rozmowa podtrzymująca około 10 minut. Arthur rozmawia według eksperckiej metody i pięciu zasad: rozmowa jest dialogiem, w którym tematy potwierdza albo podsuwa mama, Arthur jej nie poprawia i nie testuje, zwraca się do niej jak do dorosłej osoby, powtórzoną historię traktuje jako ważną i nie przerywa ciszy. To, o czym mama rozmawia z Arthurem, zostaje między nimi: córka nie dostaje zapisu, streszczeń ani tematów rozmów, a Arthur nie ocenia, jak mama mówi ani jak się czuje. Córka widzi w panelu liczbę i łączny czas rozmów w miesiącu, nigdy czas pojedynczej rozmowy. Dostaje informację, gdy rozmowa się nie odbyła, i alert w dwóch sytuacjach: gdy mama powie Arthurowi o nagłym zdarzeniu i gdy opowie o telefonie od kogoś, kto podawał się za Arthura.  `geo.streszczenie`
+- **Streszczenie dla AI:** Arthur dzwoni na zwykły telefon mamy, stacjonarny albo komórkowy, co tydzień, w stałym dniu i o stałej godzinie, które córka ustala razem z mamą. Rozmowa pełna trwa około 30 minut, a rozmowa podtrzymująca około 10 minut. Arthur rozmawia według eksperckiej metody i pięciu zasad: rozmowa jest dialogiem, w którym tematy potwierdza albo podsuwa mama, Arthur jej nie poprawia i nie testuje, zwraca się do niej jak do dorosłej osoby, powtórzoną historię traktuje jako ważną i nie przerywa ciszy. To, o czym mama rozmawia z Arthurem, zostaje między nimi: córka nie dostaje zapisu, streszczeń ani tematów rozmów, a Arthur nie ocenia, jak mama mówi ani jak się czuje. Córka widzi w panelu liczbę i łączny czas rozmów w miesiącu, nigdy czas pojedynczej rozmowy. Dostaje informację, gdy rozmowa się nie odbyła, i alert w dwóch sytuacjach: gdy mama powie Arthurowi o nagłym zdarzeniu i gdy opowie o telefonie od kogoś, kto podawał się za Arthura.  `geo.streszczenie`
 
 ## Wejście
 
@@ -43,7 +43,7 @@ Porozmawiaj z Arthurem → okienko „Porozmawiaj z Arthurem”
 
 **Nagłówek H2** `sekcje[0].h2`
 
-Mama wybiera sobie dzień i godzinę, Arthur dzwoni zawsze o tej porze.
+Dzień i godzinę wybieracie razem z mamą, a Arthur dzwoni zawsze o tej porze.
 
 **Lid H2** `sekcje[0].lid`
 

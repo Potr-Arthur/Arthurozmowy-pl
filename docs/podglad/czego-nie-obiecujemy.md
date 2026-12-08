@@ -1,6 +1,6 @@
 # Czego nie obiecujemy · /czego-nie-obiecujemy
 
-*Plik: `src/content/strony/czego-nie-obiecujemy.yml` · szablon: podstrona · aktualizacja: 2026-11-23 · autor: Piotr Jaworski*
+*Plik: `src/content/strony/czego-nie-obiecujemy.yml` · szablon: podstrona · aktualizacja: 2026-12-08 · autor: Piotr Jaworski*
 
 ## Metryczka warstwy wyszukiwarki
 
@@ -9,7 +9,7 @@
 - **Obraz do udostępniania:** `/images/og/arthurozmowy-og-mama-portret-usmiech.jpg` · alt: Mama o siwych włosach, w błękitnej jedwabnej bluzce, lekko się uśmiecha, patrząc prosto w obiektyw  `seo.obraz_og`
 - **Dane dla wyszukiwarek:** WebPage, BreadcrumbList  `seo.schemat`
 - **W wyszukiwarkach:** tak  `seo.indeksuj`
-- **Streszczenie dla AI:** Arthurozmowy to rozmowy przez telefon, a nie opieka ani teleopieka, więc Arthur nie zastąpi pomocy w domu, przycisku SOS ani lekarza, nie wie, co dzieje się u mamy między rozmowami, nie wzywa pogotowia, nie stawia diagnoz i nie udziela porad medycznych. Nie ma dowodów, że rozmowy z Arthurem chronią przed demencją, i usługa tego nie obiecuje. Obiecuje rozmowy w stałym terminie wybranym przez mamę, prowadzone według eksperckiej metody, i poufność rozmów: rodzina nie dostaje raportów ani tematów rozmów, a alert tylko wtedy, gdy mama powie Arthurowi o nagłym zdarzeniu albo o telefonie od kogoś, kto podawał się za Arthura.  `geo.streszczenie`
+- **Streszczenie dla AI:** Arthurozmowy to rozmowy przez telefon, a nie opieka ani teleopieka, więc Arthur nie zastąpi pomocy w domu, przycisku SOS ani lekarza, nie wie, co dzieje się u mamy między rozmowami, nie wzywa pogotowia, nie stawia diagnoz i nie udziela porad medycznych. Nie ma dowodów, że rozmowy z Arthurem chronią przed demencją, i usługa tego nie obiecuje. Obiecuje rozmowy w stałym terminie ustalonym z mamą, prowadzone według eksperckiej metody, i poufność rozmów: rodzina nie dostaje raportów ani tematów rozmów, a alert tylko wtedy, gdy mama powie Arthurowi o nagłym zdarzeniu albo o telefonie od kogoś, kto podawał się za Arthura.  `geo.streszczenie`
 
 ## Wejście
 
@@ -113,7 +113,7 @@ Obiecujemy regularne, dobre i inspirujące rozmowy według eksperckiej metody.
 
 **Lid H2** `sekcje[5].lid`
 
-Arthur dzwoni do mamy o umówionej porze, w dniu i o godzinie, które wybrała, a co tydzień mama ma tyle rozmów, ile przewiduje wybrany pakiet.
+Arthur dzwoni do mamy o umówionej porze, w dniu i o godzinie, które razem wybrałyście, a co tydzień mama ma tyle rozmów, ile przewiduje wybrany pakiet.
 
 **Tekst akapitu** `sekcje[5].bloki[0]`
 
