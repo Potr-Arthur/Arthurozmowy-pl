@@ -52,9 +52,9 @@
 | Nr | Rozdział (spis treści) | Kotwica | Zdjęcie | Lid | Bloki w kolejności |
 |---|---|---|---|---|---|
 | 0 | Wejście | — | tak | tak | — |
-| 1 | Abonament | #abonament | — | tak | Tekst akapitu, Link wewnętrzny |
-| 2 | Cena | #cena | — | tak | Tekst akapitu, Karty ceny, Tekst akapitu, Voice aside |
-| 3 | Rezygnacja | #rezygnacja | tak | tak | Tekst akapitu, Przycisk CTA (Porozmawiaj z Arthurem) |
+| 1 | Abonament | #abonament | — | tak | Tekst akapitu, Voice aside, Link wewnętrzny |
+| 2 | Cena | #cena | — | tak | Karty ceny, Tekst akapitu, Voice aside |
+| 3 | Rezygnacja | #rezygnacja | tak | tak | Tekst akapitu, Voice aside, Przycisk CTA (Porozmawiaj z Arthurem) |
 | 4 | (poza spisem) | #najczestsze-pytania | — | — | Najczęstsze pytania (akordeon) |
 
 ## Jak rozmawiać z mamą · `/jak-rozmawiac-z-mama` · `src/content/strony/jak-rozmawiac-z-mama.yml`

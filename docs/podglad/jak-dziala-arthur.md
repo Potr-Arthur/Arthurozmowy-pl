@@ -1,6 +1,6 @@
 # Jak działa Arthur · /jak-dziala-arthur
 
-*Plik: `src/content/strony/jak-dziala-arthur.yml` · szablon: podstrona · aktualizacja: 2026-12-07 · autor: Piotr Jaworski*
+*Plik: `src/content/strony/jak-dziala-arthur.yml` · szablon: podstrona · aktualizacja: 2026-12-08 · autor: Piotr Jaworski*
 
 ## Metryczka warstwy wyszukiwarki
 
@@ -144,7 +144,7 @@ Arthur da Ci znać jeszcze w dwóch sytuacjach: gdy mama powie mu o nagłym, nie
 
 **Voice aside** `sekcje[3].bloki[1]`
 
-Aby dowiedzieć się, o czym mama rozmawia z Arthurem, jakie tematy poruszają i jak podobają jej się te rozmowy, po prostu zapytaj mamę.
+O tym, o czym mama rozmawia z Arthurem, jakie tematy poruszają i jak jej się te rozmowy podobają, może Ci opowiedzieć tylko ona.
 
 **Link wewnętrzny** `sekcje[3].bloki[2]`
 
