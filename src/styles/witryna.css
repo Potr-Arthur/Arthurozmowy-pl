@@ -338,8 +338,11 @@ body:has(.menu[open]) .stale{display:none}
 .okno label{display:grid;gap:6px;font-weight:600}
 .okno legend{font-weight:600;margin-bottom:6px;padding:0}
 .okno .wybor{display:flex;gap:10px;align-items:center;font-weight:400}
+.okno .wybor input{flex:none;width:20px;height:20px;margin:0}
+.okno .wybor.okno__zgoda{align-items:flex-start}
+.okno .wybor.okno__zgoda input{margin-top:.15em}
 .okno__termin{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
-.okno input:not([type=radio]),.okno textarea{font:inherit;width:100%;min-width:0;padding:12px;border:1px solid var(--linia);background:var(--bialy);color:var(--onyks);border-radius:6px;min-height:48px}
+.okno input:not([type=radio]):not([type=checkbox]),.okno textarea{font:inherit;width:100%;min-width:0;padding:12px;border:1px solid var(--linia);background:var(--bialy);color:var(--onyks);border-radius:6px;min-height:48px}
 .okno textarea{resize:vertical}
 /* formularz nieaktywny: pola przygaszone, przycisk półprzezroczysty */
 .okno input:disabled,.okno textarea:disabled{background:color-mix(in srgb,var(--piasek) 45%,var(--paper));border-style:dashed;cursor:not-allowed}
