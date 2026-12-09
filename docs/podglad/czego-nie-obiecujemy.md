@@ -5,7 +5,7 @@
 ## Metryczka warstwy wyszukiwarki
 
 - **Tytuł strony (55 zn.):** Czego nie obiecują arthurozmowy – rozmowa, a nie opieka  `seo.tytul`
-- **Opis w wynikach (156 zn.):** Arthurozmowy to rozmowy przez telefon, nie opieka. Arthur nie pomoże mamie w domu, nie wezwie pomocy, nie postawi diagnozy i nie doradzi w sprawach majątku.  `seo.opis`
+- **Opis w wynikach (150 zn.):** Arthurozmowy to rozmowy przez telefon, nie opieka. Arthur nie pomoże w domu, nie wezwie pomocy, nie postawi diagnozy i nie doradzi w sprawach majątku.  `seo.opis`
 - **Obraz do udostępniania:** `/images/og/arthurozmowy-og-mama-portret-usmiech.jpg` · alt: Mama o siwych włosach, w błękitnej jedwabnej bluzce, lekko się uśmiecha, patrząc prosto w obiektyw  `seo.obraz_og`
 - **Dane dla wyszukiwarek:** WebPage, BreadcrumbList  `seo.schemat`
 - **W wyszukiwarkach:** tak  `seo.indeksuj`

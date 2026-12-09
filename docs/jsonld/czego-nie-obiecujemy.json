@@ -6,7 +6,7 @@
       "@id": "https://arthurozmowy.pl/czego-nie-obiecujemy#strona",
       "url": "https://arthurozmowy.pl/czego-nie-obiecujemy",
       "name": "Czego nie obiecują arthurozmowy – rozmowa, a nie opieka",
-      "description": "Arthurozmowy to rozmowy przez telefon, nie opieka. Arthur nie pomoże mamie w domu, nie wezwie pomocy, nie postawi diagnozy i nie doradzi w sprawach majątku.",
+      "description": "Arthurozmowy to rozmowy przez telefon, nie opieka. Arthur nie pomoże w domu, nie wezwie pomocy, nie postawi diagnozy i nie doradzi w sprawach majątku.",
       "inLanguage": "pl-PL",
       "isPartOf": {
         "@id": "https://arthurozmowy.pl/#witryna"
