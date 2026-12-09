@@ -407,14 +407,20 @@ def okno_pola(kontakt=False):
         pola = [s("tytul", "Tytuł"), t("wstep", "Wstęp"), s("pole_imie", "Pole: imię"), s("pole_email", "Pole: e-mail"),
                 s("pole_telefon", "Pole: telefon"), s("pole_wiadomosc", "Pole: wiadomość"), s("przycisk", "Przycisk")]
     else:
-        pola = [s("tytul", "Tytuł"), t("wstep", "Wstęp"), s("pole_numer", "Pole: numer"),
+        pola = [s("tytul", "Tytuł"), t("wstep", "Wstęp"),
+                s("pole_imie", "Pole: imię", hint="Arthur zwraca się do tej osoby po imieniu."),
+                s("pole_numer", "Pole: numer"),
+                s("pole_email", "Pole: e-mail", hint="Na ten adres po rozmowie idzie link do zamówienia i najwyżej dwa przypomnienia (po 3 i po 5 dniach)."),
                 s("pytanie_kiedy", "Pytanie o porę"), s("opcja_teraz", "Opcja: teraz"), s("opcja_termin", "Opcja: termin"),
                 s("pole_data", "Pole: data"), s("pole_godzina", "Pole: godzina"), s("przycisk", "Przycisk")]
     pola += [t("potwierdzenie", "Potwierdzenie"), t("blad", "Komunikat błędu"),
-             t("zgoda", "Zgoda i informacja RODO", hint="Zmieniamy tylko razem z polityką prywatności.")]
+             t("zgoda", "Zgoda i informacja RODO" if kontakt else "Zgoda na telefon i e-mail (pole wyboru, obowiązkowe)",
+               hint="Zmieniamy tylko razem z polityką prywatności." if kontakt else
+               "Warunek rozmowy: telefon od Arthura, a po rozmowie e-mail z linkiem do zamówienia i najwyżej dwa przypomnienia "
+               "(Oferta, rozdz. 3.8 i 11.9). Zmieniamy tylko razem z polityką prywatności.")]
     if not kontakt:
-        pola.append(t("zgoda_sms", "Osobna zgoda na SMS po rozmowie (pole wyboru, nieobowiązkowe)",
-                      hint="Marketing bezpośredni: osobne, niezaznaczone pole (Regulamin usługi, § 6). Zmieniamy tylko razem z polityką prywatności."))
+        pola.append(t("zgoda_oferta", "Osobna zgoda na informacje o ofercie (pole wyboru, nieobowiązkowe)",
+                      hint="Marketing bezpośredni: osobne pole, niezaznaczone z góry (Oferta, rozdz. 11.9). Zmieniamy tylko razem z polityką prywatności."))
     return pola
 
 def lista_linkow(name, label, summary="{{fields.tekst}} → {{fields.adres}}", hint=None, adres_readonly=False, **kw):

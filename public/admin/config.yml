@@ -12871,10 +12871,20 @@ singletons:
       name: wstep
       widget: text
       required: false
+    - label: 'Pole: imię'
+      name: pole_imie
+      widget: string
+      required: false
+      hint: Arthur zwraca się do tej osoby po imieniu.
     - label: 'Pole: numer'
       name: pole_numer
       widget: string
       required: false
+    - label: 'Pole: e-mail'
+      name: pole_email
+      widget: string
+      required: false
+      hint: Na ten adres po rozmowie idzie link do zamówienia i najwyżej dwa przypomnienia (po 3 i po 5 dniach).
     - label: Pytanie o porę
       name: pytanie_kiedy
       widget: string
@@ -12907,17 +12917,18 @@ singletons:
       name: blad
       widget: text
       required: false
-    - label: Zgoda i informacja RODO
+    - label: Zgoda na telefon i e-mail (pole wyboru, obowiązkowe)
       name: zgoda
       widget: text
       required: false
-      hint: Zmieniamy tylko razem z polityką prywatności.
-    - label: Osobna zgoda na SMS po rozmowie (pole wyboru, nieobowiązkowe)
-      name: zgoda_sms
+      hint: 'Warunek rozmowy: telefon od Arthura, a po rozmowie e-mail z linkiem do zamówienia i najwyżej dwa przypomnienia
+        (Oferta, rozdz. 3.8 i 11.9). Zmieniamy tylko razem z polityką prywatności.'
+    - label: Osobna zgoda na informacje o ofercie (pole wyboru, nieobowiązkowe)
+      name: zgoda_oferta
       widget: text
       required: false
-      hint: 'Marketing bezpośredni: osobne, niezaznaczone pole (Regulamin usługi, § 6). Zmieniamy tylko razem z
-        polityką prywatności.'
+      hint: 'Marketing bezpośredni: osobne pole, niezaznaczone z góry (Oferta, rozdz. 11.9). Zmieniamy tylko razem
+        z polityką prywatności.'
     hint: Okienko jest nieaktywne do oceny skutków dla ochrony danych (Z6) i polityki prywatności.
   - label: Okienko „Napisz do nas”
     name: okno_kontaktu
