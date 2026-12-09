@@ -89,7 +89,7 @@
 
 | Nr | Rozdział (spis treści) | Kotwica | Zdjęcie | Lid | Bloki w kolejności |
 |---|---|---|---|---|---|
-| 0 | Wejście | — | tak | tak | Tekst akapitu, Przycisk CTA (Porozmawiaj z Arthurem) |
+| 0 | Wejście | — | tak | tak | Przycisk CTA (Porozmawiaj z Arthurem) |
 | 1 | Oszuści | #oszusci | tak | tak | Lista, Voice aside, Tekst akapitu, Link wewnętrzny |
 | 2 | Dane mamy | #dane-mamy | — | tak | Tekst akapitu, Voice aside, Link wewnętrzny |
 | 3 | Jawność | #jawnosc | — | tak | Tekst akapitu |
