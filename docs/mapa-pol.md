@@ -141,10 +141,10 @@
 | `czym-sa-arthurozmowy` | Czym są arthurozmowy? | Arthurozmowy | O nas |
 | `jaka-korzysc-odniesie-mama` | Jaką korzyść odniesie mama dzięki rozmowom z Arthurem? | Arthurozmowy | — |
 | `kim-jest-arthur` | Kim jest Arthur? | Arthurozmowy | O nas |
-| `arthur-a-zatrudniona-osoba` | W czym Arthur jest lepszy od zatrudnionej osoby, która dzwoniłaby do mamy? | Arthurozmowy | O nas |
+| `arthur-a-zatrudniona-osoba` | Czy nie lepiej zatrudnić kogoś, kto dzwoniłby do mamy? | Arthurozmowy | O nas |
 | `w-czym-arthur-nie-pomoze` | W czym Arthur nie będzie mógł pomóc? | Arthurozmowy | — |
 | `arthurozmowy-a-teleopieka` | Czym arthurozmowy różnią się od teleopieki i opaski SOS? | Arthurozmowy | — |
-| `jak-czesto-rozmowy` | Jak często mama rozmawiać będzie z Arthurem? | Rozmowy z Arthurem | — |
+| `jak-czesto-rozmowy` | Jak często mama będzie rozmawiać z Arthurem? | Rozmowy z Arthurem | — |
 | `ile-trwa-rozmowa` | Ile trwa jedna rozmowa? | Rozmowy z Arthurem | Przedstaw Arthura mamie |
 | `czego-mama-potrzebuje` | Czego mama potrzebuje, żeby rozmawiać z Arthurem? | Rozmowy z Arthurem | Jak działa Arthur |
 | `co-jesli-mama-nie-odbierze` | Co się dzieje, gdy mama nie odbierze telefonu od Arthura? | Rozmowy z Arthurem | — |
@@ -157,6 +157,8 @@
 | `niepokojaca-zmiana` | Kiedy Arthur da mi znać o czymś, co powiedziała mama? | Mama i Ty | Czego nie obiecujemy |
 | `ile-kosztuja` | Ile kosztują arthurozmowy? | Cena i rezygnacja | — |
 | `miesiac-probny` | Czy będziemy mogły najpierw wypróbować arthurozmowy? | Cena i rezygnacja | Jak działa Arthur |
+| `kiedy-place` | Kiedy płacę za arthurozmowy? | Cena i rezygnacja | — |
+| `jak-dlugo-abonament` | Jak długo trwa abonament? | Cena i rezygnacja | — |
 | `jak-zrezygnowac` | Jak zrezygnować z arthurozmów? | Cena i rezygnacja | Jak działa Arthur |
 | `rozmowa-z-programem` | Czy to w porządku, że mama będzie rozmawiać z programem, a nie z człowiekiem? | Trudne pytania | Przedstaw Arthura mamie, Czego nie obiecujemy |
 | `czy-nie-wyreczam-sie` | Czy aby nie wyręczam się Arthurem w rozmowach z mamą? | Trudne pytania | Przedstaw Arthura mamie, Czego nie obiecujemy |

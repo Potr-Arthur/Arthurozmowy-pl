@@ -79,6 +79,6 @@ Najczęstsze pytania
 
 - Czym są arthurozmowy?  `baza:czym-sa-arthurozmowy`
 - Kim jest Arthur?  `baza:kim-jest-arthur`
-- W czym Arthur jest lepszy od zatrudnionej osoby, która dzwoniłaby do mamy?  `baza:arthur-a-zatrudniona-osoba`
+- Czy nie lepiej zatrudnić kogoś, kto dzwoniłby do mamy?  `baza:arthur-a-zatrudniona-osoba`
 
 **Link wewnętrzny:** Wszystkie pytania → /pytania
