@@ -77,12 +77,13 @@
 |---|---|---|---|---|---|
 | 0 | Wejście | — | tak | tak | — |
 | 1 | Pomoc w domu | #pomoc-w-domu | — | tak | Tekst akapitu |
-| 2 | Nagłe zdarzenia | #nagle-zdarzenia | — | tak | Tekst akapitu |
+| 2 | Nagłe zdarzenia | #nagle-zdarzenia | — | tak | Tekst akapitu, Voice aside, Tekst akapitu |
 | 3 | Zdrowie | #zdrowie | — | tak | Tekst akapitu |
-| 4 | Pamięć | #pamiec | — | tak | Tekst akapitu |
-| 5 | Twoja rola | #twoja-rola | tak | tak | Tekst akapitu, Przycisk CTA (Porozmawiaj z Arthurem) |
-| 6 | Co obiecujemy | #co-obiecujemy | — | tak | Tekst akapitu, Voice aside |
-| 7 | (poza spisem) | #najczestsze-pytania | — | — | Najczęstsze pytania (akordeon), Link wewnętrzny |
+| 4 | Pieniądze i majątek | #pieniadze-i-majatek | — | tak | Tekst akapitu, Karta cytatu |
+| 5 | Pamięć | #pamiec | — | tak | Tekst akapitu |
+| 6 | Twoja rola | #twoja-rola | tak | tak | Tekst akapitu, Przycisk CTA (Porozmawiaj z Arthurem) |
+| 7 | A co obiecujemy? | #co-obiecujemy | — | tak | Tekst akapitu, Voice aside |
+| 8 | (poza spisem) | #najczestsze-pytania | — | — | Najczęstsze pytania (akordeon), Link wewnętrzny |
 
 ## Bezpieczeństwo · `/bezpieczenstwo` · `src/content/strony/bezpieczenstwo.yml`
 
