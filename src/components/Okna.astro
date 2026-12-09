@@ -15,7 +15,9 @@ const f = ust.firma;
     <h2 id="okno-rozmowy-tytul">{r.tytul}</h2>
     <p set:html={inline(r.wstep, f)} />
     <fieldset disabled>
-      <label>{r.pole_numer}<input type="tel" inputmode="tel" autocomplete="tel" name="numer" /></label>
+      <label>{r.pole_imie}<input type="text" autocomplete="given-name" name="imie" required /></label>
+      <label>{r.pole_numer}<input type="tel" inputmode="tel" autocomplete="tel" name="numer" required /></label>
+      <label>{r.pole_email}<input type="email" autocomplete="email" name="email" required /></label>
       <fieldset class="okno__kiedy">
         <legend>{r.pytanie_kiedy}</legend>
         <label class="wybor"><input type="radio" name="kiedy" value="teraz" checked /> {r.opcja_teraz}</label>
@@ -26,9 +28,11 @@ const f = ust.firma;
         </div>
       </fieldset>
     </fieldset>
-    <p class="okno__zgoda" set:html={inline(r.zgoda, f)} />
-    {r.zgoda_sms && (
-      <label class="wybor okno__zgoda"><input type="checkbox" name="zgoda_sms" disabled /> <span set:html={inline(r.zgoda_sms, f)} /></label>
+    {/* Zgoda na telefon i e-mail jest warunkiem rozmowy (pole obowiązkowe), zgoda na informacje o ofercie
+         osobna i niezaznaczona (Oferta, rozdz. 3.8 i 11.9). */}
+    <label class="wybor okno__zgoda"><input type="checkbox" name="zgoda" required disabled /> <span set:html={inline(r.zgoda, f)} /></label>
+    {r.zgoda_oferta && (
+      <label class="wybor okno__zgoda"><input type="checkbox" name="zgoda_oferta" disabled /> <span set:html={inline(r.zgoda_oferta, f)} /></label>
     )}
     <button type="button" class="cta cta--nieaktywny" aria-disabled="true">{r.przycisk}</button>
   </form>

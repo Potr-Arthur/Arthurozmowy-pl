@@ -73,24 +73,26 @@ wezwania:
     # Otwiera okienko „Napisz do nas” (okno_kontaktu).
     przycisk: Napisz do nas
 
-# Okienko otwierane przyciskiem „Porozmawiaj z Arthurem”. Włączamy je dopiero po ocenie skutków
-# dla ochrony danych (Z6), z polityką prywatności i decyzją, dokąd trafia numer i czy próbna rozmowa jest nagrywana.
+# Okienko otwierane przyciskiem „Porozmawiaj z Arthurem”: rozmowa córki z Arthurem, pierwszy etap lejka (Oferta, rozdz. 3.8).
+# Włączamy je dopiero po ocenie skutków dla ochrony danych (Z6), razem z polityką prywatności.
 okno_rozmowy:
   tytul: Porozmawiaj z Arthurem
-  wstep: Arthur zadzwoni do Ciebie od razu albo o porze, którą wybierzesz. Porozmawiaj z nim o swoich sprawach, tak jak rozmawiać będzie z nim mama.
+  wstep: Arthur zadzwoni do Ciebie od razu albo o porze, którą wybierzesz, i porozmawia z Tobą o Twoich sprawach, tak jak później z mamą. Rozmowa trwa około 15 minut. Potem wyślemy Ci e-mailem link do zamówienia dwóch bezpłatnych rozmów próbnych dla mamy.
+  pole_imie: Imię
   pole_numer: Numer telefonu
+  pole_email: Adres e-mail
   pytanie_kiedy: Kiedy Arthur ma zadzwonić?
   opcja_teraz: Teraz
   opcja_termin: Wybiorę dzień i godzinę
   pole_data: Data
   pole_godzina: Godzina
   przycisk: Zadzwoń do mnie
-  potwierdzenie: Dziękujemy. Arthur zadzwoni do Ciebie za chwilę albo o porze, którą wybrałaś. Przedstawi się imieniem i nazwą usługi.
-  blad: Nie udało się wysłać numeru. Sprawdź, czy jest wpisany w całości, i spróbuj jeszcze raz.
-  # Dwie osobne zgody (decyzja z 20.11.2026, Regulamin usługi § 6): na telefon od Arthura i, osobno, nieobowiązkowo,
-  # na jeden SMS po rozmowie z zaproszeniem do zamówienia. Przed włączeniem okienka sprawdza je ocena skutków (Z6).
-  zgoda: Zgadzam się, żeby arthurozmowy zadzwoniły do mnie na podany numer. Wiem, że rozmowa nie jest nagrywana, a numer zostanie usunięty po 30 dniach. Szczegóły są w Polityce prywatności.
-  zgoda_sms: Zgadzam się, żeby arthurozmowy wysłały mi po rozmowie jeden SMS z zaproszeniem do zamówienia. (nieobowiązkowe)
+  potwierdzenie: Dziękujemy. Arthur zadzwoni do Ciebie za chwilę albo o porze, którą wybrałaś. Przedstawi się imieniem i nazwą usługi i od razu powie, że jest programem opartym na sztucznej inteligencji.
+  blad: Nie udało się wysłać formularza. Sprawdź, czy numer telefonu i adres e-mail są wpisane w całości, i spróbuj jeszcze raz.
+  # Zgoda na telefon i e-mail jest warunkiem rozmowy, zgoda na informacje o ofercie osobna i niezaznaczona
+  # (Oferta, rozdz. 3.8 i 11.9). Przed włączeniem okienka sprawdza je ocena skutków (Z6).
+  zgoda: Zgadzam się, żeby arthurozmowy zadzwoniły do mnie na podany numer, a po rozmowie wysłały mi e-mailem link do zamówienia i najwyżej dwa przypomnienia. Rozmowa nie jest nagrywana, a numer i adres e-mail usuniemy najpóźniej po 30 dniach. Szczegóły są w Polityce prywatności.
+  zgoda_oferta: Chcę dostawać od arthurozmów informacje o ofercie na podany adres e-mail. (nieobowiązkowe)
 
 # Okienko otwierane przyciskiem „Napisz do nas” (nowe w makiecie V2). Teksty pól to propozycja do akceptacji.
 # Włączamy je razem z okienkiem rozmowy, po ocenie skutków dla ochrony danych (Z6).
