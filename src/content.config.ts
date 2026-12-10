@@ -23,10 +23,11 @@ const lista = <T extends z.ZodTypeAny>(s: T) => z.array(s).nullish().transform((
 const zdjecie = z
   .object({
     widoczne: tak(true),
-    // jeden plik na zdjęcie: wejście podstrony 1:1 (1200 × 1200), rozdział 4:3 (1200 × 900);
-    // wyjątek: wejście strony głównej ma plik 21:9 (komputer) i plik_telefon 4:3
+    // wejście podstrony 1:1 (1200 × 1200); rozdział 4:3 (1200 × 900), a na komputer także plik_komputer 3:4 (900 × 1200);
+    // wejście strony głównej: plik 21:9 (komputer) i plik_telefon 4:3
     plik: z.string().nullish(),
     plik_telefon: z.string().nullish(),
+    plik_komputer: z.string().nullish(),
     alt: z.string().nullish(),
   })
   .nullish();

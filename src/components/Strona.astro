@@ -37,10 +37,13 @@ const sekcje = dane.sekcje ?? [];
 // wejście podstrony ma ton 4, strona błędu ton 1);
 // zdjęcia w rozdziałach na przemian: pierwsze z prawej, drugie z lewej…
 let prev = blad ? '1' : dane.strona.szablon === 'podstrona' ? '4' : '5';
+const glowna = dane.strona.szablon === 'glowna';
 let nrZdjecia = 0;
 const lista = sekcje.map((s: any) => {
   const maZdjecie = !!(s.zdjecie && s.zdjecie.widoczne !== false && s.zdjecie.plik);
-  const strona: 'L' | 'P' = maZdjecie && nrZdjecia++ % 2 === 1 ? 'L' : 'P';
+  // na podstronach zdjęcie z kadrem 3:4 stoi zawsze w lewej kolumnie, więc nie wchodzi do naprzemienności
+  const naPrzemian = maZdjecie && (glowna || !s.zdjecie.plik_komputer);
+  const strona: 'L' | 'P' = naPrzemian && nrZdjecia++ % 2 === 1 ? 'L' : 'P';
   const w = { s, prev, strona };
   prev = tonNr(s.ton);
   return w;
@@ -57,5 +60,30 @@ const lista = sekcje.map((s: any) => {
   stopkaPrev={prev}
 >
   <Wejscie dane={dane} k={k} />
-  {lista.map((x: any) => <Sekcja s={x.s} k={k} prev={x.prev} strona={x.strona} />)}
+  {lista.map((x: any) => <Sekcja s={x.s} k={k} prev={x.prev} strona={x.strona} glowna={glowna} />)}
+  {/* W rozdziale ze zdjęciem na komputerze stoi w miejscu krótsza kolumna, a dłuższa się przesuwa – tak jak H2
+      w rozdziale bez zdjęcia. Krótsza kolumna stoi tylko wtedy, gdy mieści się na ekranie (decyzja z 10.12.2026). */}
+  <script is:inline>
+    (function () {
+      var szer = window.matchMedia('(min-width: 1000px)');
+      function uloz() {
+        var belka = document.querySelector('.belka');
+        var okno = window.innerHeight - (belka ? belka.offsetHeight : 64) - 48;
+        document.querySelectorAll('.red--foto, .red--szyna-foto').forEach(function (r) {
+          var a = r.querySelector(':scope > .red__glowa, :scope > .foto-ramka');
+          var t = r.querySelector(':scope > .red__tresc');
+          var stoi = 'nic';
+          if (szer.matches && a && t) {
+            var ha = a.offsetHeight, ht = t.offsetHeight;
+            if (ha < ht && ha <= okno) stoi = a.classList.contains('foto-ramka') ? 'foto' : 'glowa';
+            else if (ht < ha && ht <= okno) stoi = 'tresc';
+          }
+          r.setAttribute('data-stoi', stoi);
+        });
+      }
+      uloz();
+      window.addEventListener('resize', uloz);
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(uloz);
+    })();
+  </script>
 </Uklad>

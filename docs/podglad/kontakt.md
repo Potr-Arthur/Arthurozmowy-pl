@@ -49,7 +49,7 @@ Umów mamie próbne arthurozmowy → zamówienie w panelu klienta
 
 Chcesz bliżej poznać Arthura? Porozmawiaj z nim teraz.
 
-**Plik graficzny:** `/images/strony/arthurozmowy-kontakt-corka-rozmawia-przez-telefon-4x3.webp`  `sekcje[0].zdjecie`
+**Plik graficzny:** `/images/strony/arthurozmowy-kontakt-corka-rozmawia-przez-telefon-4x3.webp` · komputer: `/images/strony/arthurozmowy-kontakt-corka-rozmawia-przez-telefon-3x4.webp`  `sekcje[0].zdjecie`
 
 **Alt:** Córka stoi przy oknie z telefonem przy uchu i z uśmiechem rozmawia  `sekcje[0].zdjecie.alt`
 

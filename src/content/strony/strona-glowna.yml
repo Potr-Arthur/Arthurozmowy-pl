@@ -22,6 +22,7 @@ sekcje:
   - h2: Mama mówi, czym żyje i co myśli. Arthur dopytuje, dlaczego.
     zdjecie:
       plik: /images/strony/arthurozmowy-jej-sprawy-mama-rozmawia-4x3.webp
+      plik_komputer: /images/strony/arthurozmowy-jej-sprawy-mama-rozmawia-3x4.webp
       alt: 'Rozmowa telefoniczna z mamą: mama o siwych włosach trzyma telefon przy uchu i spokojnie coś opowiada'
       widoczne: true
     lid: Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym na sztucznej inteligencji, stworzonym pod okiem ekspertki od komunikacji z osobami starszymi.
@@ -60,6 +61,7 @@ sekcje:
   - h2: Twojej mamy nie wystarczy czymś zająć. Trzeba ją pytać o zdanie i słuchać, co ma do powiedzenia.
     zdjecie:
       plik: /images/strony/arthurozmowy-jej-sprawy-portret-mamy-4x3.webp
+      plik_komputer: /images/strony/arthurozmowy-jej-sprawy-portret-mamy-3x4.webp
       alt: Mama o siwych włosach, w złotych kolczykach i białej bluzce, patrzy prosto w obiektyw z lekkim uśmiechem
       widoczne: true
     lid: Dobra, owocna rozmowa wymaga czasu i cierpliwości. Kiedy dzwonisz do mamy między pracą a domem, często starcza go tylko na sprawy praktyczne. O książkach i poglądach porozmawiacie może w niedzielę? Albo przy okazji świąt?
@@ -74,6 +76,7 @@ sekcje:
   - h2: Mama co tydzień ma swoją własną rozmowę o tym, co ją zajmuje, a Ty wiesz, że ofiarowałaś jej coś wartościowego.
     zdjecie:
       plik: /images/strony/arthurozmowy-jej-sprawy-corka-odbiera-raport-4x3.webp
+      plik_komputer: /images/strony/arthurozmowy-jej-sprawy-corka-odbiera-raport-3x4.webp
       alt: Córka w okularach, z dłonią przy brodzie, w skupieniu czyta coś na ekranie telefonu
       widoczne: true
     lid: Twoje poczucie spokoju nie płynie z codziennego sprawdzania. Bierze się ze świadomości, że ofiarowałaś mamie wartościową, inspirującą formę spędzania czasu, i to właśnie tego, który spędza sama.

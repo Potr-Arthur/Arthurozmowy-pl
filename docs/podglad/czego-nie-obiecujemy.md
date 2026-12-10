@@ -118,7 +118,7 @@ To rozmowy o mamie: o jej sprawach, o tym, co ją zajmuje i co przeżywa. Mają 
 
 Arthur nie zastąpi Cię w życiu mamy i nie taka jest jego rola.
 
-**Plik graficzny:** `/images/strony/arthurozmowy-czego-nie-obiecujemy-uklada-wlosy-4x3.webp`  `sekcje[5].zdjecie`
+**Plik graficzny:** `/images/strony/arthurozmowy-czego-nie-obiecujemy-uklada-wlosy-4x3.webp` · komputer: `/images/strony/arthurozmowy-czego-nie-obiecujemy-uklada-wlosy-3x4.webp`  `sekcje[5].zdjecie`
 
 **Alt:** Córka poprawia mamie włosy, a mama w fuksjowym żakiecie uśmiecha się z aprobatą  `sekcje[5].zdjecie.alt`
 

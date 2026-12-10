@@ -89,7 +89,7 @@ Na początek polecamy pakiet optymalny za 299 zł, by wypróbować i docenić wa
 
 Rezygnujecie jednym kliknięciem, Arthur może mieć 14 dni, żeby pożegnać się z mamą.
 
-**Plik graficzny:** `/images/strony/arthurozmowy-jak-korzystac-mama-po-rozmowie-4x3.webp`  `sekcje[2].zdjecie`
+**Plik graficzny:** `/images/strony/arthurozmowy-jak-korzystac-mama-po-rozmowie-4x3.webp` · komputer: `/images/strony/arthurozmowy-jak-korzystac-mama-po-rozmowie-3x4.webp`  `sekcje[2].zdjecie`
 
 **Alt:** Mama o siwych włosach siedzi w fotelu z telefonem w dłoni i z lekkim uśmiechem patrzy przed siebie  `sekcje[2].zdjecie.alt`
 

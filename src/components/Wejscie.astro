@@ -1,6 +1,8 @@
 ---
 // Wejście strony: Nazwa strony (wielkimi literami nad H1), Nagłówek H1, zdjęcie, Lid H1 i bloki.
-//   glowna    – HERO 21:9 od krawędzi do krawędzi (na telefonie kadr 4:3), pod nim tekst na tle wejścia
+//   glowna    – HERO 21:9 od krawędzi do krawędzi (na telefonie kadr 4:3); od 1000 px nazwa strony i H1 stoją
+//               na lewej części zdjęcia, na biało (decyzja z 10.12.2026), poniżej 1000 px pod zdjęciem;
+//               pod zdjęciem lid i bloki na tle wejścia
 //   podstrona – kwadrat 1:1 obok tekstu; zdjęcie zaczyna się na wysokości nazwy strony, na telefonie stoi pierwsze.
 //               Voice aside wejścia (decyzje z 12.11.2026) stoi na całej szerokości pod zdjęciem i tekstem (O nas),
 //               a gdy pod zdjęciem jest pusto, bo tekst obok jest dłuższy, wchodzi pod zdjęcie i wypełnia tę pustkę
@@ -33,13 +35,19 @@ const glowna = k.adres !== '/' ? k.ust.nawigacja.strony.find((s: any) => s.adres
 ---
 {szablon === 'glowna' && (
   <section class="sekcja sekcja--pierwsza hero1" id={id}>
-    <Zdjecie zdjecie={w.zdjecie} rodzaj="hero" odRazu />
+    <div class="hero1__gora">
+      <Zdjecie zdjecie={w.zdjecie} rodzaj="hero" odRazu />
+      <div class="hero1__naglowek">
+        <div class="wrap">
+          <div class="hero1__glowa">
+            {dane.strona.nazwa && <p class="nazwa-strony">{bezSierot(dane.strona.nazwa)}</p>}
+            <h1 set:html={inline(w.h1, f)} />
+          </div>
+        </div>
+      </div>
+    </div>
     <div class="hero1__dol ton-hero">
       <div class="wrap hero1__siatka">
-        <div class="hero1__glowa">
-          {dane.strona.nazwa && <p class="nazwa-strony">{bezSierot(dane.strona.nazwa)}</p>}
-          <h1 set:html={inline(w.h1, f)} />
-        </div>
         <div class="tresc hero1__tresc">
           {lid.map((p) => <p class="lid" set:html={p} />)}
           <Bloki bloki={w.bloki} k={k} />

@@ -172,6 +172,7 @@ main a:not(.cta):hover{background:color-mix(in srgb,var(--rdza) 12%,transparent)
 .foto{--r:min(9cqw,72px);position:relative;margin:0;overflow:hidden;background:var(--piasek);border-radius:var(--r) 0 var(--r) var(--r)}
 .foto--kwadrat{aspect-ratio:1}
 .foto--sekcja{aspect-ratio:4/3}
+@media (min-width:1000px){.foto--pion{aspect-ratio:3/4}}
 .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 /* oznaczenie z tekstu alternatywnego, np. [zdjęcie przykładowe]: w prostym rogu zdjęcia */
 .foto__oznaczenie{position:absolute;top:12px;right:12px;z-index:1;font-size:.9rem;line-height:1.4;background:var(--paper)}
@@ -182,7 +183,20 @@ main a:not(.cta):hover{background:color-mix(in srgb,var(--rdza) 12%,transparent)
 .hero1__foto picture{display:contents}
 .hero1__foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 @media (max-width:759px){.hero1__foto{aspect-ratio:4/3;max-height:none;border-radius:0}}
-.hero1__dol{padding-block:clamp(28px,4vw,48px) clamp(48px,9vw,96px)}
+.hero1__dol{padding-block:clamp(20px,3vw,36px) clamp(48px,9vw,96px)}
+/* nazwa strony i H1: poniżej 1000 px pod zdjęciem, na papierze (tło wejścia zaczyna się od papieru) */
+.hero1__naglowek{background:var(--t1);padding-top:clamp(28px,4vw,48px)}
+/* od 1000 px na lewej części zdjęcia, na biało; delikatne przyciemnienie z lewej trzyma kontrast przy każdym zdjęciu */
+@media (min-width:1000px){
+  .hero1__gora{position:relative}
+  .hero1__naglowek{position:absolute;inset:0;display:flex;align-items:center;padding:0;border-bottom-right-radius:var(--r-hero);
+    background:linear-gradient(90deg,rgba(11,12,16,.3) 0,rgba(11,12,16,.16) 45%,rgba(11,12,16,0) 70%)}
+  .hero1__naglowek>.wrap{width:100%}
+  .hero1__naglowek .hero1__glowa{max-width:calc(50% - 12px)}
+  .hero1__naglowek .nazwa-strony,.hero1__naglowek h1{color:var(--bialy);text-shadow:0 1px 14px rgba(11,12,16,.28)}
+  .hero1__naglowek h1 em{color:inherit}
+  .hero1__naglowek h1{font-size:clamp(2.2rem,3.7vw,3.5rem)}
+}
 .hero1__siatka{display:grid;gap:1.25rem}
 .hero1__glowa{display:flex;flex-direction:column;gap:1.25rem}
 .hero1 h1{font-size:clamp(2.2rem,4.6vw,4rem);line-height:1.08}
@@ -226,6 +240,9 @@ main a:not(.cta):hover{background:color-mix(in srgb,var(--rdza) 12%,transparent)
 /* ===== rozdział: układ redakcyjny ===== */
 .red{display:grid;gap:1.25rem}
 .red__glowa{min-width:0}
+/* rozdział ze zdjęciem 3:4 (10.12.2026): H2 i zdjęcie w lewej kolumnie; na telefonie zdjęcie przed H2 */
+.red--szyna-foto>.red__glowa{display:flex;flex-direction:column;gap:1.25rem}
+@media (max-width:999px){.red--szyna-foto>.red__glowa>.foto-ramka{order:-1}}
 .red--szyna{max-width:var(--kolumna);margin-inline:auto;width:100%}
 @media (min-width:760px) and (max-width:999px){.red--foto{max-width:var(--kolumna);margin-inline:auto}}
 @media (min-width:1000px){
@@ -234,6 +251,7 @@ main a:not(.cta):hover{background:color-mix(in srgb,var(--rdza) 12%,transparent)
   /* bez zdjęcia: H2 w lewej szynie (kolumny 1–4), tekst w kolumnach 5–11 */
   .red--szyna>.red__glowa{grid-column:1/5;position:sticky;top:calc(var(--belka) + 32px);padding-right:12px}
   .red--szyna>.red__tresc,.red--bez-glowy>.red__tresc{grid-column:5/12}
+  .red--szyna-foto>.red__glowa{position:static;gap:1.5rem}
   /* ze zdjęciem: tekst 7/12, zdjęcie 5/12, na przemian */
   .red--foto>.foto-ramka{grid-row:1;position:sticky;top:calc(var(--belka) + 32px)}
   .red--L>.foto-ramka{grid-column:1/6}
@@ -241,6 +259,11 @@ main a:not(.cta):hover{background:color-mix(in srgb,var(--rdza) 12%,transparent)
   .red--P>.foto-ramka{grid-column:8/13}
   .red--P>.red__tresc{grid-column:1/8;grid-row:1;padding-right:12px}
   .red h2{margin-top:-.1em}
+}
+/* rozdział ze zdjęciem: w miejscu stoi krótsza kolumna, jeśli mieści się na ekranie (skrypt w Strona.astro) */
+@media (min-width:1000px){
+  .red[data-stoi]>*{position:static}
+  .red[data-stoi="glowa"]>.red__glowa,.red[data-stoi="foto"]>.foto-ramka,.red[data-stoi="tresc"]>.red__tresc{position:sticky;top:calc(var(--belka) + 32px)}
 }
 .sekcja--blad{min-height:60vh}
 

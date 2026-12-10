@@ -39,7 +39,7 @@ Porozmawiaj z Arthurem → okienko „Porozmawiaj z Arthurem”
 
 Arthur nigdy nie prosi mamy o pieniądze, o dane ani o żadną przysługę.
 
-**Plik graficzny:** `/images/strony/arthurozmowy-bezpieczenstwo-portret-mamy-na-tle-okna-4x3.webp`  `sekcje[0].zdjecie`
+**Plik graficzny:** `/images/strony/arthurozmowy-bezpieczenstwo-portret-mamy-na-tle-okna-4x3.webp` · komputer: `/images/strony/arthurozmowy-bezpieczenstwo-portret-mamy-na-tle-okna-3x4.webp`  `sekcje[0].zdjecie`
 
 **Alt:** Mama o siwych włosach, w turkusowym swetrze, siedzi przy oknie i patrzy w obiektyw z czujnym, lekkim uśmiechem  `sekcje[0].zdjecie.alt`
 

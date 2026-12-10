@@ -47,7 +47,7 @@ Porozmawiaj z Arthurem → okienko „Porozmawiaj z Arthurem”
 
 Mama mówi, czym żyje i co myśli. Arthur dopytuje, dlaczego.
 
-**Plik graficzny:** `/images/strony/arthurozmowy-jej-sprawy-mama-rozmawia-4x3.webp`  `sekcje[0].zdjecie`
+**Plik graficzny:** `/images/strony/arthurozmowy-jej-sprawy-mama-rozmawia-4x3.webp` · komputer: `/images/strony/arthurozmowy-jej-sprawy-mama-rozmawia-3x4.webp`  `sekcje[0].zdjecie`
 
 **Alt:** Rozmowa telefoniczna z mamą: mama o siwych włosach trzyma telefon przy uchu i spokojnie coś opowiada  `sekcje[0].zdjecie.alt`
 
@@ -94,7 +94,7 @@ Sezony → /sezony
 
 Twojej mamy nie wystarczy czymś zająć. Trzeba ją pytać o zdanie i słuchać, co ma do powiedzenia.
 
-**Plik graficzny:** `/images/strony/arthurozmowy-jej-sprawy-portret-mamy-4x3.webp`  `sekcje[2].zdjecie`
+**Plik graficzny:** `/images/strony/arthurozmowy-jej-sprawy-portret-mamy-4x3.webp` · komputer: `/images/strony/arthurozmowy-jej-sprawy-portret-mamy-3x4.webp`  `sekcje[2].zdjecie`
 
 **Alt:** Mama o siwych włosach, w złotych kolczykach i białej bluzce, patrzy prosto w obiektyw z lekkim uśmiechem  `sekcje[2].zdjecie.alt`
 
@@ -116,7 +116,7 @@ Odwiedziny i troska o zdrowie nadal leżą po stronie bliskich. Arthurozmowy daj
 
 Mama co tydzień ma swoją własną rozmowę o tym, co ją zajmuje, a Ty wiesz, że ofiarowałaś jej coś wartościowego.
 
-**Plik graficzny:** `/images/strony/arthurozmowy-jej-sprawy-corka-odbiera-raport-4x3.webp`  `sekcje[3].zdjecie`
+**Plik graficzny:** `/images/strony/arthurozmowy-jej-sprawy-corka-odbiera-raport-4x3.webp` · komputer: `/images/strony/arthurozmowy-jej-sprawy-corka-odbiera-raport-3x4.webp`  `sekcje[3].zdjecie`
 
 **Alt:** Córka w okularach, z dłonią przy brodzie, w skupieniu czyta coś na ekranie telefonu  `sekcje[3].zdjecie.alt`
 

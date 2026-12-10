@@ -548,12 +548,20 @@ collections:
         collapsed: true
         required: false
         fields:
-        - label: Plik zdjęcia
+        - label: Plik zdjęcia (4:3, na telefon)
           name: plik
           widget: image
           required: false
           media_folder: /public/images/strony
           public_folder: /images/strony
+        - label: Kadr 3:4 na komputer
+          name: plik_komputer
+          widget: image
+          required: false
+          media_folder: /public/images/strony
+          public_folder: /images/strony
+          hint: Na komputerze (od 1000 px) zdjęcie stoi pod H2 w lewej kolumnie, w tym kadrze (900 × 1200). Bez
+            niego rozdział ma układ z tekstem 7/12 i zdjęciem 4:3 obok.
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
@@ -566,7 +574,7 @@ collections:
           widget: boolean
           default: true
           required: false
-        hint: 'Zdjęcie w rozdziale: poziome 4:3 (1200 × 900). Nazwa pliku: arthurozmowy-{strona}-{treść}-{format}.webp.
+        hint: 'Zdjęcie w rozdziale: 4:3 (1200 × 900) na telefon i 3:4 (900 × 1200) na komputer. Nazwa pliku: arthurozmowy-{strona}-{treść}-{format}.webp.
           Obróbka promptem „Xiaomi – Huawei Style” (Księga, rozdz. 17), bez odmładzania.'
       - label: Lid H2 (kursywa pod nagłówkiem)
         name: lid
@@ -1621,12 +1629,20 @@ collections:
         collapsed: true
         required: false
         fields:
-        - label: Plik zdjęcia
+        - label: Plik zdjęcia (4:3, na telefon)
           name: plik
           widget: image
           required: false
           media_folder: /public/images/strony
           public_folder: /images/strony
+        - label: Kadr 3:4 na komputer
+          name: plik_komputer
+          widget: image
+          required: false
+          media_folder: /public/images/strony
+          public_folder: /images/strony
+          hint: Na komputerze (od 1000 px) zdjęcie stoi pod H2 w lewej kolumnie, w tym kadrze (900 × 1200). Bez
+            niego rozdział ma układ z tekstem 7/12 i zdjęciem 4:3 obok.
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
@@ -1639,7 +1655,7 @@ collections:
           widget: boolean
           default: true
           required: false
-        hint: 'Zdjęcie w rozdziale: poziome 4:3 (1200 × 900). Nazwa pliku: arthurozmowy-{strona}-{treść}-{format}.webp.
+        hint: 'Zdjęcie w rozdziale: 4:3 (1200 × 900) na telefon i 3:4 (900 × 1200) na komputer. Nazwa pliku: arthurozmowy-{strona}-{treść}-{format}.webp.
           Obróbka promptem „Xiaomi – Huawei Style” (Księga, rozdz. 17), bez odmładzania.'
       - label: Lid H2 (kursywa pod nagłówkiem)
         name: lid
@@ -2694,12 +2710,20 @@ collections:
         collapsed: true
         required: false
         fields:
-        - label: Plik zdjęcia
+        - label: Plik zdjęcia (4:3, na telefon)
           name: plik
           widget: image
           required: false
           media_folder: /public/images/strony
           public_folder: /images/strony
+        - label: Kadr 3:4 na komputer
+          name: plik_komputer
+          widget: image
+          required: false
+          media_folder: /public/images/strony
+          public_folder: /images/strony
+          hint: Na komputerze (od 1000 px) zdjęcie stoi pod H2 w lewej kolumnie, w tym kadrze (900 × 1200). Bez
+            niego rozdział ma układ z tekstem 7/12 i zdjęciem 4:3 obok.
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
@@ -2712,7 +2736,7 @@ collections:
           widget: boolean
           default: true
           required: false
-        hint: 'Zdjęcie w rozdziale: poziome 4:3 (1200 × 900). Nazwa pliku: arthurozmowy-{strona}-{treść}-{format}.webp.
+        hint: 'Zdjęcie w rozdziale: 4:3 (1200 × 900) na telefon i 3:4 (900 × 1200) na komputer. Nazwa pliku: arthurozmowy-{strona}-{treść}-{format}.webp.
           Obróbka promptem „Xiaomi – Huawei Style” (Księga, rozdz. 17), bez odmładzania.'
       - label: Lid H2 (kursywa pod nagłówkiem)
         name: lid
@@ -3767,12 +3791,20 @@ collections:
         collapsed: true
         required: false
         fields:
-        - label: Plik zdjęcia
+        - label: Plik zdjęcia (4:3, na telefon)
           name: plik
           widget: image
           required: false
           media_folder: /public/images/strony
           public_folder: /images/strony
+        - label: Kadr 3:4 na komputer
+          name: plik_komputer
+          widget: image
+          required: false
+          media_folder: /public/images/strony
+          public_folder: /images/strony
+          hint: Na komputerze (od 1000 px) zdjęcie stoi pod H2 w lewej kolumnie, w tym kadrze (900 × 1200). Bez
+            niego rozdział ma układ z tekstem 7/12 i zdjęciem 4:3 obok.
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
@@ -3785,7 +3817,7 @@ collections:
           widget: boolean
           default: true
           required: false
-        hint: 'Zdjęcie w rozdziale: poziome 4:3 (1200 × 900). Nazwa pliku: arthurozmowy-{strona}-{treść}-{format}.webp.
+        hint: 'Zdjęcie w rozdziale: 4:3 (1200 × 900) na telefon i 3:4 (900 × 1200) na komputer. Nazwa pliku: arthurozmowy-{strona}-{treść}-{format}.webp.
           Obróbka promptem „Xiaomi – Huawei Style” (Księga, rozdz. 17), bez odmładzania.'
       - label: Lid H2 (kursywa pod nagłówkiem)
         name: lid
@@ -4840,12 +4872,20 @@ collections:
         collapsed: true
         required: false
         fields:
-        - label: Plik zdjęcia
+        - label: Plik zdjęcia (4:3, na telefon)
           name: plik
           widget: image
           required: false
           media_folder: /public/images/strony
           public_folder: /images/strony
+        - label: Kadr 3:4 na komputer
+          name: plik_komputer
+          widget: image
+          required: false
+          media_folder: /public/images/strony
+          public_folder: /images/strony
+          hint: Na komputerze (od 1000 px) zdjęcie stoi pod H2 w lewej kolumnie, w tym kadrze (900 × 1200). Bez
+            niego rozdział ma układ z tekstem 7/12 i zdjęciem 4:3 obok.
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
@@ -4858,7 +4898,7 @@ collections:
           widget: boolean
           default: true
           required: false
-        hint: 'Zdjęcie w rozdziale: poziome 4:3 (1200 × 900). Nazwa pliku: arthurozmowy-{strona}-{treść}-{format}.webp.
+        hint: 'Zdjęcie w rozdziale: 4:3 (1200 × 900) na telefon i 3:4 (900 × 1200) na komputer. Nazwa pliku: arthurozmowy-{strona}-{treść}-{format}.webp.
           Obróbka promptem „Xiaomi – Huawei Style” (Księga, rozdz. 17), bez odmładzania.'
       - label: Lid H2 (kursywa pod nagłówkiem)
         name: lid
@@ -5913,12 +5953,20 @@ collections:
         collapsed: true
         required: false
         fields:
-        - label: Plik zdjęcia
+        - label: Plik zdjęcia (4:3, na telefon)
           name: plik
           widget: image
           required: false
           media_folder: /public/images/strony
           public_folder: /images/strony
+        - label: Kadr 3:4 na komputer
+          name: plik_komputer
+          widget: image
+          required: false
+          media_folder: /public/images/strony
+          public_folder: /images/strony
+          hint: Na komputerze (od 1000 px) zdjęcie stoi pod H2 w lewej kolumnie, w tym kadrze (900 × 1200). Bez
+            niego rozdział ma układ z tekstem 7/12 i zdjęciem 4:3 obok.
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
@@ -5931,7 +5979,7 @@ collections:
           widget: boolean
           default: true
           required: false
-        hint: 'Zdjęcie w rozdziale: poziome 4:3 (1200 × 900). Nazwa pliku: arthurozmowy-{strona}-{treść}-{format}.webp.
+        hint: 'Zdjęcie w rozdziale: 4:3 (1200 × 900) na telefon i 3:4 (900 × 1200) na komputer. Nazwa pliku: arthurozmowy-{strona}-{treść}-{format}.webp.
           Obróbka promptem „Xiaomi – Huawei Style” (Księga, rozdz. 17), bez odmładzania.'
       - label: Lid H2 (kursywa pod nagłówkiem)
         name: lid
@@ -6986,12 +7034,20 @@ collections:
         collapsed: true
         required: false
         fields:
-        - label: Plik zdjęcia
+        - label: Plik zdjęcia (4:3, na telefon)
           name: plik
           widget: image
           required: false
           media_folder: /public/images/strony
           public_folder: /images/strony
+        - label: Kadr 3:4 na komputer
+          name: plik_komputer
+          widget: image
+          required: false
+          media_folder: /public/images/strony
+          public_folder: /images/strony
+          hint: Na komputerze (od 1000 px) zdjęcie stoi pod H2 w lewej kolumnie, w tym kadrze (900 × 1200). Bez
+            niego rozdział ma układ z tekstem 7/12 i zdjęciem 4:3 obok.
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
@@ -7004,7 +7060,7 @@ collections:
           widget: boolean
           default: true
           required: false
-        hint: 'Zdjęcie w rozdziale: poziome 4:3 (1200 × 900). Nazwa pliku: arthurozmowy-{strona}-{treść}-{format}.webp.
+        hint: 'Zdjęcie w rozdziale: 4:3 (1200 × 900) na telefon i 3:4 (900 × 1200) na komputer. Nazwa pliku: arthurozmowy-{strona}-{treść}-{format}.webp.
           Obróbka promptem „Xiaomi – Huawei Style” (Księga, rozdz. 17), bez odmładzania.'
       - label: Lid H2 (kursywa pod nagłówkiem)
         name: lid
@@ -8059,12 +8115,20 @@ collections:
         collapsed: true
         required: false
         fields:
-        - label: Plik zdjęcia
+        - label: Plik zdjęcia (4:3, na telefon)
           name: plik
           widget: image
           required: false
           media_folder: /public/images/strony
           public_folder: /images/strony
+        - label: Kadr 3:4 na komputer
+          name: plik_komputer
+          widget: image
+          required: false
+          media_folder: /public/images/strony
+          public_folder: /images/strony
+          hint: Na komputerze (od 1000 px) zdjęcie stoi pod H2 w lewej kolumnie, w tym kadrze (900 × 1200). Bez
+            niego rozdział ma układ z tekstem 7/12 i zdjęciem 4:3 obok.
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
@@ -8077,7 +8141,7 @@ collections:
           widget: boolean
           default: true
           required: false
-        hint: 'Zdjęcie w rozdziale: poziome 4:3 (1200 × 900). Nazwa pliku: arthurozmowy-{strona}-{treść}-{format}.webp.
+        hint: 'Zdjęcie w rozdziale: 4:3 (1200 × 900) na telefon i 3:4 (900 × 1200) na komputer. Nazwa pliku: arthurozmowy-{strona}-{treść}-{format}.webp.
           Obróbka promptem „Xiaomi – Huawei Style” (Księga, rozdz. 17), bez odmładzania.'
       - label: Lid H2 (kursywa pod nagłówkiem)
         name: lid
@@ -9132,12 +9196,20 @@ collections:
         collapsed: true
         required: false
         fields:
-        - label: Plik zdjęcia
+        - label: Plik zdjęcia (4:3, na telefon)
           name: plik
           widget: image
           required: false
           media_folder: /public/images/strony
           public_folder: /images/strony
+        - label: Kadr 3:4 na komputer
+          name: plik_komputer
+          widget: image
+          required: false
+          media_folder: /public/images/strony
+          public_folder: /images/strony
+          hint: Na komputerze (od 1000 px) zdjęcie stoi pod H2 w lewej kolumnie, w tym kadrze (900 × 1200). Bez
+            niego rozdział ma układ z tekstem 7/12 i zdjęciem 4:3 obok.
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
@@ -9150,7 +9222,7 @@ collections:
           widget: boolean
           default: true
           required: false
-        hint: 'Zdjęcie w rozdziale: poziome 4:3 (1200 × 900). Nazwa pliku: arthurozmowy-{strona}-{treść}-{format}.webp.
+        hint: 'Zdjęcie w rozdziale: 4:3 (1200 × 900) na telefon i 3:4 (900 × 1200) na komputer. Nazwa pliku: arthurozmowy-{strona}-{treść}-{format}.webp.
           Obróbka promptem „Xiaomi – Huawei Style” (Księga, rozdz. 17), bez odmładzania.'
       - label: Lid H2 (kursywa pod nagłówkiem)
         name: lid
@@ -10205,12 +10277,20 @@ collections:
         collapsed: true
         required: false
         fields:
-        - label: Plik zdjęcia
+        - label: Plik zdjęcia (4:3, na telefon)
           name: plik
           widget: image
           required: false
           media_folder: /public/images/strony
           public_folder: /images/strony
+        - label: Kadr 3:4 na komputer
+          name: plik_komputer
+          widget: image
+          required: false
+          media_folder: /public/images/strony
+          public_folder: /images/strony
+          hint: Na komputerze (od 1000 px) zdjęcie stoi pod H2 w lewej kolumnie, w tym kadrze (900 × 1200). Bez
+            niego rozdział ma układ z tekstem 7/12 i zdjęciem 4:3 obok.
         - label: Tekst alternatywny (alt)
           name: alt
           widget: string
@@ -10223,7 +10303,7 @@ collections:
           widget: boolean
           default: true
           required: false
-        hint: 'Zdjęcie w rozdziale: poziome 4:3 (1200 × 900). Nazwa pliku: arthurozmowy-{strona}-{treść}-{format}.webp.
+        hint: 'Zdjęcie w rozdziale: 4:3 (1200 × 900) na telefon i 3:4 (900 × 1200) na komputer. Nazwa pliku: arthurozmowy-{strona}-{treść}-{format}.webp.
           Obróbka promptem „Xiaomi – Huawei Style” (Księga, rozdz. 17), bez odmładzania.'
       - label: Lid H2 (kursywa pod nagłówkiem)
         name: lid
@@ -12022,12 +12102,20 @@ collections:
       collapsed: true
       required: false
       fields:
-      - label: Plik zdjęcia
+      - label: Plik zdjęcia (4:3, na telefon)
         name: plik
         widget: image
         required: false
         media_folder: /public/images/strony
         public_folder: /images/strony
+      - label: Kadr 3:4 na komputer
+        name: plik_komputer
+        widget: image
+        required: false
+        media_folder: /public/images/strony
+        public_folder: /images/strony
+        hint: Na komputerze (od 1000 px) zdjęcie stoi pod H2 w lewej kolumnie, w tym kadrze (900 × 1200). Bez niego
+          rozdział ma układ z tekstem 7/12 i zdjęciem 4:3 obok.
       - label: Tekst alternatywny (alt)
         name: alt
         widget: string
@@ -12040,7 +12128,7 @@ collections:
         widget: boolean
         default: true
         required: false
-      hint: 'Zdjęcie w rozdziale: poziome 4:3 (1200 × 900). Nazwa pliku: arthurozmowy-{strona}-{treść}-{format}.webp.
+      hint: 'Zdjęcie w rozdziale: 4:3 (1200 × 900) na telefon i 3:4 (900 × 1200) na komputer. Nazwa pliku: arthurozmowy-{strona}-{treść}-{format}.webp.
         Obróbka promptem „Xiaomi – Huawei Style” (Księga, rozdz. 17), bez odmładzania.'
     - label: Lid H2 (kursywa pod nagłówkiem)
       name: lid

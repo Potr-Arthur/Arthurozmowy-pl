@@ -55,6 +55,7 @@ sekcje:
     zdjecie:
       widoczne: true
       plik: /images/strony/arthurozmowy-o-nas-eksperci-4x3.webp
+      plik_komputer: /images/strony/arthurozmowy-o-nas-eksperci-3x4.webp
       alt: "Kobieta i mężczyzna w okularach, autorzy metody rozmowy [zdjęcie przykładowe]"
     bloki:
       # Dane ekspertki są przykładowe (ekspertka nie dołączyła jeszcze do projektu). Stoją na stronie roboczej, żeby nie było luki

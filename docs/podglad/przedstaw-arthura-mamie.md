@@ -69,7 +69,7 @@ Arthur jest programem opartym na sztucznej inteligencji, który powstał, by cie
 
 Nie mów mamie „to dla twojego dobra”. Powiedz „to cię zaciekawi”.
 
-**Plik graficzny:** `/images/strony/arthurozmowy-jak-rozmawiac-z-mama-corka-pokazuje-matce-4x3.webp`  `sekcje[2].zdjecie`
+**Plik graficzny:** `/images/strony/arthurozmowy-jak-rozmawiac-z-mama-corka-pokazuje-matce-4x3.webp` · komputer: `/images/strony/arthurozmowy-jak-rozmawiac-z-mama-corka-pokazuje-matce-3x4.webp`  `sekcje[2].zdjecie`
 
 **Alt:** Córka pokazuje mamie coś na ekranie telefonu, a mama patrzy na ekran z szerokim uśmiechem  `sekcje[2].zdjecie.alt`
 

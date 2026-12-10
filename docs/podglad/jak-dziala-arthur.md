@@ -103,7 +103,7 @@ Powracanie do wspomnień to naturalny sposób, w jaki człowiek porządkuje i oc
 
 Arthur zawsze pamięta, o czym rozmawiali, i wraca do tego, co dla mamy jest ważne.
 
-**Plik graficzny:** `/images/strony/arthurozmowy-jak-dziala-arthur-mama-notuje-4x3.webp`  `sekcje[2].zdjecie`
+**Plik graficzny:** `/images/strony/arthurozmowy-jak-dziala-arthur-mama-notuje-4x3.webp` · komputer: `/images/strony/arthurozmowy-jak-dziala-arthur-mama-notuje-3x4.webp`  `sekcje[2].zdjecie`
 
 **Alt:** Mama o siwych włosach, w okularach i zielonym swetrze, zapisuje coś w otwartym kalendarzu  `sekcje[2].zdjecie.alt`
 
