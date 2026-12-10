@@ -8,6 +8,8 @@
 //               kończą się równiej. Bez skryptu i na telefonie: na całej szerokości, pod tekstem.
 //   (na stronie głównej pod H1 dwie kolumny: lid i tekst po lewej, Voice aside po prawej – układa to witryna.css)
 //   blad      – bez zdjęcia, przycisk powrotu
+// Podstrona (decyzje z 10.12.2026): wejście na tle w tonie t4 (jasny błękit), inne niż strona główna, a nazwa strony
+// jest ostatnim ogniwem okruszków: nad nią link do strony głównej (jej nazwa z pliku strony, tak jak w BreadcrumbList).
 // Nazwa strony stoi nad H1 zawsze na stronach z menu; na stronie kampanii tylko wtedy, gdy redaktor ją wpisał.
 import Zdjecie from './Zdjecie.astro';
 import Bloki from './Bloki.astro';
@@ -26,6 +28,8 @@ const bloki = w.bloki ?? [];
 const blokiObok = bloki.filter((b: any) => b.typ !== 'glos');
 const blokiPod = bloki.filter((b: any) => b.typ === 'glos');
 import { bezSierot } from '../lib/ustawienia';
+// nazwa strony głównej do okruszków (lista stron w Ustawieniach ma nazwy z plików stron)
+const glowna = k.adres !== '/' ? k.ust.nawigacja.strony.find((s: any) => s.adres === '/')?.tekst : undefined;
 ---
 {szablon === 'glowna' && (
   <section class="sekcja sekcja--pierwsza hero1" id={id}>
@@ -45,12 +49,19 @@ import { bezSierot } from '../lib/ustawienia';
   </section>
 )}
 {szablon === 'podstrona' && (
-  <section class="sekcja sekcja--pierwsza ton-hero hero2" id={id}>
+  <section class="sekcja sekcja--pierwsza ton-4 hero2" id={id}>
     <div class="wrap">
       <div class={zdjecie ? 'hero2__siatka' : 'hero2__siatka hero2__siatka--bez-zdjecia'}>
         <Zdjecie zdjecie={w.zdjecie} rodzaj="kwadrat" odRazu />
         <div class="tresc hero2__tresc">
-          {dane.strona.nazwa && <p class="nazwa-strony">{bezSierot(dane.strona.nazwa)}</p>}
+          {dane.strona.nazwa && (glowna
+            ? <nav class="okruszki" aria-label="Ścieżka">
+                <ol>
+                  <li><a href="/">{bezSierot(glowna)}</a></li>
+                  <li class="nazwa-strony" aria-current="page">{bezSierot(dane.strona.nazwa)}</li>
+                </ol>
+              </nav>
+            : <p class="nazwa-strony">{bezSierot(dane.strona.nazwa)}</p>)}
           <h1 set:html={inline(w.h1, f)} />
           {lid.map((p) => <p class="lid" set:html={p} />)}
           <Bloki bloki={blokiObok} k={k} />
