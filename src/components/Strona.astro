@@ -40,7 +40,8 @@ let prev = blad ? '1' : dane.strona.szablon === 'podstrona' ? '4' : '5';
 let nrZdjecia = 0;
 const lista = sekcje.map((s: any) => {
   const maZdjecie = !!(s.zdjecie && s.zdjecie.widoczne !== false && s.zdjecie.plik);
-  const strona: 'L' | 'P' = maZdjecie && nrZdjecia++ % 2 === 1 ? 'L' : 'P';
+  // zdjęcie z kadrem 3:4 stoi zawsze w lewej kolumnie, więc nie wchodzi do naprzemienności
+  const strona: 'L' | 'P' = maZdjecie && !s.zdjecie.plik_komputer && nrZdjecia++ % 2 === 1 ? 'L' : 'P';
   const w = { s, prev, strona };
   prev = tonNr(s.ton);
   return w;

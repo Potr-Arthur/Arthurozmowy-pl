@@ -181,7 +181,7 @@ Klikasz rezygnację w Panelu klienta, a decyzję potwierdzasz. Przez 14 dni „P
 
 Trudne pytania
 
-**Plik graficzny:** `/images/strony/arthurozmowy-pytania-corka-z-matka-4x3.webp`  `sekcje[4].zdjecie`
+**Plik graficzny:** `/images/strony/arthurozmowy-pytania-corka-z-matka-4x3.webp` · komputer: `/images/strony/arthurozmowy-pytania-corka-z-matka-3x4.webp`  `sekcje[4].zdjecie`
 
 **Alt:** Córka i mama stoją naprzeciw siebie, widoczne z profilu, i patrzą sobie w oczy  `sekcje[4].zdjecie.alt`
 

@@ -4,8 +4,8 @@ strona:
 wejscie:
   h1: Sezony – dzięki nim rozmowy z Arthurem nie powszednieją.
   zdjecie:
-    plik: /images/strony/arthurozmowy-sezony-wejscie-1x1.webp
-    alt: Mama o siwych włosach, w białej koszuli, trzyma paletę z farbami i w skupieniu przygląda się szkicom
+    plik: /images/strony/arthurozmowy-sezony-mama-literatura-1x1.webp
+    alt: Mama o siwych włosach, w zielonej bluzce, trzyma pod ręką książki i z zaciekawieniem patrzy w bok
     widoczne: true
   lid: Każdy sezon przynosi mamie inspirację nowymi tematami, a z nimi coś nowego do przeżywania, przemyśleń i opowiadania. Dzięki inwencji Arthura w życiu mamy pojawiają się też tematy, nad którymi wcześniej nigdy się nie zastanawiała.
   bloki: []
@@ -23,8 +23,9 @@ sekcje:
     kotwica: czym-sa-sezony
   - h2: Temat sezonu jest inspirującą propozycją.
     zdjecie:
-      plik: /images/strony/arthurozmowy-sezony-teatr-4x3.webp
-      alt: Mama o siwych włosach, w zielonej bluzce, trzyma pod ręką książki i z zaciekawieniem patrzy w bok
+      plik: /images/strony/arthurozmowy-sezony-mama-maluje-4x3.webp
+      plik_komputer: /images/strony/arthurozmowy-sezony-mama-maluje-3x4.webp
+      alt: Mama o siwych włosach, w białej koszuli, trzyma paletę z farbami i w skupieniu przygląda się szkicom
       widoczne: true
     lid: Tematy sezonów przygotowuje ekspertka, pod której okiem powstała metoda rozmów z Arthurem.
     bloki:

@@ -8,6 +8,7 @@ const pamiec = new Map<string, { w: number; h: number }>();
 function zNazwy(plik: string): { w: number; h: number } {
   if (/-1x1\./.test(plik)) return { w: 1200, h: 1200 };
   if (/-21x9\./.test(plik)) return { w: 2100, h: 900 };
+  if (/-3x4\./.test(plik)) return { w: 900, h: 1200 };
   return { w: 1200, h: 900 };
 }
 

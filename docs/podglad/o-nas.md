@@ -41,7 +41,7 @@ Uważamy, że takie przesunięcie człowieka z centrum na margines rujnuje go ja
 
 Arthur jest algorytmem, ale metodę opracowali doświadczeni ludzie.
 
-**Plik graficzny:** `/images/strony/arthurozmowy-o-nas-eksperci-4x3.webp`  `sekcje[0].zdjecie`
+**Plik graficzny:** `/images/strony/arthurozmowy-o-nas-eksperci-4x3.webp` · komputer: `/images/strony/arthurozmowy-o-nas-eksperci-3x4.webp`  `sekcje[0].zdjecie`
 
 **Alt:** Kobieta i mężczyzna w okularach, autorzy metody rozmowy [zdjęcie przykładowe]  `sekcje[0].zdjecie.alt`
 

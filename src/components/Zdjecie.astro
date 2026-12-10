@@ -3,11 +3,12 @@
 //   hero    – wejście strony głównej: <picture>, plik 21:9 na komputerze, plik_telefon 4:3 na telefonie;
 //             od krawędzi do krawędzi, prawy dolny róg zaokrąglony (na telefonie wszystkie rogi proste)
 //   kwadrat – wejście podstrony 1:1, wszystkie rogi zaokrąglone poza prawym górnym
-//   sekcja  – zdjęcie w rozdziale 4:3, wszystkie rogi zaokrąglone poza prawym górnym
+//   sekcja  – zdjęcie w rozdziale 4:3, wszystkie rogi zaokrąglone poza prawym górnym; gdy jest plik_komputer,
+//             od 1000 px stoi kadr 3:4 (decyzja z 10.12.2026: zdjęcie pod H2 w lewej kolumnie rozdziału)
 // Wymiary w atrybutach width i height. Zdjęcie wejścia ładuje się od razu, pozostałe leniwie.
 import { wymiary } from '../lib/obraz';
 interface Props {
-  zdjecie?: { widoczne?: boolean; plik?: string; plik_telefon?: string; alt?: string };
+  zdjecie?: { widoczne?: boolean; plik?: string; plik_telefon?: string; plik_komputer?: string; alt?: string };
   rodzaj: 'hero' | 'kwadrat' | 'sekcja';
   odRazu?: boolean;
 }
@@ -15,6 +16,7 @@ const { zdjecie, rodzaj, odRazu = false } = Astro.props;
 const pokaz = !!(zdjecie && zdjecie.widoczne !== false && zdjecie.plik);
 const d = pokaz ? wymiary(zdjecie!.plik!) : { w: 0, h: 0 };
 const t = pokaz && rodzaj === 'hero' && zdjecie!.plik_telefon ? wymiary(zdjecie!.plik_telefon) : null;
+const k = pokaz && rodzaj === 'sekcja' && zdjecie!.plik_komputer ? wymiary(zdjecie!.plik_komputer) : null;
 const img = {
   src: zdjecie?.plik,
   alt: zdjecie?.alt ?? '',
@@ -38,8 +40,13 @@ const oznaczenie = (zdjecie?.alt ?? '').match(/\[[^\]]+\]/)?.[0];
 )}
 {pokaz && rodzaj !== 'hero' && (
   <div class={`foto-ramka foto-ramka--${rodzaj}`}>
-    <figure class={`foto foto--${rodzaj}`}>
-      <img {...img} />
+    <figure class={`foto foto--${rodzaj}${k ? ' foto--pion' : ''}`}>
+      {k
+        ? <picture>
+            <source media="(min-width: 1000px)" srcset={zdjecie!.plik_komputer} width={k.w} height={k.h} />
+            <img {...img} />
+          </picture>
+        : <img {...img} />}
       {oznaczenie && <figcaption class="foto__oznaczenie uzup" aria-hidden="true">{oznaczenie}</figcaption>}
     </figure>
   </div>

@@ -117,7 +117,7 @@ def teksty(o, sciezka=""):
         for i, v in enumerate(o):
             yield from teksty(v, f"{sciezka}[{i}]")
 
-POMIN = re.compile(r"(plik|plik_telefon|adres|kotwica|typ|rodzaj|szablon|schemat|ton|id)(\[\d+\])?$")
+POMIN = re.compile(r"(plik|plik_telefon|plik_komputer|adres|kotwica|typ|rodzaj|szablon|schemat|ton|id)(\[\d+\])?$")
 
 def widoczne_teksty(nazwa, d):
     for sc, tx in teksty(d):
@@ -462,7 +462,7 @@ def wymiary_webp(sciezka):
         return (bity & 0x3FFF) + 1, ((bity >> 14) & 0x3FFF) + 1
     return None
 
-FORMATY = {"21x9": 21 / 9, "4x3": 4 / 3, "1x1": 1.0}
+FORMATY = {"21x9": 21 / 9, "4x3": 4 / 3, "3x4": 3 / 4, "1x1": 1.0}
 
 def sprawdz_plik(n, sciezka, format_, widoczne):
     zglos = blad if widoczne else uwaga
@@ -502,6 +502,12 @@ for n, d in strony.items():
             sprawdz_plik(n, z["plik"], "1x1" if miejsce == "wejscie" else "4x3", widoczne)
             if z.get("plik_telefon"):
                 uwaga(f"{n}: pole plik_telefon ma tylko wejście strony głównej ({nazwa_pliku})")
+        # kadr 3:4 na komputer ma tylko zdjęcie rozdziału (decyzja z 10.12.2026); bez niego rozdział ma układ 7/12 i 5/12
+        if z.get("plik_komputer"):
+            if miejsce == "rozdzial":
+                sprawdz_plik(n, z["plik_komputer"], "3x4", widoczne)
+            else:
+                uwaga(f"{n}: kadr 3:4 na komputer (plik_komputer) ma tylko zdjęcie rozdziału ({nazwa_pliku})")
     og = (d.get("seo") or {}).get("obraz_og") or {}
     if og.get("plik") and not (ROOT / "public" / og["plik"].lstrip("/")).is_file():
         uwaga(f"{n}: brak obrazu do udostępniania {og['plik']} w public/")
@@ -522,8 +528,12 @@ for k, d in kampanie.items():
                 blad(f"{n}: wejście z układem „jak strona główna” bez kadru 4:3 na telefon")
         else:
             sprawdz_plik(n, z["plik"], "1x1" if miejsce == "wejscie" else "4x3", widoczne)
+        if z.get("plik_komputer") and miejsce == "rozdzial":
+            sprawdz_plik(n, z["plik_komputer"], "3x4", widoczne)
 uzywane = set(pliki_zdjec) | {((d.get("wejscie") or {}).get("zdjecie") or {}).get("plik_telefon", "").rsplit("/", 1)[-1]
                               for d in list(strony.values()) + list(kampanie.values())}
+uzywane |= {(s.get("zdjecie") or {}).get("plik_komputer", "").rsplit("/", 1)[-1]
+            for d in list(strony.values()) + list(kampanie.values()) for s in d.get("sekcje") or [] if (s.get("zdjecie") or {}).get("plik_komputer")}
 for plik in sorted((ROOT / "public/images/strony").glob("*")):
     if plik.name not in uzywane:
         uwaga(f"public/images/strony/{plik.name}: plik nie stoi na żadnej stronie (do usunięcia)")

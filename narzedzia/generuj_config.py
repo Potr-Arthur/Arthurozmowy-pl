@@ -157,11 +157,15 @@ def alt():
         "Co naprawdę widać, słowami strony (mama, córka, opowiada, rozmowa). Jedno zdanie, 50–125 znaków. "
         "Nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka."))
 
-def zdjecie(label, hint, telefon=False):
-    pola = [img("plik", "Plik zdjęcia", "strony")]
+def zdjecie(label, hint, telefon=False, komputer=False):
+    pola = [img("plik", "Plik zdjęcia (4:3, na telefon)" if komputer else "Plik zdjęcia", "strony")]
     if telefon:
         pola.append(img("plik_telefon", "Kadr 4:3 na telefon", "strony",
                         hint="Na telefonie zamiast zdjęcia 21:9 stoi ten kadr (1200 × 900)."))
+    if komputer:
+        pola.append(img("plik_komputer", "Kadr 3:4 na komputer", "strony",
+                        hint="Na komputerze (od 1000 px) zdjęcie stoi pod H2 w lewej kolumnie, w tym kadrze (900 × 1200). "
+                             "Bez niego rozdział ma układ z tekstem 7/12 i zdjęciem 4:3 obok."))
     pola += [alt(), b("widoczne", "Pokaż zdjęcie", True)]
     return obj("zdjecie", label, fields=pola, hint=(
         hint + " Nazwa pliku: arthurozmowy-{strona}-{treść}-{format}.webp. "
@@ -291,7 +295,7 @@ def sekcje_pola(wolny=False):
     pola = [
         t("h2", "Nagłówek H2", pattern=["^[^\\n]*$", "Bez Entera"],
           hint="Jedno pełne zdanie, które samo odpowiada na pytanie rozdziału (cytowalne przez AI). Bez Entera. " + ZAKAZANE),
-        zdjecie("Zdjęcie rozdziału", "Zdjęcie w rozdziale: poziome 4:3 (1200 × 900)."),
+        zdjecie("Zdjęcie rozdziału", "Zdjęcie w rozdziale: 4:3 (1200 × 900) na telefon i 3:4 (900 × 1200) na komputer.", komputer=True),
         lid("Lid H2 (kursywa pod nagłówkiem)"),
         bloki(wolny, BLOKI_KAMPANII if wolny else None),
         etykieta(), ton(), kotwica(),

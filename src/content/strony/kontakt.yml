@@ -59,6 +59,7 @@ sekcje:
     zdjecie:
       widoczne: true
       plik: /images/strony/arthurozmowy-kontakt-corka-rozmawia-przez-telefon-4x3.webp
+      plik_komputer: /images/strony/arthurozmowy-kontakt-corka-rozmawia-przez-telefon-3x4.webp
       alt: Córka stoi przy oknie z telefonem przy uchu i z uśmiechem rozmawia
     bloki:
       - typ: tekst

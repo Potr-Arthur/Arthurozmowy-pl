@@ -91,7 +91,8 @@ def repliki_txt(bl):
 def zdjecie_md(z, pref):
     if not z or not z.get("plik"):
         return []
-    pliki = f"`{z['plik']}`" + (f" · telefon: `{z['plik_telefon']}`" if z.get("plik_telefon") else "")
+    pliki = (f"`{z['plik']}`" + (f" · telefon: `{z['plik_telefon']}`" if z.get("plik_telefon") else "")
+             + (f" · komputer: `{z['plik_komputer']}`" if z.get("plik_komputer") else ""))
     stan = "" if z.get("widoczne") else " *(ukryte)*"
     return [f"**Plik graficzny:** {pliki}{stan}  `{pref}`", "", f"**Alt:** {z.get('alt') or '—'}  `{pref}.alt`", ""]
 
@@ -379,7 +380,8 @@ for n, d in strony.items():
 PUB = ROOT / "public"
 def jest(sciezka):
     return bool(sciezka) and (PUB / sciezka.lstrip("/")).is_file()
-FMT = {"21x9": "21:9 (komputer) i kadr 4:3 · 1200 × 900 (telefon)", "1x1": "1:1 · 1200 × 1200", "4x3": "4:3 · 1200 × 900"}
+FMT = {"21x9": "21:9 (komputer) i kadr 4:3 · 1200 × 900 (telefon)", "1x1": "1:1 · 1200 × 1200", "4x3": "4:3 · 1200 × 900",
+       "4x3+3x4": "4:3 · 1200 × 900 (telefon) i 3:4 · 900 × 1200 (komputer)"}
 
 wiersze = []
 for n, d in strony.items():
@@ -391,8 +393,11 @@ for n, d in strony.items():
         if not z.get("plik"):
             continue
         nr += 1
-        pliki = z["plik"].rsplit("/", 1)[-1] + (" i " + z["plik_telefon"].rsplit("/", 1)[-1] if z.get("plik_telefon") else "")
-        gotowe = jest(z["plik"]) and (not z.get("plik_telefon") or jest(z["plik_telefon"]))
+        drugi = z.get("plik_telefon") or z.get("plik_komputer")
+        pliki = z["plik"].rsplit("/", 1)[-1] + (" i " + drugi.rsplit("/", 1)[-1] if drugi else "")
+        gotowe = jest(z["plik"]) and (not drugi or jest(drugi))
+        if fmt == "4x3" and z.get("plik_komputer"):
+            fmt = "4x3+3x4"
         stan = ("gotowe" + ("" if z.get("widoczne") else ", na stronie ukryte")) if gotowe else "brak pliku"
         wiersze.append((d["strona"]["nazwa"], nr, miejsce, pliki, z.get("alt") or "", FMT[fmt], stan))
 
@@ -400,7 +405,7 @@ lg = ["# Zdjęcia witryny arthurozmowy.pl", "",
       "*Plik generowany przez narzedzia/buduj_pochodne.py z plików stron. Zasada: strona główna ma 4 zdjęcia (wejście i 3 w rozdziałach), "
       "każda podstrona 2 (wejście i 1 w rozdziale), strona 404 żadnego. Nowa treść zdjęcia dostaje nową nazwę pliku. "
       "Pliki są w `public/images/strony/` i nazywają się `arthurozmowy-{strona}-{treść}-{format}.webp`: wejście strony głównej 21x9 "
-      "z osobnym kadrem 4x3 na telefon, wejście podstrony 1x1, zdjęcie w rozdziale 4x3. "
+      "z osobnym kadrem 4x3 na telefon, wejście podstrony 1x1, zdjęcie w rozdziale 4x3 (telefon) i 3x4 (komputer, pod H2 w lewej kolumnie). "
       "Alt: co naprawdę widać, słowami strony, nigdy „Arthur”, „arthurozmowy” ani „AI” przy zdjęciu człowieka. Obróbka promptem „Xiaomi – Huawei Style” z Księgi (rozdz. 17).*", "",
       "| Strona | Nr | Miejsce | Plik | Alt | Format | Stan |", "|---|---|---|---|---|---|---|"]
 for nazwa, nr, miejsce, pliki, alt, fmt, stan in wiersze:
