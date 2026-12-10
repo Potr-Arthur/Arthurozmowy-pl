@@ -33,9 +33,10 @@ const jsonld = kampania ? undefined : jsonldPliki[`../../docs/jsonld/${wpis.id}.
 const blad = dane.strona.szablon === 'blad';
 const sekcje = dane.sekcje ?? [];
 
-// przejścia tonalne: każdy rozdział zna ton poprzedniego (wejście kończy się tonem 5, strona błędu tonem 1);
+// przejścia tonalne: każdy rozdział zna ton poprzedniego (wejście strony głównej kończy się tonem 5,
+// wejście podstrony ma ton 4, strona błędu ton 1);
 // zdjęcia w rozdziałach na przemian: pierwsze z prawej, drugie z lewej…
-let prev = blad ? '1' : '5';
+let prev = blad ? '1' : dane.strona.szablon === 'podstrona' ? '4' : '5';
 let nrZdjecia = 0;
 const lista = sekcje.map((s: any) => {
   const maZdjecie = !!(s.zdjecie && s.zdjecie.widoczne !== false && s.zdjecie.plik);

@@ -71,7 +71,11 @@ main a:not(.cta):hover{background:color-mix(in srgb,var(--rdza) 12%,transparent)
 
 /* ===== moduł: Nazwa strony (Plex Sans, wielkie litery, rdza, pogrubiona, min. 19 px; kontrast 4,26:1) ===== */
 .nazwa-strony{font:700 max(1.1875rem,19px)/1.3 var(--font-tekst);letter-spacing:.08em;text-transform:uppercase;color:var(--rdza)}
-.nazwa-strony+h1{margin-top:-.4rem}
+.nazwa-strony+h1,.okruszki+h1{margin-top:-.4rem}
+/* okruszki na podstronach (10.12.2026): link do strony głównej, a pod nim nazwa strony jako ostatnie ogniwo */
+.okruszki ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;align-items:flex-start;gap:.5rem}
+.okruszki li:first-child{font-size:1rem;line-height:1.4;color:var(--mech)}
+.okruszki li:first-child::after{content:"›";margin-left:.45em;color:var(--mech)}
 
 /* ===== moduł: Lid H1 i Lid H2 (Plex Sans Italic, onyks) ===== */
 .lid{font-style:italic;font-size:clamp(1.2rem,1.8vw,1.35rem);line-height:1.5;color:var(--onyks)}
@@ -251,6 +255,11 @@ main a:not(.cta):hover{background:color-mix(in srgb,var(--rdza) 12%,transparent)
 .belka__prawo{margin-left:auto;display:flex;align-items:center;gap:20px}
 .belka__panel{font-weight:500;color:var(--fg)}
 .belka__panel.nieaktywny{color:var(--fg2)}
+/* na podstronach: nazwa strony i rozdziału, który właśnie czytasz (10.12.2026) */
+.belka__miejsce{flex:1 1 auto;min-width:0;margin:0;text-align:center;font-size:.9375rem;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--fg)}
+.belka__strona{font-weight:600}
+.belka__rozdzial{color:var(--mech)}
+.belka__rozdzial:not(:empty)::before{content:"·";margin-inline:.5em;color:var(--mech)}
 
 /* menu rozwijane (12.11.2026): jedna lista stron, po prawej rozdziały strony oglądanej albo wskazanej strzałką */
 .menu{position:relative}
@@ -291,6 +300,10 @@ main a:not(.cta):hover{background:color-mix(in srgb,var(--rdza) 12%,transparent)
 /* telefon: w belce logo i Menu, pozostałe pozycje belki na górze panelu menu */
 @media (max-width:759px){
   .belka__linki,.belka__prawo{display:none}
+  .belka__miejsce{display:flex;flex-direction:column;align-items:flex-start;text-align:left;font-size:.875rem;order:1}
+  .menu{order:2}
+  .belka__strona,.belka__rozdzial{max-width:100%;overflow:hidden;text-overflow:ellipsis}
+  .belka__rozdzial:not(:empty)::before{content:none}
   .menu{margin-left:auto;position:static}
   .menu__panel{position:fixed;left:0;right:0;top:calc(env(safe-area-inset-top,0px) + var(--belka));width:auto;max-height:calc(100dvh - var(--belka) - env(safe-area-inset-top,0px));border-width:1px 0;border-radius:0;padding:20px max(20px,env(safe-area-inset-right,0px)) calc(32px + env(safe-area-inset-bottom,0px)) max(20px,env(safe-area-inset-left,0px))}
   .menu__belka{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;padding-bottom:20px;border-bottom:1px solid var(--linia)}

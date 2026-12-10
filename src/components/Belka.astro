@@ -8,6 +8,8 @@
 // Nazwa strony prowadzi na jej początek, strzałka pokazuje jej rozdziały (tak samo myszą i palcem).
 // Na telefonie to samo jako lista stron, w której rozdziały rozwijają się pod stroną; na początku rozwinięta jest oglądana.
 // Pozycje menu są zwykłymi linkami, a nie przyciskami.
+// Na podstronach (decyzja z 10.12.2026) belka pokazuje nazwę strony i rozdziału, który właśnie czytasz;
+// na stronie głównej nie pokazuje nic, więc już po belce widać, czy jesteś na początku, czy w głębi witryny.
 import { getCollection } from 'astro:content';
 import { inline, dziala } from '../lib/tekst';
 import { rozdzialyStrony } from '../lib/nawigacja';
@@ -28,6 +30,8 @@ const strony = ust.nawigacja.strony.map((s: any, i: number) => {
   }));
   return { ...s, i, biezaca, rozdzialy, naglowek: `${n.grupa_rozdzialy} ${s.tekst}` };
 });
+const tutaj = adres !== '/' ? strony.find((s: any) => s.biezaca) : undefined;
+const rozdzialyTutaj = tutaj ? tutaj.rozdzialy.map((r: any) => ({ k: r.kotwica, e: String(r.etykieta).replace(/\*\*/g, '') })) : [];
 ---
 <header class="belka">
   <div class="wrap belka__wnetrze">
@@ -84,6 +88,11 @@ const strony = ust.nawigacja.strony.map((s: any, i: number) => {
     <nav class="belka__linki" aria-label={n.menu}>
       {n.linki.map((l: any) => <a href={l.adres}>{l.tekst}</a>)}
     </nav>
+    {tutaj && (
+      <p class="belka__miejsce" aria-hidden="true" data-rozdzialy={JSON.stringify(rozdzialyTutaj)}>
+        <span class="belka__strona">{tutaj.tekst}</span><span class="belka__rozdzial"></span>
+      </p>
+    )}
     <div class="belka__prawo">
       {zakupCzynny
         ? <a class="cta cta--male" href={zakup.adres}>{n.zakup}</a>
@@ -94,3 +103,27 @@ const strony = ust.nawigacja.strony.map((s: any, i: number) => {
     </div>
   </div>
 </header>
+{tutaj && rozdzialyTutaj.length > 0 && (
+  <script is:inline>
+    // skrypt stoi w belce, nad rozdziałami, więc rusza dopiero po wczytaniu całej strony
+    document.addEventListener('DOMContentLoaded', function () {
+      var miejsce = document.querySelector('.belka__miejsce');
+      if (!miejsce) return;
+      var pole = miejsce.querySelector('.belka__rozdzial');
+      var lista = JSON.parse(miejsce.getAttribute('data-rozdzialy') || '[]')
+        .map(function (r) { return { el: document.getElementById(r.k), e: r.e }; })
+        .filter(function (r) { return r.el; });
+      var czeka = false;
+      function ustaw() {
+        czeka = false;
+        var granica = (document.querySelector('.belka') || miejsce).getBoundingClientRect().bottom + 80;
+        var teraz = '';
+        for (var i = 0; i < lista.length; i++) if (lista[i].el.getBoundingClientRect().top <= granica) teraz = lista[i].e;
+        if (pole.textContent !== teraz) pole.textContent = teraz;
+      }
+      addEventListener('scroll', function () { if (!czeka) { czeka = true; requestAnimationFrame(ustaw); } }, { passive: true });
+      addEventListener('resize', ustaw);
+      ustaw();
+    });
+  </script>
+)}
