@@ -8,6 +8,7 @@
   --kontener:1200px; --kolumna:690px; --przejscie:clamp(64px,12vw,112px); --belka:64px;
   --paper:#F2EFE6; --atrament:#18211D; --onyks:#0B0C10; --mech:#48594F; --piasek:#DBD2C3;
   --rdza:#B3562E; --sky:#4CA9D1; --jajko:#FFDE59; --bialy:#FFFFFF;
+  --chmury:#DCF0F8; --woda:#B5D7E3;     /* okna: tło i pola do wpisywania (decyzja z 10.12.2026) */
   /* tony rozdziałów */
   --t1:var(--paper); --t2:var(--piasek); --t3:var(--atrament);
   --t4:color-mix(in srgb,var(--sky) 24%,var(--paper)); --t5:color-mix(in srgb,var(--jajko) 34%,var(--paper));
@@ -28,7 +29,7 @@ body{margin:0;background:var(--t1);color:var(--fg);font-family:var(--font-tekst)
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--t1);z-index:40}
 h1,h2,h3{font-family:var(--font-naglowek);font-weight:700;color:var(--head);text-wrap:balance;margin:0}
 h1{font-size:clamp(2rem,4.2vw,3.2rem);line-height:1.1}
-h2{font-size:clamp(1.55rem,3vw,2.1rem);line-height:1.2}
+h2{font-size:clamp(1.75rem,3.4vw,2.5rem);line-height:1.15}
 h3{font-size:clamp(1.25rem,2.2vw,1.45rem);line-height:1.25}
 p{margin:0}
 img{max-width:100%}
@@ -74,7 +75,7 @@ main a:not(.cta):hover{background:color-mix(in srgb,var(--rdza) 12%,transparent)
 
 /* ===== moduł: Lid H1 i Lid H2 (Plex Sans Italic, onyks) ===== */
 .lid{font-style:italic;font-size:clamp(1.2rem,1.8vw,1.35rem);line-height:1.5;color:var(--onyks)}
-.lid--h2{font-size:clamp(1.15rem,1.6vw,1.25rem)}
+.lid--h2{font-size:clamp(1.25rem,1.9vw,1.375rem)}
 
 /* ===== moduł: Tekst akapitu ===== */
 .tekst{display:flex;flex-direction:column;gap:1.1rem}
@@ -98,7 +99,7 @@ main a:not(.cta):hover{background:color-mix(in srgb,var(--rdza) 12%,transparent)
 /* ===== moduł: Karta cytatu (jajko, onyks; rogi proste, prawy dolny zaokrąglony) ===== */
 .cytat{margin:0;display:grid;gap:.6rem}
 .cytat__etykieta{font-size:.82rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--fg2)}
-.cytat__karta{background:var(--jajko);color:var(--onyks);padding:clamp(22px,4vw,36px);padding-right:max(clamp(22px,4vw,36px),calc(var(--r-karta) * .7));border-radius:0 0 var(--r-karta) 0;display:grid;gap:.85rem}
+.cytat__karta{--do:var(--piasek);background:linear-gradient(150deg,var(--jajko) 0%,var(--jajko) 18%,var(--do) 100%);color:var(--onyks);padding:clamp(22px,4vw,36px);padding-right:max(clamp(22px,4vw,36px),calc(var(--r-karta) * .7));border-radius:0 0 var(--r-karta) 0;display:grid;gap:.85rem}
 .cytat__wstep{font-style:italic}
 .replika__kto{font-weight:700;margin-right:.4em}
 .replika q{quotes:"„" "”" "»" "«"}
@@ -111,9 +112,10 @@ main a:not(.cta):hover{background:color-mix(in srgb,var(--rdza) 12%,transparent)
 .raport__uwaga{font-size:.95rem;padding-top:.85rem;border-top:1px solid color-mix(in srgb,var(--onyks) 22%,transparent)}
 
 /* ===== moduł: Voice aside (piasek, kursywa w kolorze rdzy, min. 24 px; rogi proste, prawy dolny zaokrąglony) ===== */
-.glos{background:var(--piasek);color:var(--rdza);font-style:italic;font-size:clamp(1.5rem,2.4vw,1.75rem);line-height:1.4;padding:clamp(24px,4vw,40px);padding-right:max(clamp(24px,4vw,40px),calc(var(--r-karta) * .7));border-radius:0 0 var(--r-karta) 0;display:grid;gap:.9rem}
+.glos{background:var(--piasek);color:var(--rdza);font-style:italic;font-size:clamp(1.375rem,2.4vw,1.75rem);line-height:1.4;padding:clamp(24px,4vw,40px);padding-right:max(clamp(24px,4vw,40px),calc(var(--r-karta) * .7));border-radius:0 0 var(--r-karta) 0;display:grid;gap:.9rem}
 /* w rozdziale na piasku karta stoi na papierze, żeby nie zlała się z tłem (rdza na papierze 4,26:1) */
 .ton-2 .glos{background:var(--paper)}
+.ton-2 .cytat__karta{--do:var(--paper)}
 
 /* ===== moduł: Przycisk CTA (sky, onyks, rogi 30) ===== */
 .wezwanie{display:grid;gap:.6rem;justify-items:start}
@@ -275,7 +277,7 @@ main a:not(.cta):hover{background:color-mix(in srgb,var(--rdza) 12%,transparent)
 .menu__strzalka:hover{background:var(--piasek)}
 .menu__strzalka[aria-expanded="true"]{background:var(--piasek);color:var(--rdza)}
 .menu__rozdzialy{display:grid}
-.menu__rozdzialy a{display:block;padding:9px 0;color:var(--fg);text-decoration:none;border-bottom:1px solid var(--linia)}
+.menu__rozdzialy a{display:block;padding:9px 0;font-size:1rem;color:var(--mech);text-decoration:none;border-bottom:1px solid var(--linia)}
 .menu__rozdzialy li:last-child a{border-bottom:0}
 .menu__rozdzialy a:hover{color:var(--rdza)}
 .menu__rozdzialy--wiersz{display:none}
@@ -329,11 +331,11 @@ body:has(.menu[open]) .stale{display:none}
 /* ===== okienka „Porozmawiaj z Arthurem” i „Napisz do nas” (formularze nieaktywne do Z6) ===== */
 .okno{border:0;padding:0;background:transparent;max-width:min(520px,calc(100vw - 32px));width:100%;color:var(--fg)}
 .okno::backdrop{background:rgba(11,12,16,.55)}
-.okno__karta{position:relative;background:var(--paper);max-height:calc(100dvh - 48px);overflow:auto;padding:clamp(22px,4vw,34px);display:grid;gap:14px;border-radius:0 0 var(--r-karta) 0;border-top:6px solid var(--sky)}
+.okno__karta{position:relative;background:var(--chmury);max-height:calc(100dvh - 48px);overflow:auto;padding:clamp(22px,4vw,34px);display:grid;gap:14px;border-radius:0 0 var(--r-karta) 0;border-top:6px solid var(--sky)}
 .okno__karta>*{min-width:0}
-.okno__karta h2{padding-right:44px}
+.okno__karta h2{padding-right:44px;font-size:clamp(1.55rem,3vw,2.1rem);line-height:1.2}
 .okno__zamknij{position:absolute;top:10px;right:12px;width:40px;height:40px;border:0;background:none;font:400 1.9rem/1 var(--font-tekst);color:var(--onyks);cursor:pointer;border-radius:50%}
-.okno__zamknij:hover{background:var(--piasek)}
+.okno__zamknij:hover{background:var(--woda)}
 .okno fieldset{border:0;margin:0;padding:0;display:grid;gap:12px;min-width:0}
 .okno label{display:grid;gap:6px;font-weight:600}
 .okno legend{font-weight:600;margin-bottom:6px;padding:0}
@@ -342,10 +344,10 @@ body:has(.menu[open]) .stale{display:none}
 .okno .wybor.okno__zgoda{align-items:flex-start}
 .okno .wybor.okno__zgoda input{margin-top:.15em}
 .okno__termin{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
-.okno input:where(:not([type=radio],[type=checkbox])),.okno textarea{font:inherit;width:100%;min-width:0;padding:12px;border:1px solid var(--linia);background:var(--bialy);color:var(--onyks);border-radius:6px;min-height:48px}
+.okno input:where(:not([type=radio],[type=checkbox])),.okno textarea{font:inherit;width:100%;min-width:0;padding:12px;border:1px solid var(--mech);background:var(--woda);color:var(--onyks);border-radius:6px;min-height:48px}
 .okno textarea{resize:vertical}
 /* formularz nieaktywny: pola przygaszone, przycisk półprzezroczysty */
-.okno input:disabled,.okno textarea:disabled{background:color-mix(in srgb,var(--piasek) 45%,var(--paper));border-style:dashed;cursor:not-allowed}
+.okno input:disabled,.okno textarea:disabled{background:color-mix(in srgb,var(--woda) 55%,var(--chmury));border-style:dashed;cursor:not-allowed}
 .okno .cta--nieaktywny{opacity:.55}
 .okno__zgoda{font-size:.95rem;color:var(--fg2)}
 .okno .cta{justify-self:start}
@@ -355,7 +357,7 @@ body:has(.menu[open]) .stale{display:none}
   padding:0 max(12px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px))}
 .zgody[hidden],.zgody [hidden]{display:none!important}
 .zgody__karta{pointer-events:auto;position:relative;width:min(100%,620px);max-height:calc(100dvh - 24px - env(safe-area-inset-bottom,0px));overflow:auto;
-  background:var(--paper);color:var(--fg);border-top:6px solid var(--sky);border-radius:0 0 var(--r-karta) 0;box-shadow:0 10px 36px rgba(11,12,16,.3);
+  background:var(--chmury);color:var(--fg);border-top:6px solid var(--sky);border-radius:0 0 var(--r-karta) 0;box-shadow:0 10px 36px rgba(11,12,16,.3);
   padding:clamp(20px,3.5vw,30px);padding-right:max(clamp(20px,3.5vw,30px),calc(var(--r-karta) * .55))}
 .zgody__start,.zgody__wybor{display:grid;gap:14px}
 .zgody__tytul{font:700 clamp(1.35rem,2.4vw,1.6rem)/1.2 var(--font-naglowek);color:var(--head);padding-right:44px}
@@ -371,6 +373,7 @@ body:has(.menu[open]) .stale{display:none}
 @media (max-width:759px){.zgody__przycisk{flex:1 1 100%;padding-block:11px}}
 .zgody__przycisk,.zgody__ustawienia,.zgody a{white-space:nowrap}
 .zgody fieldset{border:0;margin:0;padding:0;display:grid}
+.zgody{--linia:color-mix(in srgb,var(--mech) 35%,var(--chmury))}
 .zgody__kategoria{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:start;padding:12px 0;border-top:1px solid var(--linia);cursor:pointer}
 .zgody__kategoria:last-child{border-bottom:1px solid var(--linia)}
 .zgody__kategoria input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--rdza);cursor:pointer}
