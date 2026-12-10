@@ -251,7 +251,6 @@ main a:not(.cta):hover{background:color-mix(in srgb,var(--rdza) 12%,transparent)
   /* bez zdjęcia: H2 w lewej szynie (kolumny 1–4), tekst w kolumnach 5–11 */
   .red--szyna>.red__glowa{grid-column:1/5;position:sticky;top:calc(var(--belka) + 32px);padding-right:12px}
   .red--szyna>.red__tresc,.red--bez-glowy>.red__tresc{grid-column:5/12}
-  /* H2 ze zdjęciem 3:4 bywa wyższy niż ekran: przyklejamy go tylko na wysokich ekranach */
   .red--szyna-foto>.red__glowa{position:static;gap:1.5rem}
   /* ze zdjęciem: tekst 7/12, zdjęcie 5/12, na przemian */
   .red--foto>.foto-ramka{grid-row:1;position:sticky;top:calc(var(--belka) + 32px)}
@@ -261,7 +260,11 @@ main a:not(.cta):hover{background:color-mix(in srgb,var(--rdza) 12%,transparent)
   .red--P>.red__tresc{grid-column:1/8;grid-row:1;padding-right:12px}
   .red h2{margin-top:-.1em}
 }
-@media (min-width:1000px) and (min-height:960px){.red--szyna-foto>.red__glowa{position:sticky}}
+/* rozdział ze zdjęciem: w miejscu stoi krótsza kolumna, jeśli mieści się na ekranie (skrypt w Strona.astro) */
+@media (min-width:1000px){
+  .red[data-stoi]>*{position:static}
+  .red[data-stoi="glowa"]>.red__glowa,.red[data-stoi="foto"]>.foto-ramka,.red[data-stoi="tresc"]>.red__tresc{position:sticky;top:calc(var(--belka) + 32px)}
+}
 .sekcja--blad{min-height:60vh}
 
 /* ===== belka górna: logo · Menu · Cena · Kontakt · Zamów online · Panel klienta ===== */

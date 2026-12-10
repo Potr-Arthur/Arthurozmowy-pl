@@ -2,21 +2,22 @@
 // Rozdział strony: Nagłówek H2, zdjęcie, Lid H2 i bloki w kolejności z pliku treści.
 // Układ redakcyjny (6.11.2026):
 //   bez zdjęcia – „szyna”: H2 w lewej kolumnie (przyklejony przy przewijaniu), lid i bloki w kolumnie ok. 690 px;
-//   ze zdjęciem 3:4 (plik_komputer, decyzja z 10.12.2026) – jak szyna: H2, a pod nim zdjęcie w lewej kolumnie;
-//     na telefonie najpierw zdjęcie 4:3, potem H2 i tekst;
+//   ze zdjęciem 3:4 (plik_komputer, decyzja z 10.12.2026) – na podstronach jak szyna: H2, a pod nim zdjęcie
+//     w lewej kolumnie; na telefonie najpierw zdjęcie 4:3, potem H2 i tekst. Na stronie głównej zostaje układ
+//     7/12 i 5/12, tylko na komputerze w kadrze 3:4 (decyzja Piotra z 10.12.2026: kolumna zdjęcia bez zwężania);
 //   ze zdjęciem bez kadru 3:4 – tekst 7/12 i zdjęcie 5/12, na przemian z prawej i z lewej; zdjęcie zaczyna się
 //   na wysokości górnej linii H2 i zostaje w widoku, gdy tekst jest dłuższy (do czasu dostarczenia kadru 3:4).
 import Zdjecie from './Zdjecie.astro';
 import Bloki from './Bloki.astro';
 import { inline, akapity, tonKlasa } from '../lib/tekst';
 import type { Kontekst } from '../lib/kontekst';
-interface Props { s: any; k: Kontekst; prev: string; strona: 'L' | 'P' }
-const { s, k, prev, strona } = Astro.props;
+interface Props { s: any; k: Kontekst; prev: string; strona: 'L' | 'P'; glowna?: boolean }
+const { s, k, prev, strona, glowna = false } = Astro.props;
 const f = k.ust.firma;
 const zdj = s.zdjecie && s.zdjecie.widoczne !== false && s.zdjecie.plik ? s.zdjecie : null;
 const h2 = s.h2 ? inline(s.h2, f) : '';
 const lid = akapity(s.lid, f);
-const pion = !!zdj?.plik_komputer;
+const pion = !!zdj?.plik_komputer && !glowna;
 const uklad = zdj && !pion ? `red red--foto red--${strona}` : `red red--szyna${pion ? ' red--szyna-foto' : ''}${h2 || pion ? '' : ' red--bez-glowy'}`;
 ---
 <section class={`sekcja ${tonKlasa(s.ton)} prev-${prev}`} id={s.kotwica || undefined}>
