@@ -260,10 +260,10 @@ main a:not(.cta):hover{background:color-mix(in srgb,var(--rdza) 12%,transparent)
   .red--P>.red__tresc{grid-column:1/8;grid-row:1;padding-right:12px}
   .red h2{margin-top:-.1em}
 }
-/* rozdział ze zdjęciem: w miejscu stoi krótsza kolumna, jeśli mieści się na ekranie (skrypt w Strona.astro) */
+/* rozdział ze zdjęciem: w miejscu stoi krótsza kolumna; wyższa niż ekran staje, gdy dojdzie do końca (skrypt w Strona.astro) */
 @media (min-width:1000px){
   .red[data-stoi]>*{position:static}
-  .red[data-stoi="glowa"]>.red__glowa,.red[data-stoi="foto"]>.foto-ramka,.red[data-stoi="tresc"]>.red__tresc{position:sticky;top:calc(var(--belka) + 32px)}
+  .red[data-stoi="glowa"]>.red__glowa,.red[data-stoi="foto"]>.foto-ramka,.red[data-stoi="tresc"]>.red__tresc{position:sticky;top:var(--stoi-gora,calc(var(--belka) + 32px))}
 }
 .sekcja--blad{min-height:60vh}
 
