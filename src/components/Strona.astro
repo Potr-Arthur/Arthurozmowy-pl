@@ -62,23 +62,29 @@ const lista = sekcje.map((s: any) => {
   <Wejscie dane={dane} k={k} />
   {lista.map((x: any) => <Sekcja s={x.s} k={k} prev={x.prev} strona={x.strona} glowna={glowna} />)}
   {/* W rozdziale ze zdjęciem na komputerze stoi w miejscu krótsza kolumna, a dłuższa się przesuwa – tak jak H2
-      w rozdziale bez zdjęcia. Krótsza kolumna stoi tylko wtedy, gdy mieści się na ekranie (decyzja z 10.12.2026). */}
+      w rozdziale bez zdjęcia (decyzja z 10.12.2026). Gdy krótsza kolumna mieści się na ekranie, stoi od razu pod belką.
+      Gdy jest wyższa niż ekran (niskie ekrany laptopów), najpierw przewija się do swojego końca, a potem stoi,
+      więc nic nie zostaje ucięte (11.12.2026). */}
   <script is:inline>
     (function () {
       var szer = window.matchMedia('(min-width: 1000px)');
       function uloz() {
         var belka = document.querySelector('.belka');
-        var okno = window.innerHeight - (belka ? belka.offsetHeight : 64) - 48;
+        var gora = (belka ? belka.offsetHeight : 64) + 32;
+        var okno = window.innerHeight - gora - 16;
         document.querySelectorAll('.red--foto, .red--szyna-foto').forEach(function (r) {
           var a = r.querySelector(':scope > .red__glowa, :scope > .foto-ramka');
           var t = r.querySelector(':scope > .red__tresc');
-          var stoi = 'nic';
+          var stoi = 'nic', h = 0;
           if (szer.matches && a && t) {
             var ha = a.offsetHeight, ht = t.offsetHeight;
-            if (ha < ht && ha <= okno) stoi = a.classList.contains('foto-ramka') ? 'foto' : 'glowa';
-            else if (ht < ha && ht <= okno) stoi = 'tresc';
+            if (ha < ht) { stoi = a.classList.contains('foto-ramka') ? 'foto' : 'glowa'; h = ha; }
+            else if (ht < ha) { stoi = 'tresc'; h = ht; }
           }
           r.setAttribute('data-stoi', stoi);
+          // kolumna wyższa niż ekran staje dopiero wtedy, gdy jej koniec dojdzie do dołu ekranu
+          if (h > okno) r.style.setProperty('--stoi-gora', (window.innerHeight - h - 16) + 'px');
+          else r.style.removeProperty('--stoi-gora');
         });
       }
       uloz();
