@@ -1,0 +1,109 @@
+---
+// Ogłoszenie na witrynie (decyzja z 11.12.2026, Księga rozdz. 17, „Trzy miejsca”): kartka od sprzedawcy
+// w prawym dolnym rogu (na telefonie nad paskiem „Porozmawiaj z Arthurem”), bez przyciemniania strony.
+// Pokazuje się dopiero po decyzji w okienku zgód i po pierwszym przewinięciu, w dniach od–do, raz na jedno
+// ogłoszenie w przeglądarce. Teksty: Elementy wspólne › Ogłoszenie na witrynie. Wyłączone = nic nie powstaje.
+import { inline, dziala, zewnetrzny } from '../lib/tekst';
+interface Props { ust: any }
+const { ust } = Astro.props;
+const o = ust.ogloszenie ?? {};
+
+// Sveltia zapisuje datę jako RRRR-MM-DD; YAML może ją wczytać jako datę, więc sprowadzamy oba zapisy do tekstu.
+const dzien = (d: unknown) => (d instanceof Date ? d.toISOString().slice(0, 10) : typeof d === 'string' ? d.trim() : '');
+const od = dzien(o.od);
+const doDnia = dzien(o.do);
+const wlaczone = !!o.wlaczone && !!(o.naglowek || '').trim() && !!(o.tekst || '').trim() && !!doDnia;
+
+// Identyfikator ogłoszenia: zmiana nagłówka albo dat = nowe ogłoszenie, które zobaczą także ci, którzy zamknęli poprzednie.
+const skrot = (s: string) => {
+  let h = 5381;
+  for (const z of s) h = ((h << 5) + h + z.codePointAt(0)!) >>> 0;
+  return h.toString(36);
+};
+const id = skrot(`${o.rodzaj}|${o.naglowek}|${od}|${doDnia}`);
+const zamknij = o.zamknij || 'Zamknij';
+const przycisk = (o.przycisk || '').trim() && o.adres && (dziala(o.adres) || zewnetrzny(o.adres));
+const f = ust.firma;
+---
+{wlaczone && (
+  <aside id="ogloszenie" class="ogl" role="dialog" aria-modal="false" aria-labelledby="ogl-tytul"
+    data-id={id} data-od={od} data-do={doDnia} hidden>
+    <div class="ogl__belka">
+      <span class="ogl__rodzaj">{o.rodzaj || 'OGŁOSZENIE'}</span>
+      <button type="button" class="ogl__x" data-ogl-zamknij aria-label={zamknij}>
+        <span class="ogl__x-napis">{zamknij}</span><span aria-hidden="true">×</span>
+      </button>
+    </div>
+    <div class="ogl__tresc">
+      <p class="ogl__tytul" id="ogl-tytul" set:html={inline(o.naglowek, f)} />
+      <p class="ogl__tekst" set:html={inline(o.tekst, f)} />
+    </div>
+    <div class="ogl__odcinek">
+      {o.dopisek && <span class="ogl__dopisek">{o.dopisek}</span>}
+      {przycisk
+        ? <a class="ogl__przycisk" href={o.adres} data-ogl-wybor>{o.przycisk}</a>
+        : <button type="button" class="ogl__drugi" data-ogl-zamknij>{zamknij}</button>}
+    </div>
+  </aside>
+)}
+
+<script>
+  import { KLUCZ, WERSJA, WAZNOSC_DNI } from '../lib/zgody';
+
+  const el = document.getElementById('ogloszenie');
+  const PAMIEC = 'arthurozmowy-ogloszenie';
+  if (el) {
+    const id = el.dataset.id || '';
+    // dzisiejsza data w strefie przeglądarki, RRRR-MM-DD
+    const t = new Date();
+    const dzis = `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`;
+    const wTerminie = (!el.dataset.od || dzis >= el.dataset.od) && (!el.dataset.do || dzis <= el.dataset.do);
+
+    let zamkniete = false;
+    try { zamkniete = localStorage.getItem(PAMIEC) === id; } catch { /* bez pamięci pokażemy je przy każdej wizycie */ }
+
+    const zgodyZapisane = () => {
+      try {
+        const z = JSON.parse(localStorage.getItem(KLUCZ) || 'null');
+        return !!(z && z.wersja === WERSJA && Date.now() - z.czas < WAZNOSC_DNI * 864e5);
+      } catch { return false; }
+    };
+
+    const zapamietaj = () => { try { localStorage.setItem(PAMIEC, id); } catch { /* trudno */ } };
+    const schowaj = () => { el.hidden = true; zapamietaj(); };
+
+    let pokazane = false;
+    const pokaz = () => {
+      if (pokazane) return;
+      pokazane = true;
+      el.hidden = false;
+    };
+
+    // Nie od progu: najpierw decyzja w okienku zgód, potem pierwsze przewinięcie strony
+    // (strona bez przewijania: po 8 sekundach).
+    const czekajNaPrzewiniecie = () => {
+      if (document.documentElement.scrollHeight <= window.innerHeight + 40) {
+        setTimeout(pokaz, 8000);
+        return;
+      }
+      const naPrzewiniecie = () => {
+        if (window.scrollY > 40) { window.removeEventListener('scroll', naPrzewiniecie); pokaz(); }
+      };
+      window.addEventListener('scroll', naPrzewiniecie, { passive: true });
+    };
+
+    if (wTerminie && !zamkniete) {
+      if (zgodyZapisane()) czekajNaPrzewiniecie();
+      else document.addEventListener('zgody:zapisane', czekajNaPrzewiniecie, { once: true });
+    }
+
+    el.addEventListener('click', (e) => {
+      const cel = e.target as HTMLElement;
+      if (cel.closest('[data-ogl-zamknij]')) schowaj();
+      else if (cel.closest('[data-ogl-wybor]')) zapamietaj();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !el.hidden && !document.querySelector('dialog[open]')) schowaj();
+    });
+  }
+</script>

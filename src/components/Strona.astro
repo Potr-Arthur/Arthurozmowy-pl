@@ -58,6 +58,7 @@ const lista = sekcje.map((s: any) => {
   jsonld={jsonld}
   ust={ust}
   stopkaPrev={prev}
+  ogloszenie={!kampania && !blad}
 >
   <Wejscie dane={dane} k={k} />
   {lista.map((x: any) => <Sekcja s={x.s} k={k} prev={x.prev} strona={x.strona} glowna={glowna} />)}

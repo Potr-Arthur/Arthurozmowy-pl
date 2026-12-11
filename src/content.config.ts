@@ -241,6 +241,21 @@ const ustawienia = defineCollection({
     }),
     // Okienko zgód na pliki cookie (19.11.2026): teksty; kategorie i Consent Mode v2 są w kodzie (src/lib/zgody.ts).
     zgody: z.record(z.string().nullish()).nullish(),
+    // Ogłoszenie na witrynie (11.12.2026): wyłączone albo bez nagłówka, tekstu i daty końca = nic się nie pokazuje.
+    ogloszenie: z
+      .object({
+        wlaczone: z.boolean().nullish(),
+        rodzaj: z.string().nullish(),
+        od: z.union([z.string(), z.date()]).nullish(),
+        do: z.union([z.string(), z.date()]).nullish(),
+        naglowek: z.string().nullish(),
+        tekst: z.string().nullish(),
+        dopisek: z.string().nullish(),
+        przycisk: z.string().nullish(),
+        adres: z.string().nullish(),
+        zamknij: z.string().nullish(),
+      })
+      .nullish(),
     // Pomiar i reklama (19.11.2026): puste pola = nic się nie ładuje.
     pomiar: z
       .object({

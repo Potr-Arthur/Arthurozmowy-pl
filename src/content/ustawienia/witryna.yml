@@ -195,6 +195,22 @@ zgody:
   reklamy_opis: Google Ads i Meta (Facebook, Instagram) sprawdzają, czy nasza reklama przyprowadziła Cię na witrynę, i mogą pokazywać Ci nasze reklamy na innych stronach.
   przycisk_zapisz: Zapisz wybór
 
+# Ogłoszenie na witrynie (decyzja z 11.12.2026, Księga rozdz. 17, „Trzy miejsca”): kartka w prawym dolnym rogu
+# (na telefonie nad paskiem „Porozmawiaj z Arthurem”), dopiero po decyzji w okienku zgód i po pierwszym przewinięciu,
+# w dniach od–do, raz na jedno ogłoszenie w przeglądarce. Nie na stronach prawnych, stronie błędu i stronach kampanii.
+# wlaczone: false = nic się nie pokazuje. Treść poniżej to przykład z makiety; ostateczną pisze KOMUNIKACJA.
+ogloszenie:
+  wlaczone: false
+  rodzaj: OGŁOSZENIE
+  od: "2026-12-18"
+  do: "2027-01-06"
+  naglowek: W święta Arthur dzwoni jak zwykle
+  tekst: Stały termin obowiązuje każdego dnia, także w Wigilię, w święta i w Nowy Rok. Jeśli wolicie przerwę, zawiesisz rozmowy w Panelu klienta.
+  dopisek: do 6 stycznia 2027
+  przycisk: Jak korzystać
+  adres: /jak-korzystac
+  zamknij: Zamknij
+
 # Pomiar i reklama (decyzja z 19.11.2026: GTM, GA4, okienko zgód z Consent Mode v2, licznik bez cookies;
 # reklamy Google Ads i Meta). Puste pole = nic się nie ładuje. GA4 i piksele Google Ads i Meta ustawia się w GTM;
 # uruchamiają się dopiero po zgodzie w okienku zgód. Licznik bez cookies działa bez zgody. Tylko na produkcji.
