@@ -110,6 +110,7 @@ const f = ust.firma;
       if (!w.statystyki) usunPliki(['_ga']);
       if (!w.reklamy) usunPliki(['_gcl', '_fbp', '_fbc']);
       schowaj();
+      document.dispatchEvent(new CustomEvent('zgody:zapisane'));
     };
 
     okno.addEventListener('click', (e) => {

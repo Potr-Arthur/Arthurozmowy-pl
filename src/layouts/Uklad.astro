@@ -1,13 +1,14 @@
 ---
 // Układ każdej strony: <head> (Consent Mode v2 i pomiar, SEO, obraz do udostępniania, ikony, JSON-LD), okienko zgód
-// na pliki cookie, belka górna z menu, treść, stopka, dwa okienka (nieaktywne do Z6) i pasek „Porozmawiaj z Arthurem”
-// na dole ekranu telefonu.
+// na pliki cookie, belka górna z menu, treść, stopka, dwa okienka (nieaktywne do Z6), ogłoszenie na witrynie
+// (gdy włączone) i pasek „Porozmawiaj z Arthurem” na dole ekranu telefonu.
 import '../styles/witryna.css';
 import { Font } from 'astro:assets';
 import Belka from '../components/Belka.astro';
 import Stopka from '../components/Stopka.astro';
 import Okna from '../components/Okna.astro';
 import Zgody from '../components/Zgody.astro';
+import Ogloszenie from '../components/Ogloszenie.astro';
 import { skryptGlowy } from '../lib/zgody';
 import Wezwanie from '../components/bloki/Wezwanie.astro';
 import type { Kontekst } from '../lib/kontekst';
@@ -22,8 +23,10 @@ interface Props {
   jsonld?: unknown;
   ust: any;
   stopkaPrev?: string;
+  // Ogłoszenie na witrynie tylko na stronach z menu; nie na stronach prawnych, stronie błędu ani stronach kampanii.
+  ogloszenie?: boolean;
 }
-const { tytul, opis, adres, og, indeksuj = true, jsonld, ust, stopkaPrev = '1' } = Astro.props;
+const { tytul, opis, adres, og, indeksuj = true, jsonld, ust, stopkaPrev = '1', ogloszenie = false } = Astro.props;
 
 // Adres tymczasowy: żadna strona nie trafia do wyszukiwarek, dopóki na Netlify nie ma PUBLIKACJA=tak.
 const publikacja = process.env.PUBLIKACJA === 'tak';
@@ -96,6 +99,7 @@ const odmiana = (n: number, [jeden, kilka, wiele]: string[]) =>
     )}
 
     <Okna ust={ust} />
+    {ogloszenie && <Ogloszenie ust={ust} />}
     {podglad && (
       <a class={podglad.bledy ? 'podglad-plakietka podglad-plakietka--bledy' : 'podglad-plakietka'} href="/sprawdzenie">
         Podgląd · {odmiana(podglad.bledy, ['błąd', 'błędy', 'błędów'])} · {odmiana(podglad.uwagi, ['uwaga', 'uwagi', 'uwag'])} · {odmiana(podglad.zaslepki, ['zaślepka', 'zaślepki', 'zaślepek'])}

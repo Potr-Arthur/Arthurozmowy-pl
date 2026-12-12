@@ -419,6 +419,37 @@ body:has(.menu[open]) .stale{display:none}
 .zgody__zawsze{color:var(--fg2);font-size:.95rem}
 .zgody__zamknij{z-index:1}
 
+/* ===== ogłoszenie na witrynie (decyzja z 11.12.2026, Księga rozdz. 17, „Trzy miejsca”): kartka od sprzedawcy,
+   rodzina kreatora i Panelu klienta (atrament, rodzaj w jajku, przyciski 6 px); nie zasłania strony ===== */
+.ogl{position:fixed;z-index:40;right:max(24px,env(safe-area-inset-right,0px));bottom:calc(24px + env(safe-area-inset-bottom,0px));
+  width:min(420px,calc(100vw - 24px));background:var(--paper);color:var(--onyks);border:1px solid #CFC7B8;
+  border-radius:0 0 28px 0;box-shadow:0 14px 44px rgba(11,12,16,.28);overflow:hidden}
+.ogl[hidden]{display:none}
+.ogl__belka{background:var(--atrament);color:var(--paper);padding:8px 10px 8px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.ogl__rodzaj{font:600 .75rem/1.2 var(--font-tekst);letter-spacing:.16em;text-transform:uppercase;color:var(--jajko)}
+.ogl__x{display:inline-flex;align-items:center;gap:8px;background:none;border:0;border-radius:6px;color:var(--paper);font:500 .875rem/1 var(--font-tekst);padding:8px;cursor:pointer}
+.ogl__x span[aria-hidden]{font-size:1.35rem;line-height:1}
+.ogl__x:hover{color:var(--jajko)}
+.ogl__x:focus-visible,.ogl__przycisk:focus-visible,.ogl__drugi:focus-visible{outline:3px solid var(--jajko);outline-offset:2px}
+.ogl__tresc{padding:20px 24px 16px;display:grid;gap:10px}
+.ogl__tytul{font:700 clamp(1.5rem,2.2vw,1.8rem)/1.12 var(--font-naglowek);color:var(--mech);text-wrap:balance}
+.ogl__tekst{font-size:1.0625rem;line-height:1.55}
+.ogl__tekst a{color:inherit;text-underline-offset:3px}
+.ogl__odcinek{border-top:2px dashed #CFC7B8;margin:0 14px;padding:14px 10px 18px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 12px}
+.ogl__dopisek{font-size:.875rem;color:var(--mech);font-variant-numeric:tabular-nums}
+.ogl__przycisk{margin-left:auto;background:var(--atrament);color:var(--paper);border-radius:6px;padding:12px 20px;font:600 1rem/1.2 var(--font-tekst);text-decoration:none}
+.ogl__przycisk:hover{background:var(--onyks);color:var(--jajko)}
+.ogl__drugi{margin-left:auto;background:none;border:1.5px solid var(--atrament);border-radius:6px;padding:10px 18px;font:500 1rem/1.2 var(--font-tekst);color:var(--onyks);cursor:pointer}
+.ogl__drugi:hover{background:var(--piasek)}
+body:has(.menu[open]) .ogl{display:none}
+@media (max-width:759px){
+  .ogl{left:max(10px,env(safe-area-inset-left,0px));right:max(10px,env(safe-area-inset-right,0px));width:auto;
+    bottom:calc(12px + env(safe-area-inset-bottom,0px));border-radius:0 0 24px 0}
+  body:has(.stale) .ogl{bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+  .ogl__x-napis{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .ogl__tresc{padding:16px 18px 12px}
+}
+
 /* ===== podgląd wersji roboczej: plakietka z wynikiem sprawdzenia treści (tylko deploy preview) ===== */
 .podglad-plakietka{position:fixed;left:max(12px,env(safe-area-inset-left,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:40;
   background:var(--mech);color:#fff;font-size:.8rem;font-weight:600;line-height:1.3;padding:.45em 1em;border-radius:var(--r-30);

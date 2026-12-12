@@ -8,6 +8,7 @@
 - **Formularze** (okienka „Porozmawiaj z Arthurem” i „Napisz do nas”) są nieaktywne do oceny skutków dla ochrony danych (Z6). `/regulamin-uslugi`, `/prywatnosc`, `/regulamin-strony` i `/pliki-cookie` pokazują pełne teksty z `src/prawne/` (kopie dokumentów projektu `claude/Regulamin_uslugi_v1.md`, `claude/Polityka_prywatnosci_v1.md`, `claude/Regulamin_strony_v1.md` i `claude/Pliki_cookie_v1.md`, zmieniane razem z nimi).
 - **Czcionki** (Bona Nova i IBM Plex Sans) pobiera Astro przy budowaniu i serwuje z naszego serwera (`experimental.fonts` w `astro.config.mjs`, komponent `<Font>` w `src/layouts/Uklad.astro`). Strona nie łączy się z Google Fonts. Nowe narzędzie, które łączy się z serwerem innej firmy, wymaga opisu na stronie Pliki cookie i w Polityce prywatności.
 - **Okienko zgód na pliki cookie** (`src/components/Zgody.astro`, własne, decyzja z 19.11.2026): pokazuje się przy pierwszej wizycie i po przycisku „Ustawienia plików cookie” w stopce. Trzy kategorie: niezbędne, statystyki (GA4), reklamy (Google Ads i Meta). Skrypt w `<head>` ustawia Consent Mode v2 na „brak zgody”, zanim ruszy GTM, a wybór z okienka zapisuje w przeglądarce na rok (`src/lib/zgody.ts`). Teksty są w panelu, w Elementach wspólnych. GTM i licznik bez cookies ładują się tylko na produkcji, gdy ich pola w Pomiarze nie są puste.
+- **Ogłoszenie na witrynie** (`src/components/Ogloszenie.astro`, decyzja z 11.12.2026, Księga rozdz. 17, „Trzy miejsca”): kartka w rodzinie kreatora i Panelu klienta (belka z atramentu, rodzaj w jajku, przycisk 6 px) w prawym dolnym rogu, na telefonie nad paskiem „Porozmawiaj z Arthurem”, bez przyciemniania strony. Pokazuje się dopiero po decyzji w okienku zgód (zdarzenie `zgody:zapisane`) i po pierwszym przewinięciu, w dniach od–do, raz na jedno ogłoszenie w przeglądarce (`localStorage`, klucz `arthurozmowy-ogloszenie`); zamyka się krzyżykiem, „Zamknij” i Esc. Tylko na stronach z menu, nie na stronach prawnych, stronie błędu i stronach kampanii. Teksty i daty: Elementy wspólne › Ogłoszenie na witrynie; wyłączone = nic nie powstaje.
 - **Redakcja `/admin`** (Sveltia CMS 0.259.0): układ paneli opisuje dokument projektu `claude/CMS_panele_redakcji_v1.md`. Zapis tworzy wersję roboczą (pull request z podglądem Netlify), a „Opublikuj” wysyła ją na witrynę. Logowanie osobistym tokenem GitHub (fine-grained, tylko to repozytorium; Contents i Pull requests: read and write, Commit statuses: read).
 - **Budowanie kontrolne** na GitHubie (`.github/workflows/podglad.yml`) robi to samo co Netlify i odkłada log i zbudowaną stronę na gałąź `podglad-wynik`.
 
@@ -23,7 +24,7 @@ src/content/
     kontakt.yml  404.yml
   kampanie/               strony kampanii pod reklamy, poza menu, mapą strony i llms.txt (dodaje je redaktor)
   pytania/baza.yml        24 pytania i odpowiedzi, jedno źródło dla strony Pytania i akordeonów
-  ustawienia/witryna.yml  belka górna, kolejność stron, przyciski CTA, dwa okienka, pakiety, dane firmy, stopka, okienko zgód, pomiar
+  ustawienia/witryna.yml  belka górna, kolejność stron, przyciski CTA, dwa okienka, pakiety, dane firmy, stopka, okienko zgód, ogłoszenie, pomiar
 src/content.config.ts     schemat kolekcji Astro 5
 public/images/strony/     22 zdjęcia stron (23 pliki: wejście strony głównej ma dwa kadry)
 public/images/og/         3 obrazy do udostępniania (JPG 1200 × 630)
@@ -84,7 +85,7 @@ W tekstach działają znaczniki `{firma}`, `{email}`, `{telefon}` i `{godziny}` 
 | Strony | `src/content/strony/*.yml` | wejście, rozdziały i bloki (treść i układ), SEO, streszczenie dla AI; adres, dane strukturalne i „Pokazuj w wyszukiwarkach” są zablokowane |
 | Strony kampanii | `src/content/kampanie/*.yml` | strony pod reklamy: dodaje je, układa z tych samych bloków i usuwa |
 | Pytania i odpowiedzi | `src/content/pytania/baza.yml` | treść pytań, odpowiedzi i linków pod nimi |
-| Elementy wspólne | `src/content/ustawienia/witryna.yml` | pakiety i ceny, przyciski CTA, okienka, belka, kolejność stron, dane firmy, stopka, okienko zgód, pomiar, marka |
+| Elementy wspólne | `src/content/ustawienia/witryna.yml` | ogłoszenie na witrynie, pakiety i ceny, przyciski CTA, okienka, belka, kolejność stron, dane firmy, stopka, okienko zgód, pomiar, marka |
 
 Na każdej stronie redaktor zmienia treść, dodaje, usuwa i przestawia rozdziały i bloki (decyzja D2 z 3.12.2026), ukrywa zdjęcie albo kartę cytatu i wybiera pytania do akordeonu. Karty pytań są tylko na stronie Pytania. Adresy linków wybiera z listy stron i rozdziałów, którą `generuj_config.py` buduje z plików treści. Zmiana ceny w Elementach wspólnych zmienia karty ceny na obu stronach, dane strukturalne i `llms.txt`. Zapis w panelu usuwa z pliku komentarze YAML i układa pola w kolejności panelu.
 

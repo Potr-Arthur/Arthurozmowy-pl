@@ -435,7 +435,31 @@ WEZWANIA = [{"label": "Porozmawiaj z Arthurem", "value": "glowne"},
             {"label": "Umów mamie próbne arthurozmowy", "value": "zakupowe"},
             {"label": "Napisz do nas", "value": "napisz"}]
 
+def data_dnia(name, label, hint=None, required=False):
+    f = {"label": label, "name": name, "widget": "datetime", "required": required,
+         "format": "YYYY-MM-DD", "date_format": "YYYY-MM-DD", "time_format": False}
+    if hint: f["hint"] = hint
+    return f
+
 POLA_WSPOLNE = [
+    obj("ogloszenie", "Ogłoszenie na witrynie", hint=(
+        "Kartka w prawym dolnym rogu (na telefonie nad paskiem „Porozmawiaj z Arthurem”). Pokazuje się dopiero po "
+        "decyzji w okienku zgód i po pierwszym przewinięciu strony, w dniach od–do, raz na jedno ogłoszenie w danej "
+        "przeglądarce. Nie na stronach prawnych, stronie błędu ani stronach kampanii. Bez pośpiechu i presji: "
+        "żadnych „tylko dziś” ani liczników. " + ZAKAZANE), fields=[
+        b("wlaczone", "Ogłoszenie włączone", hint="Wyłączone = nic się nie pokazuje, nawet w wybranych dniach."),
+        sel("rodzaj", "Rodzaj (napis w belce)", [{"label": "Ogłoszenie (oferta, pora roku)", "value": "OGŁOSZENIE"},
+                                                {"label": "Komunikat (informacja, np. godziny Biura Obsługi)", "value": "KOMUNIKAT"}],
+            default="OGŁOSZENIE"),
+        data_dnia("od", "Pierwszy dzień", hint="Puste = od razu po włączeniu."),
+        data_dnia("do", "Ostatni dzień", hint="Wymagany: ogłoszenie zawsze ma datę końca."),
+        s("naglowek", "Nagłówek", hint="Jedno zdanie, Bona Nova."),
+        t("tekst", "Tekst", hint="Dwa, najwyżej trzy zdania. Znaczniki: {email}, {telefon}, {godziny}."),
+        s("dopisek", "Dopisek pod perforacją", hint="Np. „do 6 stycznia 2027”."),
+        s("przycisk", "Napis na przycisku", hint="Puste = zamiast przycisku stoi „Zamknij”."),
+        adres_z_listy("adres", "Dokąd prowadzi przycisk"),
+        s("zamknij", "Napis „Zamknij”"),
+    ]),
     obj("pakiety", "Pakiety i ceny", hint=(
         "Jedno źródło cen: karty ceny na stronie głównej i na Jak korzystać, dane dla Google i llms.txt. "
         "Trzy pakiety, każdy z jedną ceną."), fields=[

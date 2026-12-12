@@ -354,6 +354,25 @@ for pole in POLA_ZGOD:
     if not (zgody.get(pole) or "").strip():
         blad(f"okienko zgód: puste pole {pole}")
 sprawdz_tekst("okienko zgód", zgody.get("tekst"))
+# Ogłoszenie na witrynie (11.12.2026): włączone musi mieć nagłówek, tekst i datę końca; przycisk prowadzi do strony.
+ogl = ust.get("ogloszenie") or {}
+sprawdz_tekst("ogłoszenie", ogl.get("tekst"))
+if ogl.get("przycisk"):
+    if not ogl.get("adres"):
+        blad("ogłoszenie: przycisk bez adresu")
+    else:
+        sprawdz_link("ogłoszenie", ogl["adres"])
+if ogl.get("wlaczone"):
+    od_, do_ = str(ogl.get("od") or ""), str(ogl.get("do") or "")
+    for pole in ("naglowek", "tekst"):
+        if not (ogl.get(pole) or "").strip():
+            blad(f"ogłoszenie: włączone, ale puste pole {pole}")
+    if not do_:
+        blad("ogłoszenie: włączone, ale bez ostatniego dnia (ogłoszenie zawsze ma datę końca)")
+    elif od_ and od_ > do_:
+        blad(f"ogłoszenie: pierwszy dzień {od_} jest po ostatnim {do_}")
+    elif do_ < __import__("datetime").date.today().isoformat():
+        uwaga(f"ogłoszenie: włączone, ale skończyło się {do_}; wyłącz je albo zmień daty")
 if not (ust["stopka"].get("ustawienia_cookie") or "").strip():
     blad("stopka: brak napisu przycisku „Ustawienia plików cookie” (bez niego nie da się cofnąć zgody)")
 # Adres strony kampanii: własny, niepowtarzalny, nie zajmuje adresu strony z menu ani strony budowanej przez szablon.

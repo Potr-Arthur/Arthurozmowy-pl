@@ -12826,6 +12826,218 @@ singletons:
   file: src/content/ustawienia/witryna.yml
   format: yml
   fields:
+  - label: Ogłoszenie na witrynie
+    name: ogloszenie
+    widget: object
+    collapsed: true
+    required: false
+    fields:
+    - label: Ogłoszenie włączone
+      name: wlaczone
+      widget: boolean
+      default: false
+      required: false
+      hint: Wyłączone = nic się nie pokazuje, nawet w wybranych dniach.
+    - label: Rodzaj (napis w belce)
+      name: rodzaj
+      widget: select
+      options:
+      - label: Ogłoszenie (oferta, pora roku)
+        value: OGŁOSZENIE
+      - label: Komunikat (informacja, np. godziny Biura Obsługi)
+        value: KOMUNIKAT
+      multiple: false
+      required: false
+      default: OGŁOSZENIE
+    - label: Pierwszy dzień
+      name: od
+      widget: datetime
+      required: false
+      format: YYYY-MM-DD
+      date_format: YYYY-MM-DD
+      time_format: false
+      hint: Puste = od razu po włączeniu.
+    - label: Ostatni dzień
+      name: do
+      widget: datetime
+      required: false
+      format: YYYY-MM-DD
+      date_format: YYYY-MM-DD
+      time_format: false
+      hint: 'Wymagany: ogłoszenie zawsze ma datę końca.'
+    - label: Nagłówek
+      name: naglowek
+      widget: string
+      required: false
+      hint: Jedno zdanie, Bona Nova.
+    - label: Tekst
+      name: tekst
+      widget: text
+      required: false
+      hint: 'Dwa, najwyżej trzy zdania. Znaczniki: {email}, {telefon}, {godziny}.'
+    - label: Dopisek pod perforacją
+      name: dopisek
+      widget: string
+      required: false
+      hint: Np. „do 6 stycznia 2027”.
+    - label: Napis na przycisku
+      name: przycisk
+      widget: string
+      required: false
+      hint: Puste = zamiast przycisku stoi „Zamknij”.
+    - label: Dokąd prowadzi przycisk
+      name: adres
+      widget: select
+      options:
+      - label: Arthurozmowy – rozmowy z Arthurem
+        value: /
+      - label: Arthurozmowy – rozmowy z Arthurem › Mama znów będzie miała coś ciekawego do przeżyw…
+        value: /#arthurozmowy-rozmowy-z-arthurem
+      - label: Arthurozmowy – rozmowy z Arthurem › Jak działa Arthur
+        value: /#jak-dziala-arthur
+      - label: Arthurozmowy – rozmowy z Arthurem › Sezony
+        value: /#sezony
+      - label: Arthurozmowy – rozmowy z Arthurem › Czemu służą arthurozmowy?
+        value: /#czemu-sluza-arthurozmowy
+      - label: Arthurozmowy – rozmowy z Arthurem › Spokój
+        value: /#spokoj
+      - label: Arthurozmowy – rozmowy z Arthurem › Porozmawiaj z Arthurem
+        value: /#porozmawiaj-z-arthurem
+      - label: Arthurozmowy – rozmowy z Arthurem › Czego nie obiecujemy
+        value: /#czego-nie-obiecujemy
+      - label: Arthurozmowy – rozmowy z Arthurem › Bezpieczeństwo
+        value: /#bezpieczenstwo
+      - label: Arthurozmowy – rozmowy z Arthurem › Jak korzystać
+        value: /#jak-korzystac
+      - label: Arthurozmowy – rozmowy z Arthurem › Cena
+        value: /#cena
+      - label: Arthurozmowy – rozmowy z Arthurem › Przedstaw Arthura mamie
+        value: /#przedstaw-arthura-mamie
+      - label: O nas
+        value: /o-nas
+      - label: O nas › Nasze credo
+        value: /o-nas#nasze-credo
+      - label: O nas › Nasza metoda
+        value: /o-nas#nasza-metoda
+      - label: O nas › Dane firmy
+        value: /o-nas#dane-firmy
+      - label: O nas › Najczęstsze pytania
+        value: /o-nas#najczestsze-pytania
+      - label: Jak działa Arthur
+        value: /jak-dziala-arthur
+      - label: Jak działa Arthur › Stały termin
+        value: /jak-dziala-arthur#staly-termin
+      - label: Jak działa Arthur › Zasady rozmowy
+        value: /jak-dziala-arthur#zasady-rozmowy
+      - label: Jak działa Arthur › Ciągłość rozmów
+        value: /jak-dziala-arthur#ciaglosc-rozmow
+      - label: Jak działa Arthur › Poufność
+        value: /jak-dziala-arthur#poufnosc
+      - label: Jak działa Arthur › Najczęstsze pytania
+        value: /jak-dziala-arthur#najczestsze-pytania
+      - label: Sezony
+        value: /sezony
+      - label: Sezony › Czym są sezony
+        value: /sezony#czym-sa-sezony
+      - label: Sezony › Tematy sezonów
+        value: /sezony#tematy-sezonow
+      - label: Sezony › Po sezonie
+        value: /sezony#po-sezonie
+      - label: Jak korzystać
+        value: /jak-korzystac
+      - label: Jak korzystać › Abonament
+        value: /jak-korzystac#abonament
+      - label: Jak korzystać › Cena
+        value: /jak-korzystac#cena
+      - label: Jak korzystać › Rezygnacja
+        value: /jak-korzystac#rezygnacja
+      - label: Jak korzystać › Najczęstsze pytania
+        value: /jak-korzystac#najczestsze-pytania
+      - label: Przedstaw Arthura mamie
+        value: /przedstaw-arthura-mamie
+      - label: Przedstaw Arthura mamie › Porozmawiaj z Arthurem
+        value: /przedstaw-arthura-mamie#porozmawiaj-z-arthurem
+      - label: Przedstaw Arthura mamie › Powiedz mamie, że to AI
+        value: /przedstaw-arthura-mamie#powiedz-ze-to-program
+      - label: Przedstaw Arthura mamie › Zaciekaw mamę
+        value: /przedstaw-arthura-mamie#zaciekaw-mame
+      - label: Przedstaw Arthura mamie › Powiedz o poufności
+        value: /przedstaw-arthura-mamie#powiedz-o-poufnosci
+      - label: Przedstaw Arthura mamie › Zostaw decyzję mamie
+        value: /przedstaw-arthura-mamie#zostaw-decyzje-mamie
+      - label: Przedstaw Arthura mamie › Uprzedź o oszustach
+        value: /przedstaw-arthura-mamie#uprzedz-o-oszustach
+      - label: Przedstaw Arthura mamie › Wysłuchaj wątpliwości
+        value: /przedstaw-arthura-mamie#wysluchaj-watpliwosci
+      - label: Przedstaw Arthura mamie › Najczęstsze pytania
+        value: /przedstaw-arthura-mamie#najczestsze-pytania
+      - label: Czego nie obiecujemy
+        value: /czego-nie-obiecujemy
+      - label: Czego nie obiecujemy › Pomoc w domu
+        value: /czego-nie-obiecujemy#pomoc-w-domu
+      - label: Czego nie obiecujemy › Nagłe zdarzenia
+        value: /czego-nie-obiecujemy#nagle-zdarzenia
+      - label: Czego nie obiecujemy › Zdrowie
+        value: /czego-nie-obiecujemy#zdrowie
+      - label: Czego nie obiecujemy › Pieniądze i majątek
+        value: /czego-nie-obiecujemy#pieniadze-i-majatek
+      - label: Czego nie obiecujemy › Pamięć
+        value: /czego-nie-obiecujemy#pamiec
+      - label: Czego nie obiecujemy › Twoja rola
+        value: /czego-nie-obiecujemy#twoja-rola
+      - label: Czego nie obiecujemy › A co obiecujemy?
+        value: /czego-nie-obiecujemy#co-obiecujemy
+      - label: Czego nie obiecujemy › Najczęstsze pytania
+        value: /czego-nie-obiecujemy#najczestsze-pytania
+      - label: Bezpieczeństwo
+        value: /bezpieczenstwo
+      - label: Bezpieczeństwo › Oszuści
+        value: /bezpieczenstwo#oszusci
+      - label: Bezpieczeństwo › Dane mamy
+        value: /bezpieczenstwo#dane-mamy
+      - label: Bezpieczeństwo › Jawność
+        value: /bezpieczenstwo#jawnosc
+      - label: Bezpieczeństwo › Najczęstsze pytania
+        value: /bezpieczenstwo#najczestsze-pytania
+      - label: Pytania
+        value: /pytania
+      - label: Pytania › Arthurozmowy
+        value: /pytania#arthurozmowy
+      - label: Pytania › Rozmowy z Arthurem
+        value: /pytania#rozmowy-z-arthurem
+      - label: Pytania › Mama i Ty
+        value: /pytania#mama-i-ty
+      - label: Pytania › Cena i rezygnacja
+        value: /pytania#cena-i-rezygnacja
+      - label: Pytania › Trudne pytania
+        value: /pytania#trudne-pytania
+      - label: Kontakt
+        value: /kontakt
+      - label: Kontakt › Napisz do nas
+        value: /kontakt#napisz-do-nas
+      - label: Kontakt › Porozmawiaj z Arthurem
+        value: /kontakt#porozmawiaj-z-arthurem
+      - label: Regulamin strony
+        value: /regulamin-strony
+      - label: Regulamin usługi
+        value: /regulamin-uslugi
+      - label: Polityka prywatności i RODO
+        value: /prywatnosc
+      - label: Pliki cookie
+        value: /pliki-cookie
+      multiple: false
+      required: false
+      hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
+    - label: Napis „Zamknij”
+      name: zamknij
+      widget: string
+      required: false
+    hint: 'Kartka w prawym dolnym rogu (na telefonie nad paskiem „Porozmawiaj z Arthurem”). Pokazuje się dopiero
+      po decyzji w okienku zgód i po pierwszym przewinięciu strony, w dniach od–do, raz na jedno ogłoszenie w danej
+      przeglądarce. Nie na stronach prawnych, stronie błędu ani stronach kampanii. Bez pośpiechu i presji: żadnych
+      „tylko dziś” ani liczników. Słowa zakazane: senior, aktywny senior, podopieczny, osoba w wieku senioralnym,
+      złota jesień, jesień życia, srebrna gospodarka, aktywizacja, monitoring, kontrola, nadzór, opiekun, kompleksowy,
+      dedykowany, innowacyjny, nowoczesny, rewolucyjny.'
   - label: Pakiety i ceny
     name: pakiety
     widget: object
