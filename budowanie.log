@@ -1,0 +1,75 @@
+Zapisano public/admin/config.yml
+
+BŁĘDY (0)
+
+UWAGI (2)
+  - Rozdział „Cena” jest na stronach: jak-korzystac, strona-glowna (dozwolone tylko dla tego samego tematu)
+  - Rozdział „Porozmawiaj z Arthurem” jest na stronach: kontakt, przedstaw-arthura-mamie, strona-glowna (dozwolone tylko dla tego samego tematu)
+
+ZAŚLEPKI (strona z zaślepką nie wychodzi) (2)
+  - o-nas · sekcje[0].zdjecie.alt: [zdjęcie przykładowe]
+  - o-nas · sekcje[0].bloki[0].tekst: [Dane przykładowe – ekspertka dołączy do projektu przed startem.]
+
+Strony: 11, strony kampanii: 0, pytania w bazie: 26.
+Podglądy: 11 · JSON-LD: 10 · llms-full.txt pomija strony z zaślepkami: o-nas
+npm warn deprecated tsconfck@3.1.6: unmaintained
+
+added 280 packages in 3s
+
+> arthurozmowy-pl@0.1.0 build
+> astro build
+
+[2m08:54:51[22m [34m[content][39m Syncing content
+[33m[1m08:54:51[22m [WARN] [glob-loader][39m No files found matching "*.yml" in directory "src/content/kampanie"
+[2m08:54:52[22m [34m[content][39m Synced content
+[2m08:54:52[22m [34m[types][39m Generated [2m760ms[22m
+[2m08:54:52[22m [34m[build][39m output: [34m"static"[39m
+[2m08:54:52[22m [34m[build][39m mode: [34m"static"[39m
+[2m08:54:52[22m [34m[build][39m directory: [34m/home/runner/work/Arthurozmowy-pl/Arthurozmowy-pl/dist/[39m
+[2m08:54:52[22m [34m[build][39m Collecting build info...
+[2m08:54:52[22m [34m[build][39m [32m✓ Completed in 768ms.[39m
+[2m08:54:52[22m [34m[build][39m Building static entrypoints...
+[2m08:54:53[22m [34m[assets][39m Copying fonts (6 files)...
+[2m08:54:53[22m [34m[vite][39m [32m✓ built in 1.38s[39m
+[2m08:54:53[22m [34m[build][39m [32m✓ Completed in 1.41s.[39m
+
+[42m[30m building client (vite) [39m[49m
+[2m08:54:53[22m [34m[vite][39m transforming...
+[2m08:54:53[22m [34m[assets][39m Copying fonts (6 files)...
+[2m08:54:53[22m [34m[vite][39m [32m✓[39m 4 modules transformed.
+[2m08:54:53[22m [34m[vite][39m rendering chunks...
+[2m08:54:53[22m [34m[vite][39m computing gzip size...
+[2m08:54:53[22m [34m[vite][39m [2mdist/[22m[2m_astro/[22m[36mzgody.w9w5l6hU.js                                            [39m[1m[2m0.25 kB[22m[1m[22m[2m │ gzip: 0.19 kB[22m
+[2m08:54:53[22m [34m[vite][39m [2mdist/[22m[2m_astro/[22m[36mOgloszenie.astro_astro_type_script_index_0_lang.lpGMSnGH.js  [39m[1m[2m1.18 kB[22m[1m[22m[2m │ gzip: 0.66 kB[22m
+[2m08:54:53[22m [34m[vite][39m [2mdist/[22m[2m_astro/[22m[36mZgody.astro_astro_type_script_index_0_lang.CblAFPkk.js       [39m[1m[2m1.99 kB[22m[1m[22m[2m │ gzip: 1.01 kB[22m
+[2m08:54:53[22m [34m[vite][39m [32m✓ built in 49ms[39m
+
+[42m[30m generating static routes [39m[49m
+[2m08:54:53[22m [32m▶[39m src/pages/404.astro
+[2m08:54:53[22m   [34m└─[39m [2m/404.html[22m [2m(+19ms)[22m 
+[2m08:54:53[22m [32m▶[39m src/pages/[...strona].astro
+The collection "kampanie" does not exist or is empty. Please check your content config file for errors.
+[2m08:54:53[22m   [34m├─[39m [2m/czego-nie-obiecujemy.html[22m [2m(+9ms)[22m 
+[2m08:54:53[22m   [34m├─[39m [2m/bezpieczenstwo.html[22m [2m(+7ms)[22m 
+[2m08:54:53[22m   [34m├─[39m [2m/jak-dziala-arthur.html[22m [2m(+7ms)[22m 
+[2m08:54:53[22m   [34m├─[39m [2m/kontakt.html[22m [2m(+5ms)[22m 
+[2m08:54:53[22m   [34m├─[39m [2m/jak-korzystac.html[22m [2m(+4ms)[22m 
+[2m08:54:53[22m   [34m├─[39m [2m/o-nas.html[22m [2m(+5ms)[22m 
+[2m08:54:53[22m   [34m├─[39m [2m/przedstaw-arthura-mamie.html[22m [2m(+4ms)[22m 
+[2m08:54:53[22m   [34m├─[39m [2m/pytania.html[22m [2m(+6ms)[22m 
+[2m08:54:53[22m   [34m├─[39m [2m/sezony.html[22m [2m(+5ms)[22m 
+[2m08:54:53[22m   [34m└─[39m [2m/index.html[22m [2m(+5ms)[22m 
+[2m08:54:53[22m [32m▶[39m src/pages/pliki-cookie.astro
+[2m08:54:53[22m   [34m└─[39m [2m/pliki-cookie.html[22m [2m(+4ms)[22m 
+[2m08:54:53[22m [32m▶[39m src/pages/prywatnosc.astro
+[2m08:54:53[22m   [34m└─[39m [2m/prywatnosc.html[22m [2m(+3ms)[22m 
+[2m08:54:53[22m [32m▶[39m src/pages/regulamin-strony.astro
+[2m08:54:53[22m   [34m└─[39m [2m/regulamin-strony.html[22m [2m(+3ms)[22m 
+[2m08:54:53[22m [32m▶[39m src/pages/regulamin-uslugi.astro
+[2m08:54:53[22m   [34m└─[39m [2m/regulamin-uslugi.html[22m [2m(+4ms)[22m 
+[2m08:54:53[22m [35mλ[39m src/pages/robots.txt.ts
+[2m08:54:53[22m   [34m└─[39m [2m/robots.txt[22m [2m(+1ms)[22m 
+[2m08:54:53[22m [32m✓ Completed in 105ms.
+[39m
+[2m08:54:53[22m [34m[build][39m 15 page(s) built in [1m2.34s[22m
+[2m08:54:53[22m [34m[build][39m [1mComplete![22m
