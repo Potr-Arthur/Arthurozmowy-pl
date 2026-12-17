@@ -51,10 +51,12 @@ export const NIEISTNIEJACE = ['/umow'];
 export function zewnetrzny(adres: string): boolean {
   return /^https?:\/\//.test(adres);
 }
-/** Czy adres prowadzi do istniejącej strony witryny (linki zewnętrzne, np. panel klienta, jeszcze nie działają). */
+/** Adresy zewnętrzne, które już działają: Panel klienta i zamówienie (wersja robocza za hasłem, od 17.12.2026). */
+const ZEWNETRZNE_CZYNNE = /^https:\/\/app\.arthurozmowy\.pl(\/|$)/;
+/** Czy adres prowadzi do istniejącej strony witryny albo do Panelu klienta. Inne linki zewnętrzne są nieaktywne. */
 export function dziala(adres?: string): boolean {
   if (!adres) return false;
-  if (zewnetrzny(adres)) return false;
+  if (zewnetrzny(adres)) return ZEWNETRZNE_CZYNNE.test(adres);
   return !NIEISTNIEJACE.includes(adres.split('#')[0]);
 }
 /** Ścieżka bez kotwicy, '/' dla strony głównej. */

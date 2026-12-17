@@ -145,7 +145,7 @@ Stan na 3.12.2026: zero błędów, 2 zaślepki (dane ekspertki na stronie O nas)
 
 ## Stan prac przed startem
 
-- Zamówienie („Umów mamie próbne arthurozmowy”, „Zamów online”) prowadzi do ekranów `/umow` i `/abonament` z odbiornikiem danych w UE (`claude/Panel_klienta_Model_A_zakres.md`). Do ich zbudowania przyciski są nieaktywne.
+- Zamówienie („Umów mamie próbne arthurozmowy”, „Zamów online”) prowadzi do kreatora w Panelu klienta (`https://app.arthurozmowy.pl/umowa/`), a „Panel klienta” do logowania. Panel stoi na OVH w UE, w repozytorium `Potr-Arthur/arthurozmowy-panel`, i do startu jest za hasłem wersji roboczej. Inne linki zewnętrzne zostają nieaktywne (`dziala()` w `src/lib/tekst.ts`).
 - Google Tag Manager ustawiamy w trybie podstawowym Consent Mode: tagi GA4, Google Ads i Meta uruchamiają się dopiero po zgodzie, tak jak opisuje strona Pliki cookie, pkt 4.
 - Okienka „Porozmawiaj z Arthurem” i „Napisz do nas” włączamy po ocenie skutków dla ochrony danych (DPIA), bramce przed pierwszą rozmową z mamą.
 - Rozstrzygnięte w Regulaminie usługi z 22.11.2026: płatność kartą przez Stripe, „Pożegnanie” rozliczane stawką dzienną (§ 30), zgoda mamy w pierwszej rozmowie (§ 9), numer Arthura od polskiego operatora VoIP, poufność rozmów (§ 14) i dwa alerty (§ 15). Kanałem rozmów jest telefon (decyzja z 17.11.2026).
