@@ -66,7 +66,7 @@ wezwania:
     # Jedna nazwa zakupu na całej witrynie (w tekstach z 11.11 były dwie: „Umów mamie próbne arthurozmowy”
     # i „Zamów dla mamy próbną arthurozmowę”). Prowadzi do zamówienia w panelu klienta.
     przycisk: Umów mamie próbne arthurozmowy
-    adres: /umow               # zamówienie jeszcze nie istnieje: przycisk nieaktywny
+    adres: https://app.arthurozmowy.pl/umowa/   # kreator w Panelu klienta (wersja robocza za hasłem)
     # Druga linia zatwierdzonego wezwania (Księga, rozdz. 18). Pokazujemy ją tylko w sekcji ceny (objasnienie: true).
     dopisek: Zobacz, ile będzie miała Ci po nich do opowiedzenia.
   napisz:
@@ -151,7 +151,7 @@ firma:
   email: kontakt@arthurozmowy.pl
   telefon: +48 519 199 606
   telefon_godziny: od poniedziałku do piątku w godzinach od 9:00 do 16:00
-  panel_klienta: https://app.arthurozmowy.pl   # do potwierdzenia
+  panel_klienta: https://app.arthurozmowy.pl/logowanie.html   # wersja robocza za hasłem
 
 autor:
   imie_nazwisko: Piotr Jaworski
