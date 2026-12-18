@@ -54,7 +54,7 @@
 | 0 | Wejście | — | tak | tak | — |
 | 1 | Abonament | #abonament | — | tak | Tekst akapitu, Voice aside, Link wewnętrzny |
 | 2 | Cena | #cena | — | tak | Karty ceny, Tekst akapitu, Voice aside |
-| 3 | Rezygnacja | #rezygnacja | tak | tak | Tekst akapitu, Voice aside, Przycisk CTA (Porozmawiaj z Arthurem) |
+| 3 | Wypowiedzenie | #rezygnacja | tak | tak | Tekst akapitu, Voice aside, Przycisk CTA (Porozmawiaj z Arthurem) |
 | 4 | (poza spisem) | #najczestsze-pytania | — | — | Najczęstsze pytania (akordeon) |
 
 ## Przedstaw Arthura mamie · `/przedstaw-arthura-mamie` · `src/content/strony/przedstaw-arthura-mamie.yml`
@@ -160,6 +160,7 @@
 | `kiedy-place` | Kiedy płacę za arthurozmowy? | Cena i rezygnacja | — |
 | `jak-dlugo-abonament` | Jak długo trwa abonament? | Cena i rezygnacja | — |
 | `jak-zrezygnowac` | Jak zrezygnować z arthurozmów? | Cena i rezygnacja | Jak działa Arthur |
+| `mama-nie-moze-rozmawiac` | Co, jeśli mama nie będzie już mogła rozmawiać? | Cena i rezygnacja | — |
 | `rozmowa-z-programem` | Czy to w porządku, że mama będzie rozmawiać z programem, a nie z człowiekiem? | Trudne pytania | Przedstaw Arthura mamie, Czego nie obiecujemy |
 | `czy-nie-wyreczam-sie` | Czy aby nie wyręczam się Arthurem w rozmowach z mamą? | Trudne pytania | Przedstaw Arthura mamie, Czego nie obiecujemy |
 | `arthur-czy-oszust` | Skąd mama będzie wiedziała, że dzwoni Arthur, a nie oszust? | Trudne pytania | Bezpieczeństwo |

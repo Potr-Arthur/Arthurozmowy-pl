@@ -1,5 +1,5 @@
 # arthurozmowy.pl · Kontakt
-# Sveltia CMS: Strony → Kontakt. Stan treści: 11.11.2026 (makieta V2).
+# Sveltia CMS: Strony → Kontakt. Stan treści: 18.12.2026 (oferta z 17.12.2026: odpowiada asystent AI arthurozmów).
 # Strona należy do strefy pieniężnej, więc nie ma na niej słów zakazanych nawet w cytacie.
 # E-mail, telefon i godziny pochodzą z ustawień wspólnych (znaczniki {email}, {telefon}, {godziny}).
 
@@ -11,18 +11,18 @@ seo:
   adres: /kontakt
   tytul: Kontakt – napisz do nas albo porozmawiaj z Arthurem
   opis: |-
-    Napisz do nas albo zadzwoń, jeśli masz pytanie o arthurozmowy. Biuro Obsługi odbiera telefon od poniedziałku do piątku w godzinach od 9:00 do 16:00.
+    Napisz do nas albo zadzwoń, jeśli masz pytanie o arthurozmowy. Na e-maile i telefony odpowiada całą dobę asystent AI arthurozmów – program, ale nie Arthur.
   obraz_og:
     plik: /images/og/arthurozmowy-og-mama-portret-usmiech.jpg
     alt: Mama o siwych włosach, w błękitnej jedwabnej bluzce, lekko się uśmiecha, patrząc prosto w obiektyw
   schemat: [ContactPage, Organization, BreadcrumbList]
   indeksuj: true
   autor: Piotr Jaworski
-  zaktualizowano: 2026-12-02
+  zaktualizowano: 2026-12-18
 
 geo:
   streszczenie: |-
-    Kontakt z firmą arthurozmowy Piotr Jaworski (Kaliska 155G, 07-130 Łochów, NIP 113 135 29 41): formularz „Napisz do nas”, e-mail kontakt@arthurozmowy.pl i telefon Biura Obsługi +48 519 199 606, czynny od poniedziałku do piątku w godzinach od 9:00 do 16:00. Arthura można poznać w próbnej rozmowie, o którą prosi się przez formularz na stronie, a sprawy abonamentu i płatności załatwia się w panelu klienta.
+    Kontakt z firmą arthurozmowy Piotr Jaworski (Kaliska 155G, 07-130 Łochów, NIP 113 135 29 41): formularz „Napisz do nas”, e-mail kontakt@arthurozmowy.pl i telefon +48 519 199 606, na które całą dobę odpowiada asystent AI arthurozmów. Arthura można poznać w rozmowie, o którą prosi się przez formularz na stronie, a sprawy abonamentu i płatności załatwia się w panelu klienta.
 
 # Pierwszy rozdział strony to wejście: w spisie „Na tej stronie” nazywa się „Napisz do nas”.
 wejscie:
@@ -45,7 +45,7 @@ wejscie:
       objasnienie: false
     - typ: tekst
       tekst: |-
-        Sprawy abonamentu i płatności załatwisz w panelu klienta. Zobaczysz w nim faktury, zmienisz kartę, pakiet na kolejny miesiąc, termin rozmów i numer telefonu mamy, zawiesisz rozmowy, a także zrezygnujesz, z 14-dniowym okresem wypowiedzenia. Jeśli coś nie działa albo masz szczególne pytanie o płatność, napisz do nas.
+        Sprawy abonamentu i płatności załatwisz w Panelu klienta: faktury, karta, pakiet, terminy rozmów, numer telefonu mamy, zawieszenie i wypowiedzenie umowy. Jeśli coś nie działa, napisz albo zadzwoń – asystent AI arthurozmów załatwi to z Tobą.
     - typ: wezwanie
       rodzaj: zakupowe
       objasnienie: false
@@ -64,12 +64,12 @@ sekcje:
     bloki:
       - typ: tekst
         tekst: |-
-          Porozmawiaj z Arthurem chwilę o swoich sprawach, tak jak rozmawiać będzie z nim mama, i oceń, jak mówi i jak słucha. Arthur tylko rozmawia, więc sprawy abonamentu i płatności załatwiasz z nami, a nie z nim.
+          Porozmawiaj z Arthurem chwilę o swoich sprawach, tak jak rozmawiać będzie z nim mama, i oceń, jak mówi i jak słucha. Arthur tylko rozmawia, więc sprawy abonamentu i płatności załatwiasz w Panelu klienta albo z asystentem AI arthurozmów, a nie z Arthurem.
       - typ: wezwanie
         rodzaj: glowne
         objasnienie: false
       - typ: glos
         tekst: |-
-          Pytania możesz też kierować mailem albo po prostu zadzwonić do Biura Obsługi.
+          Pytania możesz też wysłać e-mailem albo zadzwonić – odbierze asystent AI arthurozmów.
 
           E-mail: {email} | Telefon: {telefon}, {godziny}

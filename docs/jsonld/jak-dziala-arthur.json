@@ -14,7 +14,7 @@
       "about": {
         "@id": "https://arthurozmowy.pl/#usluga"
       },
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-18",
       "author": {
         "@id": "https://arthurozmowy.pl/o-nas#piotr-jaworski"
       },
@@ -34,14 +34,18 @@
       "offers": [
         {
           "@type": "Offer",
-          "name": "Pakiet ekonomiczny: 279 zł miesięcznie, 4–5 rozmów w miesiącu (w każdym tygodniu 1 rozmowa pełna)",
+          "name": "Pakiet ekonomiczny: 279 zł za 4 tygodnie, z VAT – 4 rozmowy (w każdym tygodniu 1 rozmowa pełna)",
           "price": "279",
           "priceCurrency": "PLN",
           "priceSpecification": {
             "@type": "UnitPriceSpecification",
             "price": 279,
             "priceCurrency": "PLN",
-            "unitCode": "MON",
+            "referenceQuantity": {
+              "@type": "QuantitativeValue",
+              "value": 4,
+              "unitCode": "WEE"
+            },
             "valueAddedTaxIncluded": true
           },
           "url": "https://arthurozmowy.pl/jak-korzystac#cena",
@@ -51,14 +55,18 @@
         },
         {
           "@type": "Offer",
-          "name": "Pakiet optymalny: 299 zł miesięcznie, 8–10 rozmów w miesiącu (w każdym tygodniu 1 rozmowa pełna i 1 rozmowa podtrzymująca)",
+          "name": "Pakiet optymalny: 299 zł za 4 tygodnie, z VAT – 8 rozmów (w każdym tygodniu 1 rozmowa pełna i 1 rozmowa podtrzymująca)",
           "price": "299",
           "priceCurrency": "PLN",
           "priceSpecification": {
             "@type": "UnitPriceSpecification",
             "price": 299,
             "priceCurrency": "PLN",
-            "unitCode": "MON",
+            "referenceQuantity": {
+              "@type": "QuantitativeValue",
+              "value": 4,
+              "unitCode": "WEE"
+            },
             "valueAddedTaxIncluded": true
           },
           "url": "https://arthurozmowy.pl/jak-korzystac#cena",
@@ -68,14 +76,18 @@
         },
         {
           "@type": "Offer",
-          "name": "Pakiet rozszerzony: 349 zł miesięcznie, 12–15 rozmów w miesiącu (w każdym tygodniu 1 rozmowa pełna i 2 podtrzymujące)",
+          "name": "Pakiet rozszerzony: 349 zł za 4 tygodnie, z VAT – 12 rozmów (w każdym tygodniu 1 rozmowa pełna i 2 podtrzymujące)",
           "price": "349",
           "priceCurrency": "PLN",
           "priceSpecification": {
             "@type": "UnitPriceSpecification",
             "price": 349,
             "priceCurrency": "PLN",
-            "unitCode": "MON",
+            "referenceQuantity": {
+              "@type": "QuantitativeValue",
+              "value": 4,
+              "unitCode": "WEE"
+            },
             "valueAddedTaxIncluded": true
           },
           "url": "https://arthurozmowy.pl/jak-korzystac#cena",

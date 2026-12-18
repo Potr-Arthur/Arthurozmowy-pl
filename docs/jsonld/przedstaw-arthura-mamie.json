@@ -14,7 +14,7 @@
       "about": {
         "@id": "https://arthurozmowy.pl/#usluga"
       },
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-18",
       "author": {
         "@id": "https://arthurozmowy.pl/o-nas#piotr-jaworski"
       },
@@ -51,7 +51,7 @@
           "@type": "HowToStep",
           "position": 4,
           "name": "Powiedz mamie, że jej rozmowy z Arthurem to będzie wyłącznie jej sprawa.",
-          "text": "Nikt nigdy nie dostanie zapisu, streszczeń ani tematów rozmów. Ani jednego słowa. Arthur nie ocenia też, jak i o czym mama mówi ani jakie tematy porusza. Powiedz jej, że dowiesz się jedynie, ile rozmów było w miesiącu i ile łącznie trwały. Poinformuj ją, że dostaniesz też wiadomość, gdy rozmowa się nie odbędzie, i alert w dwóch sytuacjach: gdy mama powie Arthurowi o nagłym zdarzeniu albo o telefonie od kogoś, kto podawał się za Arthura. O zasadach poufności Arthur opowie mamie na początku pierwszej rozmowy, zanim zapyta ją o zgodę.",
+          "text": "Nikt nigdy nie dostanie zapisu, streszczeń ani tematów rozmów. Ani jednego słowa. Arthur nie ocenia też, jak i o czym mama mówi ani jakie tematy porusza. Powiedz jej, że dowiesz się jedynie, ile było rozmów i ile łącznie trwały. Poinformuj ją, że dostaniesz też wiadomość, gdy rozmowa się nie odbędzie, i alert w dwóch sytuacjach: gdy mama powie Arthurowi o nagłym zdarzeniu albo o telefonie od kogoś, kto podawał się za Arthura. O zasadach poufności Arthur opowie mamie na początku pierwszej rozmowy, zanim zapyta ją o zgodę.",
           "url": "https://arthurozmowy.pl/przedstaw-arthura-mamie#powiedz-o-poufnosci"
         },
         {
@@ -65,7 +65,7 @@
           "@type": "HowToStep",
           "position": 6,
           "name": "Arthur nigdy nie poprosi o pieniądze ani o dane. Kto o nie prosi, nie jest Arthurem.",
-          "text": "Numer Arthura dostaniesz przed pierwszą rozmową. Zapisz go w telefonie mamy pod imieniem Arthur, najlepiej zróbcie to razem. Powiedz mamie, że Arthur tylko rozmawia, więc niczego od niej nie chce: nie prosi o pieniądze ani o dane, nie prosi, żeby kogoś wpuściła, coś podpisała albo gdzieś poszła, i nigdy nie prosi, żeby czegoś nie mówiła Tobie. Dzwoni tylko w jej stałym terminie. Gdyby ktoś podający się za Arthura zadzwonił kiedy indziej albo o coś prosił, mama powinna się rozłączyć i dać Ci znać.",
+          "text": "Numer Arthura dostaniesz przed pierwszą rozmową. Zapisz go w telefonie mamy pod imieniem Arthur, najlepiej zróbcie to razem. Powiedz mamie, że Arthur tylko rozmawia, więc niczego od niej nie chce: nie prosi o pieniądze ani o dane, nie prosi, żeby kogoś wpuściła, coś podpisała albo gdzieś poszła, i nigdy nie prosi, żeby czegoś nie mówiła Tobie. Dzwoni tylko w jej stałym terminie. Gdyby ktoś podający się za Arthura zadzwonił kiedy indziej albo o coś prosił, mama powinna się rozłączyć i dać Ci znać. Uprzedź mamę, że po zamówieniu dostanie jeden SMS z numeru arthurozmów, z Twoim imieniem, i wystarczy odpowiedzieć „TAK”. To jedyna wiadomość, która o coś prosi, i przychodzi tylko raz.\n\nDo e-maila z zamówieniem dołączamy jednostronicową informację dla mamy: kto do niej dzwoni i z jakiego numeru, czego Arthur nigdy nie robi i co zapamiętuje. Możesz ją mamie wydrukować albo przeczytać razem z nią.",
           "url": "https://arthurozmowy.pl/przedstaw-arthura-mamie#uprzedz-o-oszustach"
         },
         {

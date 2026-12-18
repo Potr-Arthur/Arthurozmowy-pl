@@ -1,5 +1,5 @@
 # arthurozmowy.pl · Jak działa Arthur
-# Sveltia CMS: Strony → Jak działa Arthur. Stan treści: 7.12.2026 (redakcja Piotra, oferta z 4.12.2026).
+# Sveltia CMS: Strony → Jak działa Arthur. Stan treści: 18.12.2026 (redakcja Piotra, oferta z 17.12.2026).
 # Dawniej „Jak to działa” (/jak-to-dziala): stary adres przekierowuje tutaj.
 # Układ podstrony: wejście (zdjęcie 1:1 obok H1) i rozdziały z blokami w kolejności wyświetlania.
 
@@ -18,11 +18,11 @@ seo:
   schemat: [WebPage, Service, BreadcrumbList]
   indeksuj: true
   autor: Piotr Jaworski
-  zaktualizowano: 2026-12-08
+  zaktualizowano: 2026-12-18
 
 geo:
   streszczenie: |-
-    Arthur dzwoni na zwykły telefon mamy, stacjonarny albo komórkowy, co tydzień, w stałym dniu i o stałej godzinie, które córka ustala razem z mamą. Rozmowa pełna trwa około 30 minut, a rozmowa podtrzymująca około 10 minut. Arthur rozmawia według eksperckiej metody i pięciu zasad: rozmowa jest dialogiem, w którym tematy potwierdza albo podsuwa mama, Arthur jej nie poprawia i nie testuje, zwraca się do niej jak do dorosłej osoby, powtórzoną historię traktuje jako ważną i nie przerywa ciszy. To, o czym mama rozmawia z Arthurem, zostaje między nimi: córka nie dostaje zapisu, streszczeń ani tematów rozmów, a Arthur nie ocenia, jak mama mówi ani jak się czuje. Córka widzi w panelu liczbę i łączny czas rozmów w miesiącu, nigdy czas pojedynczej rozmowy. Dostaje informację, gdy rozmowa się nie odbyła, i alert w dwóch sytuacjach: gdy mama powie Arthurowi o nagłym zdarzeniu i gdy opowie o telefonie od kogoś, kto podawał się za Arthura.
+    Arthur dzwoni na telefon komórkowy mamy co tydzień, w stałym dniu i o stałej godzinie, które córka ustala razem z mamą. Rozmowa pełna trwa około 30 minut, a rozmowa podtrzymująca około 10 minut. Arthur rozmawia według eksperckiej metody i pięciu zasad: rozmowa jest dialogiem, w którym tematy potwierdza albo podsuwa mama, Arthur jej nie poprawia i nie testuje, zwraca się do niej jak do dorosłej osoby, powtórzoną historię traktuje jako ważną i nie przerywa ciszy. To, o czym mama rozmawia z Arthurem, zostaje między nimi: córka nie dostaje zapisu, streszczeń ani tematów rozmów, a Arthur nie ocenia, jak mama mówi ani jak się czuje. Córka widzi w panelu liczbę i łączny czas rozmów w każdych 4 tygodniach, nigdy czas pojedynczej rozmowy. Dostaje informację, gdy rozmowa się nie odbyła, i alert w dwóch sytuacjach: gdy mama powie Arthurowi o nagłym zdarzeniu i gdy opowie o telefonie od kogoś, kto podawał się za Arthura.
 
 wejscie:
   h1: |-
@@ -51,7 +51,7 @@ sekcje:
     h2: |-
       Dzień i godzinę wybieracie razem z mamą, a Arthur dzwoni zawsze o tej porze.
     lid: |-
-      Arthur dzwoni na zwykły telefon mamy, stacjonarny albo komórkowy. Niczego na nim nie instalujecie, a mama w nic nie musi klikać. Po prostu odbiera połączenie.
+      Arthur dzwoni na zwykły telefon komórkowy mamy. Niczego na nim nie instalujecie, a mama w nic nie klika. Raz, po zamówieniu, odpowie tylko „TAK” na SMS, a potem po prostu odbiera połączenie.
     bloki:
       - typ: tekst
         tekst: |-
@@ -132,7 +132,7 @@ sekcje:
     bloki:
       - typ: tekst
         tekst: |-
-          Arthur nie ocenia, co i jak mama mówi ani jak się czuje. W panelu widzisz, ile rozmów było w miesiącu i ile łącznie trwały. Nie widzisz, o czym mama rozmawiała z Arthurem ani jak długo trwała pojedyncza rozmowa. Jeśli rozmowa się nie odbędzie, powiadomimy Cię o tym.
+          Arthur nie ocenia, co i jak mama mówi ani jak się czuje. W panelu widzisz, ile rozmów było w ostatnich 4 tygodniach i ile łącznie trwały. Nie widzisz, o czym mama rozmawiała z Arthurem ani jak długo trwała pojedyncza rozmowa. Jeśli rozmowa się nie odbędzie, powiadomimy Cię o tym.
 
           Arthur da Ci znać jeszcze w dwóch sytuacjach: gdy mama powie mu o nagłym, niekorzystnym zdarzeniu albo o telefonie od kogoś, kto podawał się za Arthura. Dostaniesz wtedy krótką wiadomość, bez cytowania mamy. O powyższych kwestiach mama usłyszy od Arthura, zanim wyrazi zgodę na arthurozmowy.
       - typ: glos

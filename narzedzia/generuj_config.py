@@ -408,8 +408,9 @@ POLA_BAZY = [lst("pytania", "Pytania i odpowiedzi", summary="{{fields.pytanie}}"
 
 def okno_pola(kontakt=False):
     if kontakt:
+        # Bez pola telefonu: na wiadomości odpowiada e-mailem asystent AI arthurozmów (oferta z 17.12.2026).
         pola = [s("tytul", "Tytuł"), t("wstep", "Wstęp"), s("pole_imie", "Pole: imię"), s("pole_email", "Pole: e-mail"),
-                s("pole_telefon", "Pole: telefon"), s("pole_wiadomosc", "Pole: wiadomość"), s("przycisk", "Przycisk")]
+                s("pole_wiadomosc", "Pole: wiadomość"), s("przycisk", "Przycisk")]
     else:
         pola = [s("tytul", "Tytuł"), t("wstep", "Wstęp"),
                 s("pole_imie", "Pole: imię", hint="Arthur zwraca się do tej osoby po imieniu."),
@@ -449,7 +450,7 @@ POLA_WSPOLNE = [
         "żadnych „tylko dziś” ani liczników. " + ZAKAZANE), fields=[
         b("wlaczone", "Ogłoszenie włączone", hint="Wyłączone = nic się nie pokazuje, nawet w wybranych dniach."),
         sel("rodzaj", "Rodzaj (napis w belce)", [{"label": "Ogłoszenie (oferta, pora roku)", "value": "OGŁOSZENIE"},
-                                                {"label": "Komunikat (informacja, np. godziny Biura Obsługi)", "value": "KOMUNIKAT"}],
+                                                {"label": "Komunikat (informacja, np. przerwa świąteczna)", "value": "KOMUNIKAT"}],
             default="OGŁOSZENIE"),
         data_dnia("od", "Pierwszy dzień", hint="Puste = od razu po włączeniu."),
         data_dnia("do", "Ostatni dzień", hint="Wymagany: ogłoszenie zawsze ma datę końca."),
@@ -466,9 +467,9 @@ POLA_WSPOLNE = [
         lst("lista", "Pakiety", summary="{{fields.cena}} zł · {{fields.rytm}}", label_singular="Pakiet",
             min=3, max=3, allow_add=False, allow_remove=False, fields=[
             s("nazwa", "Nazwa pakietu", hint="Małą literą, np. „pakiet optymalny”."),
-            {"label": "Cena (zł z VAT, miesięcznie)", "name": "cena", "widget": "number", "value_type": "int", "required": True},
-            s("opis", "Rozmowy w miesiącu (główna informacja, nad ceną)",
-              hint="Z odmianą, np. „8–10 rozmów w miesiącu”."),
+            {"label": "Cena (zł z VAT, za 4 tygodnie)", "name": "cena", "widget": "number", "value_type": "int", "required": True},
+            s("opis", "Rozmowy w 4 tygodniach (główna informacja, nad ceną)",
+              hint="Z odmianą, np. „8 rozmów”."),
             s("rytm", "Rytm tygodnia (pod ceną)",
               hint="Np. „W każdym tygodniu 1 rozmowa pełna i 1 rozmowa podtrzymująca”. Liczby muszą się zgadzać z polami niżej."),
             {"label": "Rozmowy pełne w tygodniu", "name": "rozmowy_pelne", "widget": "number", "value_type": "int"},
@@ -515,7 +516,7 @@ POLA_WSPOLNE = [
         s("nazwa", "Nazwa"), s("ulica", "Ulica i numer"), s("kod_pocztowy", "Kod pocztowy"),
         s("miejscowosc", "Miejscowość"), s("kraj", "Kraj (kod)"), s("nip", "NIP"),
         s("email", "E-mail"), s("telefon", "Telefon"),
-        s("telefon_godziny", "Godziny odbierania telefonu"),
+        s("telefon_godziny", "Kiedy i kto odbiera telefon (znacznik {godziny})"),
         s("panel_klienta", "Adres panelu klienta"),
     ]),
     obj("stopka", "Stopka", fields=[

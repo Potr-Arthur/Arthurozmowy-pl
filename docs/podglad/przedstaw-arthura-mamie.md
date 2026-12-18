@@ -1,6 +1,6 @@
 # Przedstaw Arthura mamie · /przedstaw-arthura-mamie
 
-*Plik: `src/content/strony/przedstaw-arthura-mamie.yml` · szablon: podstrona · aktualizacja: 2026-12-08 · autor: Piotr Jaworski*
+*Plik: `src/content/strony/przedstaw-arthura-mamie.yml` · szablon: podstrona · aktualizacja: 2026-12-18 · autor: Piotr Jaworski*
 
 ## Metryczka warstwy wyszukiwarki
 
@@ -9,7 +9,7 @@
 - **Obraz do udostępniania:** `/images/og/arthurozmowy-og-mama-portret-usmiech.jpg` · alt: Mama o siwych włosach, w błękitnej jedwabnej bluzce, lekko się uśmiecha, patrząc prosto w obiektyw  `seo.obraz_og`
 - **Dane dla wyszukiwarek:** HowTo, BreadcrumbList  `seo.schemat`
 - **W wyszukiwarkach:** tak  `seo.indeksuj`
-- **Streszczenie dla AI:** Siedem kroków, jak przedstawić mamie Arthura i arthurozmowy: najpierw samej porozmawiać z Arthurem, powiedzieć mamie wprost, że Arthur jest programem opartym na sztucznej inteligencji, zaciekawić ją rozmowami o jej sprawach i poprosić o opinię, powiedzieć, że rozmowy zostają między mamą a Arthurem, a córka dowie się tylko, ile rozmów było w miesiącu i ile łącznie trwały, zostawić mamie decyzję i zaproponować dwie bezpłatne rozmowy próbne, uprzedzić, że Arthur nigdy o nic nie prosi, oraz wysłuchać jej wątpliwości. Dzień i godzinę rozmów córka ustala razem z mamą. Bez zgody mamy rozmowy z Arthurem się nie zaczną.  `geo.streszczenie`
+- **Streszczenie dla AI:** Siedem kroków, jak przedstawić mamie Arthura i arthurozmowy: najpierw samej porozmawiać z Arthurem, powiedzieć mamie wprost, że Arthur jest programem opartym na sztucznej inteligencji, zaciekawić ją rozmowami o jej sprawach i poprosić o opinię, powiedzieć, że rozmowy zostają między mamą a Arthurem, a córka dowie się tylko, ile było rozmów i ile łącznie trwały, zostawić mamie decyzję i zaproponować dwie bezpłatne rozmowy próbne, uprzedzić, że Arthur nigdy o nic nie prosi, a jedyny SMS z prośbą o odpowiedź „TAK” przychodzi raz, po zamówieniu, oraz wysłuchać jej wątpliwości. Dzień i godzinę rozmów córka ustala razem z mamą. Bez zgody mamy rozmowy z Arthurem się nie zaczną.  `geo.streszczenie`
 
 ## Wejście
 
@@ -99,13 +99,13 @@ Nikt nigdy nie dostanie zapisu, streszczeń ani tematów rozmów. Ani jednego s�
 
 **Tekst akapitu** `sekcje[3].bloki[0]`
 
-Powiedz jej, że dowiesz się jedynie, ile rozmów było w miesiącu i ile łącznie trwały. Poinformuj ją, że dostaniesz też wiadomość, gdy rozmowa się nie odbędzie, i alert w dwóch sytuacjach: gdy mama powie Arthurowi o nagłym zdarzeniu albo o telefonie od kogoś, kto podawał się za Arthura. O zasadach poufności Arthur opowie mamie na początku pierwszej rozmowy, zanim zapyta ją o zgodę.
+Powiedz jej, że dowiesz się jedynie, ile było rozmów i ile łącznie trwały. Poinformuj ją, że dostaniesz też wiadomość, gdy rozmowa się nie odbędzie, i alert w dwóch sytuacjach: gdy mama powie Arthurowi o nagłym zdarzeniu albo o telefonie od kogoś, kto podawał się za Arthura. O zasadach poufności Arthur opowie mamie na początku pierwszej rozmowy, zanim zapyta ją o zgodę.
 
 **Karta cytatu** `sekcje[3].bloki[1]`
 
 *Przykład*
 
-> „Nie będę wiedzieć, o czym rozmawiacie. Zobaczę tylko, ile razy w miesiącu rozmawialiście i ile to w sumie trwało. Arthur da mi znać tylko wtedy, gdybyś powiedziała mu o czymś nagłym albo o kimś, kto się pod niego podszywa.”  
+> „Nie będę wiedzieć, o czym rozmawiacie. Zobaczę tylko, ile razy rozmawialiście i ile to w sumie trwało. Arthur da mi znać tylko wtedy, gdybyś powiedziała mu o czymś nagłym albo o kimś, kto się pod niego podszywa.”  
 
 **Voice aside** `sekcje[3].bloki[2]`
 
@@ -143,7 +143,9 @@ Numer Arthura dostaniesz przed pierwszą rozmową. Zapisz go w telefonie mamy po
 
 **Tekst akapitu** `sekcje[5].bloki[0]`
 
-Powiedz mamie, że Arthur tylko rozmawia, więc niczego od niej nie chce: nie prosi o pieniądze ani o dane, nie prosi, żeby kogoś wpuściła, coś podpisała albo gdzieś poszła, i nigdy nie prosi, żeby czegoś nie mówiła Tobie. Dzwoni tylko w jej stałym terminie. Gdyby ktoś podający się za Arthura zadzwonił kiedy indziej albo o coś prosił, mama powinna się rozłączyć i dać Ci znać.
+Powiedz mamie, że Arthur tylko rozmawia, więc niczego od niej nie chce: nie prosi o pieniądze ani o dane, nie prosi, żeby kogoś wpuściła, coś podpisała albo gdzieś poszła, i nigdy nie prosi, żeby czegoś nie mówiła Tobie. Dzwoni tylko w jej stałym terminie. Gdyby ktoś podający się za Arthura zadzwonił kiedy indziej albo o coś prosił, mama powinna się rozłączyć i dać Ci znać. Uprzedź mamę, że po zamówieniu dostanie jeden SMS z numeru arthurozmów, z Twoim imieniem, i wystarczy odpowiedzieć „TAK”. To jedyna wiadomość, która o coś prosi, i przychodzi tylko raz.
+
+Do e-maila z zamówieniem dołączamy jednostronicową informację dla mamy: kto do niej dzwoni i z jakiego numeru, czego Arthur nigdy nie robi i co zapamiętuje. Możesz ją mamie wydrukować albo przeczytać razem z nią.
 
 **Karta cytatu** `sekcje[5].bloki[1]`
 
