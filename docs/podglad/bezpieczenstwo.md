@@ -1,6 +1,6 @@
 # Bezpieczeństwo · /bezpieczenstwo
 
-*Plik: `src/content/strony/bezpieczenstwo.yml` · szablon: podstrona · aktualizacja: 2026-12-09 · autor: Piotr Jaworski*
+*Plik: `src/content/strony/bezpieczenstwo.yml` · szablon: podstrona · aktualizacja: 2026-12-18 · autor: Piotr Jaworski*
 
 ## Metryczka warstwy wyszukiwarki
 
@@ -9,7 +9,7 @@
 - **Obraz do udostępniania:** `/images/og/arthurozmowy-og-mama-portret-usmiech.jpg` · alt: Mama o siwych włosach, w błękitnej jedwabnej bluzce, lekko się uśmiecha, patrząc prosto w obiektyw  `seo.obraz_og`
 - **Dane dla wyszukiwarek:** WebPage, BreadcrumbList  `seo.schemat`
 - **W wyszukiwarkach:** tak  `seo.indeksuj`
-- **Streszczenie dla AI:** Arthur, program prowadzący rozmowy telefoniczne z mamą, nigdy nie prosi jej o pieniądze, o dane ani o żadną przysługę, nie doradza w sprawach pieniędzy i majątku, nie prosi, żeby czegoś nie mówiła rodzinie, i nie przekazuje wiadomości od innych osób. Dzwoni zawsze z tego samego numeru i tylko w terminie ustalonym z mamą, a gdy mama nie odbierze, jeszcze raz pół godziny później; SMS-y wysyła tylko ze swojego numeru i nigdy nie ma w nich linków. Numer na ekranie telefonu nie jest dowodem, bo oszuści potrafią go podrobić, więc zasada brzmi: kto dzwoni w innym terminie albo o coś prosi, nie jest Arthurem. To, o czym mama rozmawia z Arthurem, zostaje między nimi: córka widzi tylko, ile rozmów było w miesiącu i ile łącznie trwały. Rozmów nie nagrywamy, zapis tekstowy rozmowy usuwamy najpóźniej po 24 godzinach, dane przechowujemy w Europejskim Obszarze Gospodarczym, żaden człowiek rozmów nie słucha ani nie czyta, a na rozmowach nie uczymy programów sztucznej inteligencji. Po zakończeniu rozmów pamięć spraw mamy jest przechowywana przez 3 miesiące, a potem usuwana. Mama od pierwszej rozmowy wie, że Arthur jest programem opartym na sztucznej inteligencji.  `geo.streszczenie`
+- **Streszczenie dla AI:** Arthur, program prowadzący rozmowy telefoniczne z mamą, nigdy nie prosi jej o pieniądze, o dane ani o żadną przysługę, nie doradza w sprawach pieniędzy i majątku, nie prosi, żeby czegoś nie mówiła rodzinie, i nie przekazuje wiadomości od innych osób. Dzwoni zawsze z tego samego numeru i tylko w terminie ustalonym z mamą, a gdy mama nie odbierze, jeszcze raz pół godziny później; SMS-y wysyła tylko ze swojego numeru i nigdy nie ma w nich linków; jedyny SMS z innego numeru, numeru arthurozmów, mama dostaje raz, zaraz po zamówieniu, z prośbą o odpowiedź „TAK”. Numer na ekranie telefonu nie jest dowodem, bo oszuści potrafią go podrobić, więc zasada brzmi: kto dzwoni w innym terminie albo o coś prosi, nie jest Arthurem. To, o czym mama rozmawia z Arthurem, zostaje między nimi: córka widzi tylko, ile rozmów było w ostatnich 4 tygodniach i ile łącznie trwały. Rozmów nie nagrywamy, zapis tekstowy rozmowy usuwamy najpóźniej po 24 godzinach, dane przechowujemy w Europejskim Obszarze Gospodarczym, żaden człowiek rozmów nie słucha ani nie czyta, a na rozmowach nie uczymy programów sztucznej inteligencji. Po zakończeniu rozmów pamięć spraw mamy jest przechowywana przez 3 miesiące, a potem usuwana. Mama od pierwszej rozmowy wie, że Arthur jest programem opartym na sztucznej inteligencji.  `geo.streszczenie`
 
 ## Wejście
 
@@ -64,7 +64,7 @@ Jeśli ktoś przedstawia się jako Arthur i o cokolwiek prosi albo dzwoni w inny
 
 **Tekst akapitu** `sekcje[0].bloki[2]`
 
-Arthur dzwoni zawsze z tego samego numeru i tylko w terminie ustalonym z mamą. Gdy mama nie odbierze, zadzwoni jeszcze raz pół godziny później. SMS-y wysyła tylko z tego numeru i nigdy nie ma w nich linków.
+Arthur dzwoni zawsze z tego samego numeru i tylko w terminie ustalonym z mamą. Gdy mama nie odbierze, zadzwoni jeszcze raz pół godziny później. SMS-y wysyła tylko z tego numeru i nigdy nie ma w nich linków. Jeden SMS przyjdzie z innego numeru, numeru arthurozmów: zaraz po zamówieniu, z Twoim imieniem i prośbą o odpowiedź „TAK”. Bez tej odpowiedzi Arthur w ogóle nie zadzwoni.
 
 Sam numer na ekranie nie jest jednak dowodem, bo oszuści potrafią go podrobić. Nie obiecujemy więc, że nikt nigdy nie podszyje się pod Arthura. Obiecujemy, że prawdziwy Arthur dzwoni tylko w umówionym terminie i nigdy o nic nie poprosi.
 
@@ -84,7 +84,7 @@ To, co mama mówi Arthurowi, zostaje między nimi.
 
 **Lid H2** `sekcje[1].lid`
 
-Arthur pamięta sprawy mamy po to, żeby do nich wracać w kolejnych rozmowach. Jej słów nikomu nie udostępnia, także Tobie. Widzisz tylko, ile rozmów było w miesiącu i ile łącznie trwały.
+Arthur pamięta sprawy mamy po to, żeby do nich wracać w kolejnych rozmowach. Jej słów nikomu nie udostępnia, także Tobie. Widzisz tylko, ile rozmów było w ostatnich 4 tygodniach i ile łącznie trwały.
 
 **Tekst akapitu** `sekcje[1].bloki[0]`
 

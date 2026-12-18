@@ -1,6 +1,6 @@
 # Jak działa Arthur · /jak-dziala-arthur
 
-*Plik: `src/content/strony/jak-dziala-arthur.yml` · szablon: podstrona · aktualizacja: 2026-12-08 · autor: Piotr Jaworski*
+*Plik: `src/content/strony/jak-dziala-arthur.yml` · szablon: podstrona · aktualizacja: 2026-12-18 · autor: Piotr Jaworski*
 
 ## Metryczka warstwy wyszukiwarki
 
@@ -9,7 +9,7 @@
 - **Obraz do udostępniania:** `/images/og/arthurozmowy-og-mama-portret-usmiech.jpg` · alt: Mama o siwych włosach, w błękitnej jedwabnej bluzce, lekko się uśmiecha, patrząc prosto w obiektyw  `seo.obraz_og`
 - **Dane dla wyszukiwarek:** WebPage, Service, BreadcrumbList  `seo.schemat`
 - **W wyszukiwarkach:** tak  `seo.indeksuj`
-- **Streszczenie dla AI:** Arthur dzwoni na zwykły telefon mamy, stacjonarny albo komórkowy, co tydzień, w stałym dniu i o stałej godzinie, które córka ustala razem z mamą. Rozmowa pełna trwa około 30 minut, a rozmowa podtrzymująca około 10 minut. Arthur rozmawia według eksperckiej metody i pięciu zasad: rozmowa jest dialogiem, w którym tematy potwierdza albo podsuwa mama, Arthur jej nie poprawia i nie testuje, zwraca się do niej jak do dorosłej osoby, powtórzoną historię traktuje jako ważną i nie przerywa ciszy. To, o czym mama rozmawia z Arthurem, zostaje między nimi: córka nie dostaje zapisu, streszczeń ani tematów rozmów, a Arthur nie ocenia, jak mama mówi ani jak się czuje. Córka widzi w panelu liczbę i łączny czas rozmów w miesiącu, nigdy czas pojedynczej rozmowy. Dostaje informację, gdy rozmowa się nie odbyła, i alert w dwóch sytuacjach: gdy mama powie Arthurowi o nagłym zdarzeniu i gdy opowie o telefonie od kogoś, kto podawał się za Arthura.  `geo.streszczenie`
+- **Streszczenie dla AI:** Arthur dzwoni na telefon komórkowy mamy co tydzień, w stałym dniu i o stałej godzinie, które córka ustala razem z mamą. Rozmowa pełna trwa około 30 minut, a rozmowa podtrzymująca około 10 minut. Arthur rozmawia według eksperckiej metody i pięciu zasad: rozmowa jest dialogiem, w którym tematy potwierdza albo podsuwa mama, Arthur jej nie poprawia i nie testuje, zwraca się do niej jak do dorosłej osoby, powtórzoną historię traktuje jako ważną i nie przerywa ciszy. To, o czym mama rozmawia z Arthurem, zostaje między nimi: córka nie dostaje zapisu, streszczeń ani tematów rozmów, a Arthur nie ocenia, jak mama mówi ani jak się czuje. Córka widzi w panelu liczbę i łączny czas rozmów w każdych 4 tygodniach, nigdy czas pojedynczej rozmowy. Dostaje informację, gdy rozmowa się nie odbyła, i alert w dwóch sytuacjach: gdy mama powie Arthurowi o nagłym zdarzeniu i gdy opowie o telefonie od kogoś, kto podawał się za Arthura.  `geo.streszczenie`
 
 ## Wejście
 
@@ -47,7 +47,7 @@ Dzień i godzinę wybieracie razem z mamą, a Arthur dzwoni zawsze o tej porze.
 
 **Lid H2** `sekcje[0].lid`
 
-Arthur dzwoni na zwykły telefon mamy, stacjonarny albo komórkowy. Niczego na nim nie instalujecie, a mama w nic nie musi klikać. Po prostu odbiera połączenie.
+Arthur dzwoni na zwykły telefon komórkowy mamy. Niczego na nim nie instalujecie, a mama w nic nie klika. Raz, po zamówieniu, odpowie tylko „TAK” na SMS, a potem po prostu odbiera połączenie.
 
 **Tekst akapitu** `sekcje[0].bloki[0]`
 
@@ -138,7 +138,7 @@ Arthur pamięta sprawy mamy i tematy tylko po to, żeby łatwo do nich wracać. 
 
 **Tekst akapitu** `sekcje[3].bloki[0]`
 
-Arthur nie ocenia, co i jak mama mówi ani jak się czuje. W panelu widzisz, ile rozmów było w miesiącu i ile łącznie trwały. Nie widzisz, o czym mama rozmawiała z Arthurem ani jak długo trwała pojedyncza rozmowa. Jeśli rozmowa się nie odbędzie, powiadomimy Cię o tym.
+Arthur nie ocenia, co i jak mama mówi ani jak się czuje. W panelu widzisz, ile rozmów było w ostatnich 4 tygodniach i ile łącznie trwały. Nie widzisz, o czym mama rozmawiała z Arthurem ani jak długo trwała pojedyncza rozmowa. Jeśli rozmowa się nie odbędzie, powiadomimy Cię o tym.
 
 Arthur da Ci znać jeszcze w dwóch sytuacjach: gdy mama powie mu o nagłym, niekorzystnym zdarzeniu albo o telefonie od kogoś, kto podawał się za Arthura. Dostaniesz wtedy krótką wiadomość, bez cytowania mamy. O powyższych kwestiach mama usłyszy od Arthura, zanim wyrazi zgodę na arthurozmowy.
 

@@ -243,10 +243,12 @@ org = {"@type": "Organization", "@id": ORG_ID, "name": F["nazwa"], "url": DOM + 
        "founder": {"@id": OS_ID}}
 witryna = {"@type": "WebSite", "@id": WEB_ID, "url": DOM + "/", "name": ust["marka"]["nazwa"],
            "inLanguage": ust["marka"]["jezyk"], "publisher": {"@id": ORG_ID}}
-oferty = [{"@type": "Offer", "name": f"{wielka(p['nazwa'])}: {p['cena']} zł miesięcznie, {p['opis']} ({mala(p['rytm'])})",
+# Cena jest za 4 tygodnie (oferta z 17.12.2026): okres z ustawień, a w danych dla Google ilość odniesienia 4 tygodnie (WEE).
+oferty = [{"@type": "Offer", "name": f"{wielka(p['nazwa'])}: {p['cena']} zł {ust['pakiety']['okres']} – {p['opis']} ({mala(p['rytm'])})",
            "price": str(p["cena"]), "priceCurrency": ust["pakiety"]["waluta"],
            "priceSpecification": {"@type": "UnitPriceSpecification", "price": p["cena"],
-                                  "priceCurrency": ust["pakiety"]["waluta"], "unitCode": "MON",
+                                  "priceCurrency": ust["pakiety"]["waluta"],
+                                  "referenceQuantity": {"@type": "QuantitativeValue", "value": 4, "unitCode": "WEE"},
                                   "valueAddedTaxIncluded": True},
            "url": DOM + strona_ceny + "#cena", "seller": {"@id": ORG_ID}}
           for p in ust["pakiety"]["lista"]]
@@ -316,9 +318,11 @@ l = [f"# {ust['marka']['nazwa']}", "", f"> {ust['marka']['definicja']}", "",
      f"- Usługę świadczy firma {FIRMA}.",
      "- Usługę zamawia i opłaca osoba dorosła, zwykle córka albo syn, a z Arthurem rozmawia mama, tylko za swoją zgodą.",
      "- Arthur jest programem opartym na sztucznej inteligencji i nigdy nie udaje człowieka.",
-     "- Pakiety: " + "; ".join(f"{p['nazwa']} {p['cena']} zł miesięcznie z VAT: {p['opis']} ({mala(p['rytm'])})" for p in ust["pakiety"]["lista"]) + ".",
-     "- Arthur dzwoni w stałym dniu i o stałej godzinie, które wybiera mama. " + ust["pakiety"]["dlugosc"],
-     "- Dwie pierwsze rozmowy są próbne i bezpłatne, bez wyboru pakietu i bez karty. Rezygnacja w panelu klienta (kliknięcie i potwierdzenie) ma 14-dniowy okres wypowiedzenia.",
+     "- Pakiety: " + "; ".join(f"{p['nazwa']} {p['cena']} zł {ust['pakiety']['okres']}: {p['opis']} ({mala(p['rytm'])})" for p in ust["pakiety"]["lista"]) + ".",
+     "- Arthur dzwoni na telefon komórkowy mamy w stałym dniu i o stałej godzinie, które córka ustala razem z mamą. " + ust["pakiety"]["dlugosc"],
+     "- Dwie pierwsze rozmowy są próbne i bezpłatne, bez wyboru pakietu i bez karty. Abonament jest płatny z góry: pierwsza opłata przy zamówieniu, "
+     "kolejne co 4 tygodnie (13 opłat w roku). Wypowiedzenie w panelu klienta (kliknięcie i potwierdzenie) obejmuje dwa ostatnie tygodnie rozmów, "
+     "„Pożegnanie”, i kosztuje połowę opłaty za 4 tygodnie; gdy rozmowy kończy mama, Arthur przestaje dzwonić od razu, a wypowiedzenie nic nie kosztuje.",
      "- Granice: Arthur nie zastępuje pomocy w domu, przycisku SOS ani lekarza, nie wie, co dzieje się u mamy między rozmowami, "
      "nie diagnozuje i nie obiecuje ochrony przed demencją.", "",
      "## Strony", ""]

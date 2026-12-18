@@ -1,8 +1,8 @@
-<!-- Kopia dokumentu projektu claude/Pliki_cookie_v1.md (stan z 23.11.2026). Zmienia się go razem z dokumentem projektu. -->
+<!-- Kopia dokumentu projektu claude/Pliki_cookie_v1.md (stan z 18.12.2026). Zmienia się go razem z dokumentem projektu. -->
 
 # Pliki cookie
 
-*Wersja 1 z 23.11.2026. Strona opisuje pliki cookie i podobne technologie na stronie arthurozmowy.pl. Przetwarzanie danych osobowych opisuje Polityka prywatności.*
+*Wersja z 18.12.2026. Strona opisuje pliki cookie i podobne technologie na stronie arthurozmowy.pl i w Panelu klienta (app.arthurozmowy.pl). Przetwarzanie danych osobowych opisuje Polityka prywatności.*
 
 ---
 
@@ -12,11 +12,13 @@ Pliki cookie to małe pliki tekstowe, które strona zapisuje w Twojej przegląda
 
 ## 2. Co zapisujemy bez Twojej zgody
 
-Bez zgody zapisujemy tylko to, co jest niezbędne, żeby strona zapamiętała Twoją decyzję w sprawie plików cookie.
+Bez zgody zapisujemy tylko to, co jest niezbędne: Twoją decyzję w sprawie plików cookie, a w Panelu klienta logowanie i zgłoszenie rozmowy z Arthurem.
 
 | Nazwa | Gdzie | Po co | Jak długo |
 |---|---|---|---|
 | `arthurozmowy-zgody` | pamięć przeglądarki | zapamiętuje Twój wybór w okienku zgód, żeby okienko nie wracało na każdej stronie | 12 miesięcy, potem okienko zapyta ponownie |
+| `arthur_sesja` | plik cookie Panelu klienta (app.arthurozmowy.pl) | utrzymuje logowanie do Panelu klienta | do wylogowania albo przez 30 dni, gdy zaznaczysz „Nie wylogowuj mnie” |
+| `arthur_etap1` | plik cookie Panelu klienta (app.arthurozmowy.pl) | łączy przeglądarkę ze zgłoszeniem rozmowy z Arthurem | 31 dni |
 
 Podstawą jest art. 399 ust. 3 Prawa komunikacji elektronicznej: zapis jest niezbędny, żeby strona działała tak, jak sobie tego życzysz.
 
@@ -43,9 +45,9 @@ Liczbę odwiedzin liczymy też licznikiem Plausible Analytics (Plausible Insight
 
 ## 6. Pliki cookie w przeglądarce
 
-W ustawieniach przeglądarki możesz usunąć zapisane pliki cookie i dane stron albo blokować pliki cookie innych firm. Po usunięciu zapisu `arthurozmowy-zgody` okienko zgód pokaże się ponownie. Strona działa także przy zablokowanych plikach cookie.
+W ustawieniach przeglądarki możesz usunąć zapisane pliki cookie i dane stron albo blokować pliki cookie innych firm. Po usunięciu zapisu `arthurozmowy-zgody` okienko zgód pokaże się ponownie. Strona działa także przy zablokowanych plikach cookie, a do zalogowania w Panelu klienta potrzebny jest plik `arthur_sesja`.
 
 ## 7. Kontakt i zmiany
 
-1. Pytania o pliki cookie i dane osobowe kieruj do Biura Obsługi: kontakt@arthurozmowy.pl albo +48 519 199 606, od poniedziałku do piątku w godzinach od 9:00 do 16:00.
+1. Pytania o pliki cookie i dane osobowe kieruj na adres kontakt@arthurozmowy.pl albo pod numer +48 519 199 606. Odpowiada całą dobę asystent AI arthurozmów.
 2. Gdy dodamy nowe narzędzie albo nowy cel, opiszemy je na tej stronie, a okienko zgód zapyta Cię ponownie.

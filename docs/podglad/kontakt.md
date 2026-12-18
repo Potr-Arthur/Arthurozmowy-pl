@@ -1,15 +1,15 @@
 # Kontakt · /kontakt
 
-*Plik: `src/content/strony/kontakt.yml` · szablon: podstrona · aktualizacja: 2026-12-02 · autor: Piotr Jaworski*
+*Plik: `src/content/strony/kontakt.yml` · szablon: podstrona · aktualizacja: 2026-12-18 · autor: Piotr Jaworski*
 
 ## Metryczka warstwy wyszukiwarki
 
 - **Tytuł strony (51 zn.):** Kontakt – napisz do nas albo porozmawiaj z Arthurem  `seo.tytul`
-- **Opis w wynikach (148 zn.):** Napisz do nas albo zadzwoń, jeśli masz pytanie o arthurozmowy. Biuro Obsługi odbiera telefon od poniedziałku do piątku w godzinach od 9:00 do 16:00.  `seo.opis`
+- **Opis w wynikach (155 zn.):** Napisz do nas albo zadzwoń, jeśli masz pytanie o arthurozmowy. Na e-maile i telefony odpowiada całą dobę asystent AI arthurozmów – program, ale nie Arthur.  `seo.opis`
 - **Obraz do udostępniania:** `/images/og/arthurozmowy-og-mama-portret-usmiech.jpg` · alt: Mama o siwych włosach, w błękitnej jedwabnej bluzce, lekko się uśmiecha, patrząc prosto w obiektyw  `seo.obraz_og`
 - **Dane dla wyszukiwarek:** ContactPage, Organization, BreadcrumbList  `seo.schemat`
 - **W wyszukiwarkach:** tak  `seo.indeksuj`
-- **Streszczenie dla AI:** Kontakt z firmą arthurozmowy Piotr Jaworski (Kaliska 155G, 07-130 Łochów, NIP 113 135 29 41): formularz „Napisz do nas”, e-mail kontakt@arthurozmowy.pl i telefon Biura Obsługi +48 519 199 606, czynny od poniedziałku do piątku w godzinach od 9:00 do 16:00. Arthura można poznać w próbnej rozmowie, o którą prosi się przez formularz na stronie, a sprawy abonamentu i płatności załatwia się w panelu klienta.  `geo.streszczenie`
+- **Streszczenie dla AI:** Kontakt z firmą arthurozmowy Piotr Jaworski (Kaliska 155G, 07-130 Łochów, NIP 113 135 29 41): formularz „Napisz do nas”, e-mail kontakt@arthurozmowy.pl i telefon +48 519 199 606, na które całą dobę odpowiada asystent AI arthurozmów. Arthura można poznać w rozmowie, o którą prosi się przez formularz na stronie, a sprawy abonamentu i płatności załatwia się w panelu klienta.  `geo.streszczenie`
 
 ## Wejście · #napisz-do-nas · w spisie treści: „Napisz do nas”
 
@@ -37,7 +37,7 @@ Napisz do nas → okienko „Napisz do nas”
 
 **Tekst akapitu** `wejscie.bloki[2]`
 
-Sprawy abonamentu i płatności załatwisz w panelu klienta. Zobaczysz w nim faktury, zmienisz kartę, pakiet na kolejny miesiąc, termin rozmów i numer telefonu mamy, zawiesisz rozmowy, a także zrezygnujesz, z 14-dniowym okresem wypowiedzenia. Jeśli coś nie działa albo masz szczególne pytanie o płatność, napisz do nas.
+Sprawy abonamentu i płatności załatwisz w Panelu klienta: faktury, karta, pakiet, terminy rozmów, numer telefonu mamy, zawieszenie i wypowiedzenie umowy. Jeśli coś nie działa, napisz albo zadzwoń – asystent AI arthurozmów załatwi to z Tobą.
 
 **Przycisk CTA** `wejscie.bloki[3]`
 
@@ -55,7 +55,7 @@ Chcesz bliżej poznać Arthura? Porozmawiaj z nim teraz.
 
 **Tekst akapitu** `sekcje[0].bloki[0]`
 
-Porozmawiaj z Arthurem chwilę o swoich sprawach, tak jak rozmawiać będzie z nim mama, i oceń, jak mówi i jak słucha. Arthur tylko rozmawia, więc sprawy abonamentu i płatności załatwiasz z nami, a nie z nim.
+Porozmawiaj z Arthurem chwilę o swoich sprawach, tak jak rozmawiać będzie z nim mama, i oceń, jak mówi i jak słucha. Arthur tylko rozmawia, więc sprawy abonamentu i płatności załatwiasz w Panelu klienta albo z asystentem AI arthurozmów, a nie z Arthurem.
 
 **Przycisk CTA** `sekcje[0].bloki[1]`
 
@@ -63,6 +63,6 @@ Porozmawiaj z Arthurem → okienko „Porozmawiaj z Arthurem”
 
 **Voice aside** `sekcje[0].bloki[2]`
 
-Pytania możesz też kierować mailem albo po prostu zadzwonić do Biura Obsługi.
+Pytania możesz też wysłać e-mailem albo zadzwonić – odbierze asystent AI arthurozmów.
 
-E-mail: kontakt@arthurozmowy.pl | Telefon: +48 519 199 606, od poniedziałku do piątku w godzinach od 9:00 do 16:00
+E-mail: kontakt@arthurozmowy.pl | Telefon: +48 519 199 606, całą dobę, odbiera asystent AI arthurozmów

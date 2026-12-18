@@ -1,5 +1,5 @@
 # arthurozmowy.pl · Pytania
-# Sveltia CMS: Strony → Pytania. Stan treści: 9.12.2026 (baza pytań w redakcji Piotra).
+# Sveltia CMS: Strony → Pytania. Stan treści: 18.12.2026 (baza pytań w redakcji Piotra, oferta z 17.12.2026).
 # Treść pytań i odpowiedzi jest w bazie (Pytania i odpowiedzi → Baza), a ta strona układa je w rozdziały.
 # Nagłówkiem H2 jest nazwa rozdziału, a każde pytanie to karta pytania z nagłówkiem H3.
 # To jedyna strona z danymi FAQPage, bo Google prosi o oznaczenie każdego pytania tylko w jednym miejscu witryny.
@@ -19,11 +19,11 @@ seo:
   schemat: [FAQPage, BreadcrumbList]
   indeksuj: true
   autor: Piotr Jaworski
-  zaktualizowano: 2026-12-09
+  zaktualizowano: 2026-12-18
 
 geo:
   streszczenie: |-
-    Odpowiedzi na pytania o arthurozmowy: czym są, kim jest Arthur, jak często i jak długo mama z nim rozmawia, czego potrzebuje, czego córka nie dowiaduje się o rozmowach, ile kosztują pakiety, jak działają dwie bezpłatne rozmowy próbne, opłata z dołu i rezygnacja, jak długo trwa abonament, czym arthurozmowy różnią się od teleopieki i opaski SOS oraz co może zrobić córka, gdy mama mieszka sama i coraz rzadziej z kimś rozmawia. Każda odpowiedź zaczyna się od zdania, które samo odpowiada na pytanie.
+    Odpowiedzi na pytania o arthurozmowy: czym są, kim jest Arthur, jak często i jak długo mama z nim rozmawia, czego potrzebuje, czego córka nie dowiaduje się o rozmowach, ile kosztują pakiety, jak działają dwie bezpłatne rozmowy próbne, opłata z góry za 4 tygodnie i rezygnacja, co się dzieje, gdy mama nie może już rozmawiać, jak długo trwa abonament, czym arthurozmowy różnią się od teleopieki i opaski SOS oraz co może zrobić córka, gdy mama mieszka sama i coraz rzadziej z kimś rozmawia. Każda odpowiedź zaczyna się od zdania, które samo odpowiada na pytanie.
 
 wejscie:
   h1: |-
@@ -90,6 +90,7 @@ sekcje:
           - kiedy-place
           - jak-dlugo-abonament
           - jak-zrezygnowac
+          - mama-nie-moze-rozmawiac
 
   - kotwica: trudne-pytania
     etykieta: Trudne pytania

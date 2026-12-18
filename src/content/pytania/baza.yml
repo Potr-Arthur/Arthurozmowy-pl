@@ -1,5 +1,5 @@
 # arthurozmowy.pl · baza pytań i odpowiedzi
-# Sveltia CMS: Pytania i odpowiedzi → Baza. Stan treści: 9.12.2026 (redakcja Piotra, oferta z 4.12.2026).
+# Sveltia CMS: Pytania i odpowiedzi → Baza. Stan treści: 18.12.2026 (redakcja Piotra, oferta z 17.12.2026).
 # Jedno źródło każdej odpowiedzi. Strona Pytania układa je w rozdziały, a akordeony „Najczęstsze pytania”
 # na podstronach wybierają je po identyfikatorze, więc ta sama odpowiedź brzmi wszędzie tak samo (GEO).
 # Pierwsze zdanie odpowiedzi zawiera całą odpowiedź. Dane strukturalne: FAQPage (tylko strona Pytania).
@@ -63,7 +63,7 @@ pytania:
   - id: czego-mama-potrzebuje
     pytanie: Czego mama potrzebuje, żeby rozmawiać z Arthurem?
     odpowiedz: |-
-      Tylko własnego telefonu, stacjonarnego albo komórkowego. Numer Arthura dostaniesz przed pierwszą rozmową, żeby zapisać go w telefonie mamy pod imieniem Arthur.
+      Tylko własnego telefonu komórkowego. Numer Arthura dostaniesz przed pierwszą rozmową, żeby zapisać go w telefonie mamy pod imieniem Arthur.
 
   - id: co-jesli-mama-nie-odbierze
     pytanie: Co się dzieje, gdy mama nie odbierze telefonu od Arthura?
@@ -81,7 +81,7 @@ pytania:
   - id: rozmowy-poza-domem
     pytanie: Czy mama może rozmawiać z Arthurem, kiedy jest poza domem?
     odpowiedz: |-
-      Tak, Arthur dzwoni na telefon mamy, więc może z nim rozmawiać także na wyjeździe, w szpitalu czy w domu opieki. Gdy mama woli w tym czasie odpocząć od rozmów, możesz je zawiesić, a opłata za ten miesiąc będzie niższa.
+      Tak, Arthur dzwoni na telefon mamy, więc może z nim rozmawiać także na wyjeździe, w szpitalu czy w domu opieki. Gdy mama woli w tym czasie odpocząć od rozmów, możesz je zawiesić, a najbliższa opłata będzie niższa.
 
   - id: mama-mieszka-sama
     pytanie: Mama mieszka sama i coraz rzadziej z kimś rozmawia. Co mogę zrobić?
@@ -99,7 +99,7 @@ pytania:
   - id: zgoda-mamy
     pytanie: Czy mama musi się zgodzić na rozmowy z Arthurem?
     odpowiedz: |-
-      Tak, bez zgody mamy rozmowy się nie zaczną: Arthur sam zapyta ją o nią w pierwszej rozmowie. Mama powinna usłyszeć o nim najpierw od Ciebie. Termin ustalacie wspólnie, a o tym, czy i o czym rozmawia z Arthurem, decyduje mama.
+      Tak. Po zamówieniu mama dostanie SMS i odpowie na niego „TAK” – bez tego Arthur nie zadzwoni. Potem Arthur sam zapyta ją o zgodę w pierwszej rozmowie. Mama powinna usłyszeć o nim najpierw od Ciebie. Termin ustalacie wspólnie, a o tym, czy i o czym rozmawia z Arthurem, decyduje mama.
     link:
       tekst: Przedstaw Arthura mamie
       adres: /przedstaw-arthura-mamie
@@ -107,7 +107,7 @@ pytania:
   - id: czy-dowiem-sie-o-czym-rozmawiaja
     pytanie: Czy dowiem się, o czym mama rozmawia z Arthurem?
     odpowiedz: |-
-      Nie, to, o czym mama rozmawia z Arthurem, zostaje między nimi. W Panelu klienta widzisz daty rozmów, ile ich było w miesiącu i ile łącznie trwały, ale nigdy, o czym były. Gdy rozmowa się nie odbędzie, damy Ci znać.
+      Nie, to, o czym mama rozmawia z Arthurem, zostaje między nimi. W Panelu klienta widzisz daty rozmów, ile ich było w ostatnich 4 tygodniach i ile łącznie trwały, ale nigdy, o czym były. Gdy rozmowa się nie odbędzie, damy Ci znać.
     link:
       tekst: Poufność
       adres: /jak-dziala-arthur#poufnosc
@@ -123,7 +123,7 @@ pytania:
   - id: ile-kosztuja
     pytanie: Ile kosztują arthurozmowy?
     odpowiedz: |-
-      279 zł, 299 zł albo 349 zł miesięcznie, zależnie od tego, ile razy w tygodniu mama rozmawia z Arthurem. Na początek polecamy pakiet optymalny za 299 zł. Ceny zawierają VAT.
+      279 zł, 299 zł albo 349 zł za 4 tygodnie, zależnie od tego, ile razy w tygodniu mama rozmawia z Arthurem. Opłat jest 13 w roku, więc średnio wychodzi 302,25, 323,92 albo 378,08 zł miesięcznie. Na początek polecamy pakiet optymalny za 299 zł. Ceny zawierają VAT.
     link:
       tekst: Cena
       adres: /jak-korzystac#cena
@@ -136,7 +136,7 @@ pytania:
   - id: kiedy-place
     pytanie: Kiedy płacę za arthurozmowy?
     odpowiedz: |-
-      Płacisz z dołu, za miniony miesiąc. Pierwsza opłata obejmuje tylko część miesiąca od pierwszej w nim rozmowy, więc może być niższa od ceny pakietu. Przy składaniu zamówienia nie wnosisz opłaty.
+      Płacisz z góry, za 4 tygodnie rozmów: pierwszy raz przy zamówieniu abonamentu, a potem co 4 tygodnie, zawsze w ten sam dzień tygodnia. Dwie rozmowy próbne są bezpłatne. Faktury znajdziesz w Panelu klienta.
     link:
       tekst: Cena
       adres: /jak-korzystac#cena
@@ -144,7 +144,7 @@ pytania:
   - id: jak-dlugo-abonament
     pytanie: Jak długo trwa abonament?
     odpowiedz: |-
-      Abonament nie wiąże Cię żadnym terminem: rozmowy trwają, dopóki chcecie, żeby trwały. Konwersacje podzielone są na sezony. Po każdym sezonie razem z mamą decydujecie, czy rozmawiacie dalej i ile razy w tygodniu, a na koniec sezonu przypomnimy Ci o tym. Pakiet możesz sama zmienić na wyższy lub niższy od kolejnego miesiąca.
+      Abonament nie wiąże Cię żadnym terminem: rozmowy trwają, dopóki chcecie, żeby trwały. Konwersacje podzielone są na sezony. Po każdym sezonie razem z mamą decydujecie, czy rozmawiacie dalej i ile razy w tygodniu, a na koniec sezonu przypomnimy Ci o tym. Pakiet możesz sama zmienić na wyższy lub niższy od kolejnych 4 tygodni.
     link:
       tekst: Sezony
       adres: /sezony
@@ -152,10 +152,15 @@ pytania:
   - id: jak-zrezygnowac
     pytanie: Jak zrezygnować z arthurozmów?
     odpowiedz: |-
-      Klikasz rezygnację w Panelu klienta, a decyzję potwierdzasz. Przez 14 dni „Pożegnania” Arthur dzwoni jak zwykle i żegna się z mamą, a Ty dostajesz ostatnią fakturę. Mama może też zakończyć rozmowy od razu, mówiąc o tym Arthurowi, i wtedy płacisz tylko za te rozmowy, które się odbyły.
+      Klikasz wypowiedzenie w Panelu klienta i je potwierdzasz. Przez dwa ostatnie tygodnie rozmów, czyli „Pożegnanie”, Arthur dzwoni jak zwykle i żegna się z mamą, a Ty płacisz za ten czas połowę opłaty za 4 tygodnie. Gdy rozmowy kończy mama, mówiąc o tym Arthurowi, Arthur przestaje dzwonić od razu, a wypowiedzenie nic Cię nie kosztuje.
     link:
-      tekst: Rezygnacja
+      tekst: Wypowiedzenie
       adres: /jak-korzystac#rezygnacja
+
+  - id: mama-nie-moze-rozmawiac
+    pytanie: Co, jeśli mama nie będzie już mogła rozmawiać?
+    odpowiedz: |-
+      Nie musisz nam niczego zgłaszać. Jeśli przez 4 tygodnie nie odbędzie się żadna rozmowa, nie pobierzemy kolejnej opłaty i wstrzymamy rozmowy. Jeśli wolisz zakończyć umowę od razu, zaznacz w Panelu klienta, że mama nie może już rozmawiać: wypowiedzenie nic nie kosztuje, a za niewykorzystane tygodnie zwrócimy pieniądze na kartę.
 
   - id: rozmowa-z-programem
     pytanie: Czy to w porządku, że mama będzie rozmawiać z programem, a nie z człowiekiem?
@@ -178,4 +183,4 @@ pytania:
   - id: gdy-mama-polubi-rozmowy
     pytanie: A co, jeśli mama polubi rozmowy z Arthurem, a jednak Ty z nich zrezygnujesz?
     odpowiedz: |-
-      Arthur nie przerwie rozmów z dnia na dzień: przez 14 dni „Pożegnania” przygotuje mamę do ich zakończenia i w ostatniej rozmowie się z nią pożegna. Mama ma prawo wiedzieć, że rozmowy dobiegają końca.
+      Arthur nie przerwie rozmów z dnia na dzień: przez dwa ostatnie tygodnie, czyli „Pożegnanie”, przygotuje mamę do ich zakończenia i w ostatniej rozmowie się z nią pożegna. Mama ma prawo wiedzieć, że rozmowy dobiegają końca.

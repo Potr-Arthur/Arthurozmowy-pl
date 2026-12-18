@@ -82,7 +82,7 @@ sekcje:
     lid: Twoje poczucie spokoju nie płynie z codziennego sprawdzania. Bierze się ze świadomości, że ofiarowałaś mamie wartościową, inspirującą formę spędzania czasu, i to właśnie tego, który spędza sama.
     bloki:
       - typ: tekst
-        tekst: To, o czym mama rozmawia z Arthurem, zostaje między nimi, dlatego może mu zaufać i w rozmowach poczuć się swobodnie. W panelu widzisz, ile rozmów było w miesiącu i ile łącznie trwały. Nie widzisz, o czym mama rozmawiała z Arthurem ani jak długo trwała pojedyncza rozmowa. Jeśli zaplanowana rozmowa się nie odbędzie, powiadomimy Cię o tym.
+        tekst: To, o czym mama rozmawia z Arthurem, zostaje między nimi, dlatego może mu zaufać i w rozmowach poczuć się swobodnie. W panelu widzisz, ile rozmów było w ostatnich 4 tygodniach i ile łącznie trwały. Nie widzisz, o czym mama rozmawiała z Arthurem ani jak długo trwała pojedyncza rozmowa. Jeśli zaplanowana rozmowa się nie odbędzie, powiadomimy Cię o tym.
       - typ: glos
         tekst: O samych rozmowach najwięcej dowiesz się od mamy, gdy zechce Ci o nich opowiadać. To będzie najlepszy dowód ich wartości.
       - typ: link
@@ -137,7 +137,7 @@ sekcje:
     lid: Umowę zawierasz Ty, przez wygodny kreator w Panelu klienta. Na czas nieokreślony.
     bloki:
       - typ: tekst
-        tekst: Kartą, fakturami, pakietem rozmów i terminami zarządzasz łatwo sama, w jednym miejscu. Rezygnujesz też jednym kliknięciem z potwierdzeniem. Z mamą Arthur nigdy nie rozmawia o formalnościach i płatnościach. Mama może zakończyć rozmowy z dnia na dzień. Jeśli decyzja należy do Ciebie, zaczyna się 14-dniowe „Pożegnanie”, w którym Arthur spokojnie żegna się z mamą.
+        tekst: Kartą, fakturami, pakietem rozmów i terminami zarządzasz łatwo sama, w jednym miejscu. Umowę wypowiadasz jednym kliknięciem z potwierdzeniem. Z mamą Arthur nigdy nie rozmawia o formalnościach i płatnościach. Mama może zakończyć rozmowy z dnia na dzień. Jeśli decyzja należy do Ciebie, zaczyna się dwutygodniowe „Pożegnanie”, w którym Arthur spokojnie żegna się z mamą.
       - typ: link
         tekst: Jak korzystać
         adres: /jak-korzystac
@@ -154,9 +154,9 @@ sekcje:
         tekst: |-
           Na początek polecamy pakiet optymalny. Za dwie rozmowy próbne nie płacisz i nie podpinasz karty. Abonament zamawiasz dopiero po rozmowach próbnych, gdy mama zadeklaruje, że chce rozmawiać z Arthurem dalej.
 
-          Płacisz z dołu, za miniony miesiąc. Pierwsza opłata obejmuje tylko część miesiąca, w którym rozpoczęły się rozmowy, więc jest mniejsza od ceny pakietu.
+          Płacisz z góry, za 4 tygodnie rozmów, czyli 13 razy w roku: średnio 302,25, 323,92 albo 378,08 zł miesięcznie.
 
-          Po każdym sezonie razem z mamą decydujecie, czy rozmawiacie dalej i ile razy w tygodniu. Przypomnimy Ci o tym. Pakiet możesz zmieniać dowolnie od kolejnego miesiąca.
+          Po każdym sezonie razem z mamą decydujecie, czy rozmawiacie dalej i ile razy w tygodniu. Przypomnimy Ci o tym. Pakiet możesz zmieniać dowolnie, od kolejnych 4 tygodni.
       - typ: wezwanie
         rodzaj: zakupowe
         objasnienie: true
@@ -187,7 +187,7 @@ seo:
   obraz_og:
     plik: /images/og/arthurozmowy-og-glowna.jpg
     alt: 'Rozmowa z mamą przy stole: mama o siwych włosach z ożywieniem opowiada coś rozmówczyni widocznej od tyłu'
-  zaktualizowano: 2026-12-08
+  zaktualizowano: 2026-12-18
   autor: Piotr Jaworski
   adres: /
   schemat:
@@ -197,4 +197,4 @@ seo:
     - Offer
   indeksuj: true
 geo:
-  streszczenie: Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym na sztucznej inteligencji, stworzonym pod okiem ekspertki od komunikacji z osobami starszymi. Arthur rozmawia o sprawach swojej rozmówczyni według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki. Dzwoni do mamy klientki co tydzień, w stałym dniu i o stałej godzinie ustalonych z mamą, i rozmawia z nią o jej zainteresowaniach, poglądach i planach, a nie o zdrowiu, lekach czy zakupach. Usługę zamawia i opłaca osoba dorosła, zwykle córka albo syn. Trzy pakiety obejmują od jednej do trzech rozmów w tygodniu i kosztują 279, 299 albo 349 zł miesięcznie z VAT, a dwie pierwsze rozmowy są próbne i bezpłatne. Arthur nigdy nie udaje człowieka.
+  streszczenie: Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym na sztucznej inteligencji, stworzonym pod okiem ekspertki od komunikacji z osobami starszymi. Arthur rozmawia o sprawach swojej rozmówczyni według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki. Dzwoni do mamy klientki co tydzień, w stałym dniu i o stałej godzinie ustalonych z mamą, i rozmawia z nią o jej zainteresowaniach, poglądach i planach, a nie o zdrowiu, lekach czy zakupach. Usługę zamawia i opłaca osoba dorosła, zwykle córka albo syn. Trzy pakiety obejmują od jednej do trzech rozmów w tygodniu i kosztują 279, 299 albo 349 zł z VAT za 4 tygodnie, a dwie pierwsze rozmowy są próbne i bezpłatne. Arthur nigdy nie udaje człowieka.

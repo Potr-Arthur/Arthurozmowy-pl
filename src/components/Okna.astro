@@ -46,7 +46,6 @@ const f = ust.firma;
     <fieldset disabled>
       <label>{c.pole_imie}<input type="text" autocomplete="given-name" name="imie" /></label>
       <label>{c.pole_email}<input type="email" autocomplete="email" name="email" /></label>
-      <label>{c.pole_telefon}<input type="tel" inputmode="tel" autocomplete="tel" name="telefon" /></label>
       <label>{c.pole_wiadomosc}<textarea name="wiadomosc" rows="5"></textarea></label>
     </fieldset>
     <p class="okno__zgoda" set:html={inline(c.zgoda, f)} />

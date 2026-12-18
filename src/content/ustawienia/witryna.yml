@@ -94,48 +94,49 @@ okno_rozmowy:
   zgoda: Zgadzam się, żeby arthurozmowy zadzwoniły do mnie na podany numer, a po rozmowie wysłały mi e-mailem link do zamówienia i najwyżej dwa przypomnienia. Rozmowa nie jest nagrywana, a numer i adres e-mail usuniemy najpóźniej po 30 dniach. Szczegóły są w Polityce prywatności.
   zgoda_oferta: Chcę dostawać od arthurozmów informacje o ofercie na podany adres e-mail. (nieobowiązkowe)
 
-# Okienko otwierane przyciskiem „Napisz do nas” (nowe w makiecie V2). Teksty pól to propozycja do akceptacji.
+# Okienko otwierane przyciskiem „Napisz do nas” (nowe w makiecie V2). Odpowiada asystent AI arthurozmów, e-mailem,
+# więc okienko nie pyta o numer telefonu (oferta z 17.12.2026).
 # Włączamy je razem z okienkiem rozmowy, po ocenie skutków dla ochrony danych (Z6).
 okno_kontaktu:
   tytul: Napisz do nas
-  wstep: Napisz, w jakiej sprawie się odzywasz, i zostaw adres e-mail albo numer telefonu, a skontaktujemy się z Tobą.
+  wstep: Napisz, w jakiej sprawie się odzywasz, i zostaw adres e-mail. Odpowie Ci asystent AI arthurozmów.
   pole_imie: Imię
   pole_email: Adres e-mail
-  pole_telefon: Numer telefonu (jeśli wolisz, żebyśmy zadzwonili)
   pole_wiadomosc: Twoja wiadomość
   przycisk: Wyślij wiadomość
-  potwierdzenie: Dziękujemy za wiadomość. Odpowiemy w dni robocze, od poniedziałku do piątku.
+  potwierdzenie: Dziękujemy za wiadomość. Odpowiedź przyjdzie e-mailem.
   blad: Nie udało się wysłać wiadomości. Spróbuj jeszcze raz za chwilę.
   zgoda: Zgadzam się, żeby arthurozmowy użyły moich danych tylko do odpowiedzi na tę wiadomość. Szczegóły są w Polityce prywatności.
 
 # Jedno źródło cen dla kart ceny na stronie głównej i na stronie Jak korzystać oraz dla danych strukturalnych (Offer).
 # Jednostką jest tydzień (decyzja z 16.11.2026): pola liczbowe to liczba rozmów w tygodniu i muszą się zgadzać z polem „rytm”.
-# Pole „opis” to łączna liczba rozmów w miesiącu (4–5 tygodni), gotowy tekst karty, bo polska odmiana liczebników
-# nie powinna zależeć od kodu szablonu. Na karcie stoi wyżej i większe niż rytm (redakcja Piotra z 7.12.2026). W miesiącu z pięcioma tygodniami mama ma pięć terminów bez dopłaty.
+# Cena jest za 4 tygodnie (13 opłat w roku, oferta z 17.12.2026). Pole „opis” to liczba rozmów w 4 tygodniach, zawsze 4, 8 albo 12,
+# gotowy tekst karty, bo polska odmiana liczebników nie powinna zależeć od kodu szablonu. Na karcie stoi wyżej i większe niż rytm
+# (redakcja Piotra z 7.12.2026). Średnią miesięczną (302,25 / 323,92 / 378,08 zł) podajemy raz, w tekście pod kartami.
 pakiety:
   waluta: PLN
-  okres: miesięcznie, z VAT
+  okres: za 4 tygodnie, z VAT
   # Zdanie o długości rozmowy stoi na każdej karcie ceny. Pokazujemy długość jednej rozmowy, nigdy sumę minut.
   dlugosc: Rozmowa pełna trwa około 30 minut, a rozmowa podtrzymująca około 10 minut.
   lista:
     - cena: 279
       rozmowy_pelne: 1
       rozmowy_podtrzymujace: 0
-      opis: 4–5 rozmów w miesiącu
+      opis: 4 rozmowy
       rytm: W każdym tygodniu 1 rozmowa pełna
       nazwa: pakiet ekonomiczny
       polecany: false
     - cena: 299
       rozmowy_pelne: 1
       rozmowy_podtrzymujace: 1
-      opis: 8–10 rozmów w miesiącu
+      opis: 8 rozmów
       rytm: W każdym tygodniu 1 rozmowa pełna i 1 rozmowa podtrzymująca
       nazwa: pakiet optymalny
       polecany: true
     - cena: 349
       rozmowy_pelne: 1
       rozmowy_podtrzymujace: 2
-      opis: 12–15 rozmów w miesiącu
+      opis: 12 rozmów
       rytm: W każdym tygodniu 1 rozmowa pełna i 2 podtrzymujące
       nazwa: pakiet rozszerzony
       polecany: false
@@ -150,7 +151,7 @@ firma:
   nip: 113 135 29 41
   email: kontakt@arthurozmowy.pl
   telefon: +48 519 199 606
-  telefon_godziny: od poniedziałku do piątku w godzinach od 9:00 do 16:00
+  telefon_godziny: całą dobę, odbiera asystent AI arthurozmów
   panel_klienta: https://app.arthurozmowy.pl/logowanie.html   # wersja robocza za hasłem
 
 autor:
