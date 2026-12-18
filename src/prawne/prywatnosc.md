@@ -114,7 +114,7 @@ Dane Rozmówcy dostajemy od Klienta, dlatego informujemy go w czterech krokach:
 | Imię, numer telefonu, adres e-mail, wybrany dzień i godzina | jedna rozmowa z Arthurem przed zamówieniem, e-mail z linkiem do zamówienia po rozmowie i najwyżej dwa przypomnienia | zgoda (art. 6 ust. 1 lit. a RODO i art. 398 Prawa komunikacji elektronicznej) | najdłużej 30 dni od zgłoszenia |
 | Skrót jednokierunkowy numeru telefonu (HMAC-SHA256), bez imienia, adresu e-mail i innych danych | rozpoznanie, że ten numer już raz rozmawiał z Arthurem; jedna bezpłatna rozmowa na numer w roku | prawnie uzasadniony interes w zapobieganiu nadużyciom (art. 6 ust. 1 lit. f) | 12 miesięcy od zgłoszenia |
 | Imię, nazwisko i adres e-mail, gdy osoba zaznaczyła zgodę na informacje o ofercie | e-maile z ofertą arthurozmów | zgoda (art. 6 ust. 1 lit. a RODO i art. 398 Prawa komunikacji elektronicznej) | do wycofania zgody, najdłużej 2 lata |
-| Imię, adres e-mail, numer telefonu i treść wiadomości z formularza „Napisz do nas” | odpowiedź na wiadomość | prawnie uzasadniony interes w odpowiedzi (art. 6 ust. 1 lit. f), a gdy wiadomość dotyczy Umowy, jej wykonanie (lit. b) | 12 miesięcy od załatwienia sprawy |
+| Imię, adres e-mail i treść wiadomości z formularza „Napisz do nas” | odpowiedź na wiadomość | prawnie uzasadniony interes w odpowiedzi (art. 6 ust. 1 lit. f), a gdy wiadomość dotyczy Umowy, jej wykonanie (lit. b) | 12 miesięcy od załatwienia sprawy |
 
 Rozmowy przed zamówieniem nie nagrywamy i nie zapisujemy. Ze skrótu numeru nie da się odtworzyć numeru ani do nikogo zadzwonić.
 
