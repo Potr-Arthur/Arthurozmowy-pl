@@ -1,5 +1,6 @@
 ---
 // Belka górna, od lewej: logo · Menu · Cena · Kontakt · Zamów online · Panel klienta (teksty i adresy: Ustawienia → naglowek).
+// „Zamów online” i „Panel klienta” mają kształt przycisku „Menu”, a „Zamów online” tło z jajka cieniowanego jak karta cytatu (18.12.2026).
 // Na telefonie w belce zostają logo i Menu, a pozostałe pozycje stoją na górze panelu menu.
 //
 // Menu (decyzje z 12.11.2026): jedna lista. Po lewej strony z nawigacja.strony (nagłówek naglowek.grupa_strony),
@@ -44,11 +45,11 @@ const rozdzialyTutaj = tutaj ? tutaj.rozdzialy.map((r: any) => ({ k: r.kotwica, 
             {n.linki.map((l: any) => <li><a href={l.adres}>{l.tekst}</a></li>)}
           </ul>
           {zakupCzynny
-            ? <a class="cta cta--male" href={zakup.adres}>{n.zakup}</a>
-            : <button type="button" class="cta cta--male cta--nieaktywny" aria-disabled="true">{n.zakup}</button>}
+            ? <a class="belka__przycisk belka__przycisk--zakup" href={zakup.adres}>{n.zakup}</a>
+            : <span class="belka__przycisk belka__przycisk--zakup nieczynny" aria-disabled="true">{n.zakup}</span>}
           {panelCzynny
-            ? <a class="belka__panel" href={ust.firma.panel_klienta}>{n.panel_klienta}</a>
-            : <span class="belka__panel nieaktywny" aria-disabled="true">{n.panel_klienta}</span>}
+            ? <a class="belka__przycisk" href={ust.firma.panel_klienta}>{n.panel_klienta}</a>
+            : <span class="belka__przycisk nieczynny" aria-disabled="true">{n.panel_klienta}</span>}
         </div>
         <nav class="menu__lewa" aria-label={n.grupa_strony}>
           <p class="menu__etykieta">{n.grupa_strony}</p>
@@ -95,11 +96,11 @@ const rozdzialyTutaj = tutaj ? tutaj.rozdzialy.map((r: any) => ({ k: r.kotwica, 
     )}
     <div class="belka__prawo">
       {zakupCzynny
-        ? <a class="cta cta--male" href={zakup.adres}>{n.zakup}</a>
-        : <button type="button" class="cta cta--male cta--nieaktywny" aria-disabled="true">{n.zakup}</button>}
+        ? <a class="belka__przycisk belka__przycisk--zakup" href={zakup.adres}>{n.zakup}</a>
+        : <span class="belka__przycisk belka__przycisk--zakup nieczynny" aria-disabled="true">{n.zakup}</span>}
       {panelCzynny
-        ? <a class="belka__panel" href={ust.firma.panel_klienta}>{n.panel_klienta}</a>
-        : <span class="belka__panel nieaktywny" aria-disabled="true">{n.panel_klienta}</span>}
+        ? <a class="belka__przycisk" href={ust.firma.panel_klienta}>{n.panel_klienta}</a>
+        : <span class="belka__przycisk nieczynny" aria-disabled="true">{n.panel_klienta}</span>}
     </div>
   </div>
 </header>

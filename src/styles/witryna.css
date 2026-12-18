@@ -276,8 +276,12 @@ main a:not(.cta):hover{background:color-mix(in srgb,var(--rdza) 12%,transparent)
 .belka__linki a,.menu__linki a{color:var(--fg);text-decoration:none;font-weight:500;padding-block:4px;border-bottom:2px solid transparent}
 .belka__linki a:hover,.menu__linki a:hover{border-bottom-color:var(--rdza)}
 .belka__prawo{margin-left:auto;display:flex;align-items:center;gap:20px}
-.belka__panel{font-weight:500;color:var(--fg)}
-.belka__panel.nieaktywny{color:var(--fg2)}
+/* „Zamów online” i „Panel klienta” w kształcie przycisku „Menu”; „Zamów online” na jajku cieniowanym jak karta cytatu (18.12.2026) */
+.belka__przycisk{display:inline-flex;align-items:center;font:600 1rem/1 var(--font-tekst);padding:11px 18px;border-radius:var(--r-30);box-shadow:inset 0 0 0 1.5px var(--onyks);color:var(--onyks);text-decoration:none;white-space:nowrap}
+.belka__przycisk:hover{background:var(--piasek)}
+.belka__przycisk--zakup{background:linear-gradient(150deg,var(--jajko) 0%,var(--jajko) 18%,var(--piasek) 100%)}
+.belka__przycisk--zakup:hover{background:linear-gradient(150deg,var(--jajko) 0%,var(--jajko) 60%,var(--piasek) 100%)}
+.belka__przycisk.nieczynny{color:var(--fg2);box-shadow:inset 0 0 0 1.5px var(--linia);background:none;cursor:not-allowed}
 /* na podstronach: nazwa strony i rozdziału, który właśnie czytasz (10.12.2026) */
 .belka__miejsce{flex:1 1 auto;min-width:0;margin:0;text-align:center;font-size:.9375rem;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--fg)}
 .belka__strona{font-weight:600}
