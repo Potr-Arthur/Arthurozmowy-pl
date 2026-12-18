@@ -127,7 +127,7 @@
 | `naglowek` | napisy menu, linki w belce, przycisk zamówienia, Panel klienta | belka górna każdej strony |
 | `nawigacja` | kolejność stron (adresy; nazwy z plików stron), napisy „Wszystkie pytania” i „Więcej:” | menu, stopka, akordeony pytań, linki wewnętrzne |
 | `wezwania` | trzy przyciski CTA: rozmowa, zamówienie, kontakt | bloki „Przycisk CTA” i stopka |
-| `okno_rozmowy`, `okno_kontaktu` | teksty dwóch okienek z formularzami | okienka otwierane przyciskami CTA |
+| `okno_kontaktu` | teksty okienka „Napisz do nas” | okienko otwierane przyciskiem CTA |
 | `pakiety` | ceny, liczby rozmów, opisy | karty ceny, JSON-LD Offer, llms.txt |
 | `firma` | dane firmy i kontaktowe | znaczniki {firma}, {email}, {telefon}, {godziny}, stopka, JSON-LD |
 | `stopka` | przyciski CTA, zdanie o plikach cookie, dane firmy, linki prawne, napis „Ustawienia plików cookie” | stopka każdej strony |

@@ -432,6 +432,8 @@ collections:
               value: /prywatnosc
             - label: Pliki cookie
               value: /pliki-cookie
+            - label: Odstąp od umowy
+              value: /odstapienie
             multiple: false
             required: false
             hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -452,7 +454,7 @@ collections:
             name: rodzaj
             widget: select
             options:
-            - label: Porozmawiaj z Arthurem (okienko z formularzem rozmowy)
+            - label: Porozmawiaj z Arthurem (formularz w Panelu klienta)
               value: glowne
             - label: Umów mamie próbne arthurozmowy (zamówienie)
               value: zakupowe
@@ -907,6 +909,8 @@ collections:
               value: /prywatnosc
             - label: Pliki cookie
               value: /pliki-cookie
+            - label: Odstąp od umowy
+              value: /odstapienie
             multiple: false
             required: false
             hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -927,7 +931,7 @@ collections:
             name: rodzaj
             widget: select
             options:
-            - label: Porozmawiaj z Arthurem (okienko z formularzem rozmowy)
+            - label: Porozmawiaj z Arthurem (formularz w Panelu klienta)
               value: glowne
             - label: Umów mamie próbne arthurozmowy (zamówienie)
               value: zakupowe
@@ -1513,6 +1517,8 @@ collections:
               value: /prywatnosc
             - label: Pliki cookie
               value: /pliki-cookie
+            - label: Odstąp od umowy
+              value: /odstapienie
             multiple: false
             required: false
             hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -1533,7 +1539,7 @@ collections:
             name: rodzaj
             widget: select
             options:
-            - label: Porozmawiaj z Arthurem (okienko z formularzem rozmowy)
+            - label: Porozmawiaj z Arthurem (formularz w Panelu klienta)
               value: glowne
             - label: Umów mamie próbne arthurozmowy (zamówienie)
               value: zakupowe
@@ -1988,6 +1994,8 @@ collections:
               value: /prywatnosc
             - label: Pliki cookie
               value: /pliki-cookie
+            - label: Odstąp od umowy
+              value: /odstapienie
             multiple: false
             required: false
             hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -2008,7 +2016,7 @@ collections:
             name: rodzaj
             widget: select
             options:
-            - label: Porozmawiaj z Arthurem (okienko z formularzem rozmowy)
+            - label: Porozmawiaj z Arthurem (formularz w Panelu klienta)
               value: glowne
             - label: Umów mamie próbne arthurozmowy (zamówienie)
               value: zakupowe
@@ -2594,6 +2602,8 @@ collections:
               value: /prywatnosc
             - label: Pliki cookie
               value: /pliki-cookie
+            - label: Odstąp od umowy
+              value: /odstapienie
             multiple: false
             required: false
             hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -2614,7 +2624,7 @@ collections:
             name: rodzaj
             widget: select
             options:
-            - label: Porozmawiaj z Arthurem (okienko z formularzem rozmowy)
+            - label: Porozmawiaj z Arthurem (formularz w Panelu klienta)
               value: glowne
             - label: Umów mamie próbne arthurozmowy (zamówienie)
               value: zakupowe
@@ -3069,6 +3079,8 @@ collections:
               value: /prywatnosc
             - label: Pliki cookie
               value: /pliki-cookie
+            - label: Odstąp od umowy
+              value: /odstapienie
             multiple: false
             required: false
             hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -3089,7 +3101,7 @@ collections:
             name: rodzaj
             widget: select
             options:
-            - label: Porozmawiaj z Arthurem (okienko z formularzem rozmowy)
+            - label: Porozmawiaj z Arthurem (formularz w Panelu klienta)
               value: glowne
             - label: Umów mamie próbne arthurozmowy (zamówienie)
               value: zakupowe
@@ -3675,6 +3687,8 @@ collections:
               value: /prywatnosc
             - label: Pliki cookie
               value: /pliki-cookie
+            - label: Odstąp od umowy
+              value: /odstapienie
             multiple: false
             required: false
             hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -3695,7 +3709,7 @@ collections:
             name: rodzaj
             widget: select
             options:
-            - label: Porozmawiaj z Arthurem (okienko z formularzem rozmowy)
+            - label: Porozmawiaj z Arthurem (formularz w Panelu klienta)
               value: glowne
             - label: Umów mamie próbne arthurozmowy (zamówienie)
               value: zakupowe
@@ -4150,6 +4164,8 @@ collections:
               value: /prywatnosc
             - label: Pliki cookie
               value: /pliki-cookie
+            - label: Odstąp od umowy
+              value: /odstapienie
             multiple: false
             required: false
             hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -4170,7 +4186,7 @@ collections:
             name: rodzaj
             widget: select
             options:
-            - label: Porozmawiaj z Arthurem (okienko z formularzem rozmowy)
+            - label: Porozmawiaj z Arthurem (formularz w Panelu klienta)
               value: glowne
             - label: Umów mamie próbne arthurozmowy (zamówienie)
               value: zakupowe
@@ -4756,6 +4772,8 @@ collections:
               value: /prywatnosc
             - label: Pliki cookie
               value: /pliki-cookie
+            - label: Odstąp od umowy
+              value: /odstapienie
             multiple: false
             required: false
             hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -4776,7 +4794,7 @@ collections:
             name: rodzaj
             widget: select
             options:
-            - label: Porozmawiaj z Arthurem (okienko z formularzem rozmowy)
+            - label: Porozmawiaj z Arthurem (formularz w Panelu klienta)
               value: glowne
             - label: Umów mamie próbne arthurozmowy (zamówienie)
               value: zakupowe
@@ -5231,6 +5249,8 @@ collections:
               value: /prywatnosc
             - label: Pliki cookie
               value: /pliki-cookie
+            - label: Odstąp od umowy
+              value: /odstapienie
             multiple: false
             required: false
             hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -5251,7 +5271,7 @@ collections:
             name: rodzaj
             widget: select
             options:
-            - label: Porozmawiaj z Arthurem (okienko z formularzem rozmowy)
+            - label: Porozmawiaj z Arthurem (formularz w Panelu klienta)
               value: glowne
             - label: Umów mamie próbne arthurozmowy (zamówienie)
               value: zakupowe
@@ -5837,6 +5857,8 @@ collections:
               value: /prywatnosc
             - label: Pliki cookie
               value: /pliki-cookie
+            - label: Odstąp od umowy
+              value: /odstapienie
             multiple: false
             required: false
             hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -5857,7 +5879,7 @@ collections:
             name: rodzaj
             widget: select
             options:
-            - label: Porozmawiaj z Arthurem (okienko z formularzem rozmowy)
+            - label: Porozmawiaj z Arthurem (formularz w Panelu klienta)
               value: glowne
             - label: Umów mamie próbne arthurozmowy (zamówienie)
               value: zakupowe
@@ -6312,6 +6334,8 @@ collections:
               value: /prywatnosc
             - label: Pliki cookie
               value: /pliki-cookie
+            - label: Odstąp od umowy
+              value: /odstapienie
             multiple: false
             required: false
             hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -6332,7 +6356,7 @@ collections:
             name: rodzaj
             widget: select
             options:
-            - label: Porozmawiaj z Arthurem (okienko z formularzem rozmowy)
+            - label: Porozmawiaj z Arthurem (formularz w Panelu klienta)
               value: glowne
             - label: Umów mamie próbne arthurozmowy (zamówienie)
               value: zakupowe
@@ -6918,6 +6942,8 @@ collections:
               value: /prywatnosc
             - label: Pliki cookie
               value: /pliki-cookie
+            - label: Odstąp od umowy
+              value: /odstapienie
             multiple: false
             required: false
             hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -6938,7 +6964,7 @@ collections:
             name: rodzaj
             widget: select
             options:
-            - label: Porozmawiaj z Arthurem (okienko z formularzem rozmowy)
+            - label: Porozmawiaj z Arthurem (formularz w Panelu klienta)
               value: glowne
             - label: Umów mamie próbne arthurozmowy (zamówienie)
               value: zakupowe
@@ -7393,6 +7419,8 @@ collections:
               value: /prywatnosc
             - label: Pliki cookie
               value: /pliki-cookie
+            - label: Odstąp od umowy
+              value: /odstapienie
             multiple: false
             required: false
             hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -7413,7 +7441,7 @@ collections:
             name: rodzaj
             widget: select
             options:
-            - label: Porozmawiaj z Arthurem (okienko z formularzem rozmowy)
+            - label: Porozmawiaj z Arthurem (formularz w Panelu klienta)
               value: glowne
             - label: Umów mamie próbne arthurozmowy (zamówienie)
               value: zakupowe
@@ -7999,6 +8027,8 @@ collections:
               value: /prywatnosc
             - label: Pliki cookie
               value: /pliki-cookie
+            - label: Odstąp od umowy
+              value: /odstapienie
             multiple: false
             required: false
             hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -8019,7 +8049,7 @@ collections:
             name: rodzaj
             widget: select
             options:
-            - label: Porozmawiaj z Arthurem (okienko z formularzem rozmowy)
+            - label: Porozmawiaj z Arthurem (formularz w Panelu klienta)
               value: glowne
             - label: Umów mamie próbne arthurozmowy (zamówienie)
               value: zakupowe
@@ -8474,6 +8504,8 @@ collections:
               value: /prywatnosc
             - label: Pliki cookie
               value: /pliki-cookie
+            - label: Odstąp od umowy
+              value: /odstapienie
             multiple: false
             required: false
             hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -8494,7 +8526,7 @@ collections:
             name: rodzaj
             widget: select
             options:
-            - label: Porozmawiaj z Arthurem (okienko z formularzem rozmowy)
+            - label: Porozmawiaj z Arthurem (formularz w Panelu klienta)
               value: glowne
             - label: Umów mamie próbne arthurozmowy (zamówienie)
               value: zakupowe
@@ -9080,6 +9112,8 @@ collections:
               value: /prywatnosc
             - label: Pliki cookie
               value: /pliki-cookie
+            - label: Odstąp od umowy
+              value: /odstapienie
             multiple: false
             required: false
             hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -9100,7 +9134,7 @@ collections:
             name: rodzaj
             widget: select
             options:
-            - label: Porozmawiaj z Arthurem (okienko z formularzem rozmowy)
+            - label: Porozmawiaj z Arthurem (formularz w Panelu klienta)
               value: glowne
             - label: Umów mamie próbne arthurozmowy (zamówienie)
               value: zakupowe
@@ -9555,6 +9589,8 @@ collections:
               value: /prywatnosc
             - label: Pliki cookie
               value: /pliki-cookie
+            - label: Odstąp od umowy
+              value: /odstapienie
             multiple: false
             required: false
             hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -9575,7 +9611,7 @@ collections:
             name: rodzaj
             widget: select
             options:
-            - label: Porozmawiaj z Arthurem (okienko z formularzem rozmowy)
+            - label: Porozmawiaj z Arthurem (formularz w Panelu klienta)
               value: glowne
             - label: Umów mamie próbne arthurozmowy (zamówienie)
               value: zakupowe
@@ -10161,6 +10197,8 @@ collections:
               value: /prywatnosc
             - label: Pliki cookie
               value: /pliki-cookie
+            - label: Odstąp od umowy
+              value: /odstapienie
             multiple: false
             required: false
             hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -10181,7 +10219,7 @@ collections:
             name: rodzaj
             widget: select
             options:
-            - label: Porozmawiaj z Arthurem (okienko z formularzem rozmowy)
+            - label: Porozmawiaj z Arthurem (formularz w Panelu klienta)
               value: glowne
             - label: Umów mamie próbne arthurozmowy (zamówienie)
               value: zakupowe
@@ -10636,6 +10674,8 @@ collections:
               value: /prywatnosc
             - label: Pliki cookie
               value: /pliki-cookie
+            - label: Odstąp od umowy
+              value: /odstapienie
             multiple: false
             required: false
             hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -10656,7 +10696,7 @@ collections:
             name: rodzaj
             widget: select
             options:
-            - label: Porozmawiaj z Arthurem (okienko z formularzem rozmowy)
+            - label: Porozmawiaj z Arthurem (formularz w Panelu klienta)
               value: glowne
             - label: Umów mamie próbne arthurozmowy (zamówienie)
               value: zakupowe
@@ -11078,6 +11118,8 @@ collections:
             value: /prywatnosc
           - label: Pliki cookie
             value: /pliki-cookie
+          - label: Odstąp od umowy
+            value: /odstapienie
           multiple: false
           required: false
           hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -11395,6 +11437,8 @@ collections:
               value: /prywatnosc
             - label: Pliki cookie
               value: /pliki-cookie
+            - label: Odstąp od umowy
+              value: /odstapienie
             multiple: false
             required: false
             hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -11415,7 +11459,7 @@ collections:
             name: rodzaj
             widget: select
             options:
-            - label: Porozmawiaj z Arthurem (okienko z formularzem rozmowy)
+            - label: Porozmawiaj z Arthurem (formularz w Panelu klienta)
               value: glowne
             - label: Umów mamie próbne arthurozmowy (zamówienie)
               value: zakupowe
@@ -12019,6 +12063,8 @@ collections:
             value: /prywatnosc
           - label: Pliki cookie
             value: /pliki-cookie
+          - label: Odstąp od umowy
+            value: /odstapienie
           multiple: false
           required: false
           hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -12039,7 +12085,7 @@ collections:
           name: rodzaj
           widget: select
           options:
-          - label: Porozmawiaj z Arthurem (okienko z formularzem rozmowy)
+          - label: Porozmawiaj z Arthurem (formularz w Panelu klienta)
             value: glowne
           - label: Umów mamie próbne arthurozmowy (zamówienie)
             value: zakupowe
@@ -12461,6 +12507,8 @@ collections:
             value: /prywatnosc
           - label: Pliki cookie
             value: /pliki-cookie
+          - label: Odstąp od umowy
+            value: /odstapienie
           multiple: false
           required: false
           hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -12481,7 +12529,7 @@ collections:
           name: rodzaj
           widget: select
           options:
-          - label: Porozmawiaj z Arthurem (okienko z formularzem rozmowy)
+          - label: Porozmawiaj z Arthurem (formularz w Panelu klienta)
             value: glowne
           - label: Umów mamie próbne arthurozmowy (zamówienie)
             value: zakupowe
@@ -12806,6 +12854,8 @@ singletons:
           value: /prywatnosc
         - label: Pliki cookie
           value: /pliki-cookie
+        - label: Odstąp od umowy
+          value: /odstapienie
         multiple: false
         required: false
         hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -13025,6 +13075,8 @@ singletons:
         value: /prywatnosc
       - label: Pliki cookie
         value: /pliki-cookie
+      - label: Odstąp od umowy
+        value: /odstapienie
       multiple: false
       required: false
       hint: Strona albo rozdział. Nowy rozdział pojawi się na liście po przebudowie konfiguracji panelu.
@@ -13112,7 +13164,7 @@ singletons:
     collapsed: true
     required: false
     fields:
-    - label: Porozmawiaj z Arthurem (otwiera okienko rozmowy)
+    - label: Porozmawiaj z Arthurem (formularz w Panelu klienta)
       name: glowne
       widget: object
       collapsed: true
@@ -13122,6 +13174,11 @@ singletons:
         name: przycisk
         widget: string
         required: false
+      - label: Adres formularza rozmowy
+        name: adres
+        widget: string
+        required: false
+        hint: Formularz w Panelu klienta. Bez adresu przycisk jest nieaktywny.
       - label: Objaśnienie pod przyciskiem
         name: dopisek
         widget: text
@@ -13157,79 +13214,6 @@ singletons:
         widget: string
         required: false
     hint: Trzy przyciski witryny. Strony wybierają, który pokazać.
-  - label: Okienko „Porozmawiaj z Arthurem”
-    name: okno_rozmowy
-    widget: object
-    collapsed: true
-    required: false
-    fields:
-    - label: Tytuł
-      name: tytul
-      widget: string
-      required: false
-    - label: Wstęp
-      name: wstep
-      widget: text
-      required: false
-    - label: 'Pole: imię'
-      name: pole_imie
-      widget: string
-      required: false
-      hint: Arthur zwraca się do tej osoby po imieniu.
-    - label: 'Pole: numer'
-      name: pole_numer
-      widget: string
-      required: false
-    - label: 'Pole: e-mail'
-      name: pole_email
-      widget: string
-      required: false
-      hint: Na ten adres po rozmowie idzie link do zamówienia i najwyżej dwa przypomnienia (po 3 i po 5 dniach).
-    - label: Pytanie o porę
-      name: pytanie_kiedy
-      widget: string
-      required: false
-    - label: 'Opcja: teraz'
-      name: opcja_teraz
-      widget: string
-      required: false
-    - label: 'Opcja: termin'
-      name: opcja_termin
-      widget: string
-      required: false
-    - label: 'Pole: data'
-      name: pole_data
-      widget: string
-      required: false
-    - label: 'Pole: godzina'
-      name: pole_godzina
-      widget: string
-      required: false
-    - label: Przycisk
-      name: przycisk
-      widget: string
-      required: false
-    - label: Potwierdzenie
-      name: potwierdzenie
-      widget: text
-      required: false
-    - label: Komunikat błędu
-      name: blad
-      widget: text
-      required: false
-    - label: Zgoda na telefon i e-mail (pole wyboru, obowiązkowe)
-      name: zgoda
-      widget: text
-      required: false
-      hint: 'Warunek rozmowy: telefon od Arthura, a po rozmowie e-mail z linkiem do zamówienia i najwyżej dwa przypomnienia
-        (Oferta, rozdz. 3.8 i 11.9). Zmieniamy tylko razem z polityką prywatności.'
-    - label: Osobna zgoda na informacje o ofercie (pole wyboru, nieobowiązkowe)
-      name: zgoda_oferta
-      widget: text
-      required: false
-      hint: 'Marketing bezpośredni: osobne pole, niezaznaczone z góry (Oferta, rozdz. 11.9). Zmieniamy tylko razem
-        z polityką prywatności.'
-    hint: Okienko jest nieaktywne do oceny skutków dla ochrony danych (Z6) i polityki prywatności.
   - label: Okienko „Napisz do nas”
     name: okno_kontaktu
     widget: object

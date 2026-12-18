@@ -197,11 +197,10 @@ const ustawienia = defineCollection({
       wiecej: z.string(),
     }),
     wezwania: z.object({
-      glowne: z.object({ przycisk: z.string(), dopisek: z.string().nullish() }),
+      glowne: z.object({ przycisk: z.string(), adres: z.string().nullish(), dopisek: z.string().nullish() }),
       zakupowe: z.object({ przycisk: z.string(), adres: z.string(), dopisek: z.string().nullish() }),
       napisz: z.object({ przycisk: z.string() }),
     }),
-    okno_rozmowy: okno,
     okno_kontaktu: okno,
     pakiety: z.object({
       waluta: z.string(),
