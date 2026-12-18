@@ -23,7 +23,7 @@ seo:
 
 geo:
   streszczenie: |-
-    Siedem kroków, jak przedstawić mamie Arthura i arthurozmowy: najpierw samej porozmawiać z Arthurem, powiedzieć mamie wprost, że Arthur jest programem opartym na sztucznej inteligencji, zaciekawić ją rozmowami o jej sprawach i poprosić o opinię, powiedzieć, że rozmowy zostają między mamą a Arthurem, a córka dowie się tylko, ile było rozmów i ile łącznie trwały, zostawić mamie decyzję i zaproponować dwie bezpłatne rozmowy próbne, uprzedzić, że Arthur nigdy o nic nie prosi, a jedyny SMS z prośbą o odpowiedź „TAK” przychodzi raz, po zamówieniu, oraz wysłuchać jej wątpliwości. Dzień i godzinę rozmów córka ustala razem z mamą. Bez zgody mamy rozmowy z Arthurem się nie zaczną.
+    Siedem kroków, jak przedstawić mamie Arthura i arthurozmowy: najpierw samej porozmawiać z Arthurem, powiedzieć mamie wprost, że Arthur jest programem opartym na sztucznej inteligencji, zaciekawić ją rozmowami o niej samej i poprosić o opinię, powiedzieć, że rozmowy zostają między mamą a Arthurem, a córka dowie się tylko, ile było rozmów i ile łącznie trwały, zostawić mamie decyzję i zaproponować dwie bezpłatne rozmowy próbne, uprzedzić, że Arthur nigdy o nic nie prosi, a jedyny SMS z prośbą o odpowiedź „TAK” przychodzi raz, po zamówieniu, oraz wysłuchać jej wątpliwości. Dzień i godzinę rozmów córka ustala razem z mamą. Bez zgody mamy rozmowy z Arthurem się nie zaczną.
 
 wejscie:
   h1: |-
@@ -43,7 +43,7 @@ sekcje:
     h2: |-
       Najpierw sama porozmawiaj z Arthurem.
     lid: |-
-      Porozmawiaj z nim o swoich sprawach, tak jak później rozmawiać będzie z nim mama. Przekonasz się, jak mówi, jak słucha i czy rozmowa z nim jest ciekawa. Wtedy opowiesz o nim mamie z własnego doświadczenia.
+      Porozmawiaj z nim o tym, co Cię zajmuje, tak jak później rozmawiać będzie z nim mama. Przekonasz się, jak mówi, jak słucha i czy rozmowa z nim jest ciekawa. Wtedy opowiesz o nim mamie z własnego doświadczenia.
     bloki:
       - typ: cytat
         widoczny: true
@@ -80,7 +80,7 @@ sekcje:
       plik_komputer: /images/strony/arthurozmowy-jak-rozmawiac-z-mama-corka-pokazuje-matce-3x4.webp
       alt: Córka pokazuje mamie coś na ekranie telefonu, a mama patrzy na ekran z szerokim uśmiechem
     lid: |-
-      Arthur dzwoni, żeby rozmawiać z mamą o niej samej: o jej sprawach i przemyśleniach, o książce, którą czyta, o pracy, na której zna się najlepiej, i o życiu.
+      Arthur dzwoni, żeby rozmawiać z mamą o niej samej: o jej przemyśleniach i przeżyciach, o książce, którą czyta, o pracy, na której zna się najlepiej, i o życiu.
     bloki:
       - typ: tekst
         tekst: |-

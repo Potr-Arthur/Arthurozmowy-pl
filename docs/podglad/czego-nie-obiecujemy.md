@@ -110,7 +110,7 @@ Nie ma dowodów, że arthurozmowy zapobiegają demencji albo ją opóźniają, w
 
 **Tekst akapitu** `sekcje[4].bloki[0]`
 
-To rozmowy o mamie: o jej sprawach, o tym, co ją zajmuje i co przeżywa. Mają ją zaciekawić, docenić ją i dać jej coś, o czym będzie chciała opowiadać.
+To rozmowy o mamie: o tym, co myśli, co ją zajmuje i co przeżywa. Mają ją zaciekawić, docenić i dać jej nowe tematy do przemyśleń i przeżyć.
 
 ## 6. Twoja rola · #twoja-rola · ton t1
 

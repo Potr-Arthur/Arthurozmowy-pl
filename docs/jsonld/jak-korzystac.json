@@ -25,7 +25,7 @@
       "@id": "https://arthurozmowy.pl/#usluga",
       "name": "arthurozmowy",
       "serviceType": "Rozmowy telefoniczne z programem AI",
-      "description": "Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym na sztucznej inteligencji, stworzonym pod okiem ekspertki od komunikacji z osobami starszymi. Arthur rozmawia o sprawach swojej rozmówczyni według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki.",
+      "description": "Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym na sztucznej inteligencji, stworzonym pod okiem ekspertki od komunikacji z osobami starszymi. Arthur rozmawia ze swoją rozmówczynią o tym, co myśli i przeżywa, według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki.",
       "provider": {
         "@id": "https://arthurozmowy.pl/#organizacja"
       },

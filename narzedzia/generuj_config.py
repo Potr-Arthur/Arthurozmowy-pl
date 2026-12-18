@@ -339,7 +339,7 @@ def pola_strony(szablon):
     return pola
 
 STRONY = [
-    ("strona-glowna", "Jej sprawy (strona główna)", "glowna", "/"),
+    ("strona-glowna", "Strona główna", "glowna", "/"),
     ("o-nas", "O nas", "podstrona", "/o-nas"),
     ("jak-dziala-arthur", "Jak działa Arthur", "podstrona", "/jak-dziala-arthur"),
     ("sezony", "Sezony", "podstrona", "/sezony"),
@@ -361,7 +361,7 @@ POLA_KAMPANII = [
     s("nazwa_robocza", "Nazwa robocza", required=True,
       hint="Widać ją tylko w panelu, np. „Google Ads · listopad · rozmowy o książkach”."),
     s("adres", "Adres strony", required=True,
-      hint="Część adresu po arthurozmowy.pl/, np. mama-ma-swoje-sprawy. Po starcie kampanii go nie zmieniaj, "
+      hint="Część adresu po arthurozmowy.pl/, np. mama-ma-nowe-tematy. Po starcie kampanii go nie zmieniaj, "
            "bo prowadzą na niego reklamy. Nie może powtarzać adresu innej strony.",
       pattern=["^[a-z0-9]+(-[a-z0-9]+)*$", "Małe litery bez polskich znaków, cyfry i łącznik"]),
     obj("strona", "Nazwa strony i układ wejścia", collapsed=False, fields=[

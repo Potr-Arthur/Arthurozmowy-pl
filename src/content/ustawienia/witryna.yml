@@ -10,7 +10,7 @@ marka:
   jezyk: pl-PL
   # Definicja, słowo w słowo ta sama w odpowiedzi „Czym są arthurozmowy?”, w danych strukturalnych i w llms.txt (GEO).
   definicja: |-
-    Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym na sztucznej inteligencji, stworzonym pod okiem ekspertki od komunikacji z osobami starszymi. Arthur rozmawia o sprawach swojej rozmówczyni według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki.
+    Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym na sztucznej inteligencji, stworzonym pod okiem ekspertki od komunikacji z osobami starszymi. Arthur rozmawia ze swoją rozmówczynią o tym, co myśli i przeżywa, według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki.
   # Logo dwuwierszowe „Arthur / ozmowy” z gradientem (19.11.2026). Wektor bez obrazów w środku, przycięty do liter.
   logo:
     plik: /images/marka/arthur-logo.svg
@@ -70,7 +70,7 @@ wezwania:
     przycisk: Umów mamie próbne arthurozmowy
     adres: https://app.arthurozmowy.pl/umowa/   # kreator w Panelu klienta (wersja robocza za hasłem)
     # Druga linia zatwierdzonego wezwania (Księga, rozdz. 18). Pokazujemy ją tylko w sekcji ceny (objasnienie: true).
-    dopisek: Zobacz, ile będzie miała Ci po nich do opowiedzenia.
+    dopisek: Przekonasz się, ile nowego będzie miała Ci do powiedzenia.
   napisz:
     # Otwiera okienko „Napisz do nas” (okno_kontaktu).
     przycisk: Napisz do nas

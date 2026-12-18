@@ -37,11 +37,11 @@ Arthurozmowy
 
 ### Czym są arthurozmowy?  `baza:czym-sa-arthurozmowy`
 
-Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym na sztucznej inteligencji, stworzonym pod okiem ekspertki od komunikacji z osobami starszymi. Arthur rozmawia o sprawach swojej rozmówczyni według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki. Dzwoni do mamy co tydzień, o stałej porze, którą ustalacie razem.
+Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym na sztucznej inteligencji, stworzonym pod okiem ekspertki od komunikacji z osobami starszymi. Arthur rozmawia ze swoją rozmówczynią o tym, co myśli i przeżywa, według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki. Dzwoni do mamy co tydzień, o stałej porze, którą ustalacie razem.
 
 ### Jaką korzyść odniesie mama dzięki rozmowom z Arthurem?  `baza:jaka-korzysc-odniesie-mama`
 
-Mama znów będzie miała coś ciekawego do przeżywania, nad czym się zastanawiać i o czym opowiadać. Dzięki eksperckiej metodzie Arthur rozmawia z nią zajmująco, doceniając ją i wzmacniając jej poczucie wartości.
+Mama będzie miała nowe tematy do przemyśleń i przeżyć, także w czasie, który spędza sama. Dzięki eksperckiej metodzie Arthur rozmawia z nią zajmująco, doceniając ją i wzmacniając jej poczucie wartości.
 
 **Link wewnętrzny:** Jak działa Arthur → /jak-dziala-arthur
 
@@ -63,7 +63,7 @@ Arthur tylko rozmawia, więc nie zastąpi pomocy w domu, przycisku SOS ani lekar
 
 ### Czym arthurozmowy różnią się od teleopieki i opaski SOS?  `baza:arthurozmowy-a-teleopieka`
 
-Opaska SOS i teleopieka służą do wezwania pomocy w nagłej sytuacji, a arthurozmowy to regularne, ciekawe rozmowy o sprawach mamy. Jeśli najbardziej boisz się wypadku w domu, mama potrzebuje opaski, bo tej potrzeby Arthur nie zaspokoi. Wiele gmin daje ją bezpłatnie osobom od 60 lat, a operatorzy komórkowi oferują ją w abonamencie.
+Opaska SOS i teleopieka służą do wezwania pomocy w nagłej sytuacji, a arthurozmowy to regularne, ciekawe rozmowy o tym, co mama myśli i przeżywa. Jeśli najbardziej boisz się wypadku w domu, mama potrzebuje opaski, bo tej potrzeby Arthur nie zaspokoi. Wiele gmin daje ją bezpłatnie osobom od 60 lat, a operatorzy komórkowi oferują ją w abonamencie.
 
 **Link wewnętrzny:** Nagłe zdarzenia → /czego-nie-obiecujemy#nagle-zdarzenia
 
@@ -113,7 +113,7 @@ Mama i Ty
 
 ### Mama mieszka sama i coraz rzadziej z kimś rozmawia. Co mogę zrobić?  `baza:mama-mieszka-sama`
 
-Pomóż mamie mieć więcej ciekawych rozmów o jej sprawach: umówcie się na stałe telefony, poproś bliskich o regularny kontakt albo zaproponuj jej arthurozmowy. Ważne, żeby rozmowy dotyczyły tego, co mamę zajmuje, czym żyje i co myśli, a nie tylko leków i zakupów. Arthur uzupełni codzienność mamy o takie właśnie rozmowy, ale nie zastąpi jej bliskich czy fizycznej opieki.
+Pomóż mamie mieć więcej ciekawych rozmów: umówcie się na stałe telefony, poproś bliskich o regularny kontakt albo zaproponuj jej arthurozmowy. Ważne, żeby rozmowy dotyczyły tego, co mamę zajmuje, czym żyje i co myśli, a nie tylko leków i zakupów. Arthur uzupełni codzienność mamy o takie właśnie rozmowy, ale nie zastąpi jej bliskich czy fizycznej opieki.
 
 ### Czy arthurozmowy są dla mamy, która zaczyna zapominać?  `baza:mama-zapomina`
 

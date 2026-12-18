@@ -64,7 +64,7 @@ sekcje:
     bloki:
       - typ: tekst
         tekst: |-
-          Porozmawiaj z Arthurem chwilę o swoich sprawach, tak jak rozmawiać będzie z nim mama, i oceń, jak mówi i jak słucha. Arthur tylko rozmawia, więc sprawy abonamentu i płatności załatwiasz w Panelu klienta albo z asystentem AI arthurozmów, a nie z Arthurem.
+          Porozmawiaj z Arthurem chwilę o tym, co Cię zajmuje, tak jak rozmawiać będzie z nim mama, i oceń, jak mówi i jak słucha. Arthur tylko rozmawia, więc sprawy abonamentu i płatności załatwiasz w Panelu klienta albo z asystentem AI arthurozmów, a nie z Arthurem.
       - typ: wezwanie
         rodzaj: glowne
         objasnienie: false
