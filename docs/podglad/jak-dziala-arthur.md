@@ -29,7 +29,7 @@ Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym 
 
 **Tekst akapitu** `wejscie.bloki[0]`
 
-Arthur rozmawia o sprawach swojej rozmówczyni według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki. Dzięki naszej metodzie rozmawia z mamą w ciekawy, inspirujący sposób, doceniając ją jako dorosłą osobę z własnymi zainteresowaniami, poglądami i doświadczeniem.
+Arthur rozmawia ze swoją rozmówczynią o tym, co myśli i przeżywa, według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki. Dzięki naszej metodzie rozmawia z mamą w ciekawy, inspirujący sposób, doceniając ją jako dorosłą osobę z własnymi zainteresowaniami, poglądami i doświadczeniem.
 
 **Voice aside** `wejscie.bloki[1]`
 
@@ -53,7 +53,7 @@ Arthur dzwoni na zwykły telefon komórkowy mamy. Niczego na nim nie instalujeci
 
 Wybrać można dowolną porę każdego dnia tygodnia: późny wieczór, niedzielny poranek czy święto. Stały termin porządkuje mamie dzień i tydzień. Mama wie, kiedy Arthur zadzwoni, i może wcześniej pomyśleć i przygotować się do rozmowy.
 
-W każdym tygodniu ma do dyspozycji rozmowę pełną, około 30 minut na swoje tematy i sprawy. W wyższych pakietach dochodzą krótsze rozmowy podtrzymujące, w których Arthur nawiązuje do codziennych spraw, którymi mama żyła ostatnio. Każdą rozmowę mama może skończyć, kiedy zechce, a gdy termin przestanie jej odpowiadać, łatwo go zmienisz, bez opłat.
+W każdym tygodniu ma do dyspozycji rozmowę pełną, około 30 minut na swoje tematy i przemyślenia. W wyższych pakietach dochodzą krótsze rozmowy podtrzymujące, w których Arthur nawiązuje do tego, czym mama żyła ostatnio. Każdą rozmowę mama może skończyć, kiedy zechce, a gdy termin przestanie jej odpowiadać, łatwo go zmienisz, bez opłat.
 
 **Voice aside** `sekcje[0].bloki[1]`
 
@@ -109,7 +109,7 @@ Arthur zawsze pamięta, o czym rozmawiali, i wraca do tego, co dla mamy jest wa�
 
 **Lid H2** `sekcje[2].lid`
 
-Wraca do ludzi z jej opowieści i do spraw, na których mama zna się najlepiej, także z jej pracy zawodowej czy osobistego doświadczenia. Chętnie pyta ją o zdanie, bo docenia jej wiedzę.
+Wraca do ludzi z jej opowieści i do tematów, na których mama zna się najlepiej, także z jej pracy zawodowej czy osobistego doświadczenia. Chętnie pyta ją o zdanie, bo docenia jej wiedzę.
 
 **Tekst akapitu** `sekcje[2].bloki[0]`
 
@@ -134,7 +134,7 @@ Rozmowy należą wyłącznie do mamy. Nie dostajesz ich zapisu ani streszczeń.
 
 **Lid H2** `sekcje[3].lid`
 
-Arthur pamięta sprawy mamy i tematy tylko po to, żeby łatwo do nich wracać. Nigdy nikomu ich nie przekazuje, nawet Tobie: ani jej słów, ani tematów rozmów czy sezonu.
+Arthur pamięta wątki i tematy mamy tylko po to, żeby łatwo do nich wracać. Nigdy nikomu ich nie przekazuje, nawet Tobie: ani jej słów, ani tematów rozmów czy sezonu.
 
 **Tekst akapitu** `sekcje[3].bloki[0]`
 

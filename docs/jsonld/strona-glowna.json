@@ -5,8 +5,8 @@
       "@type": "WebPage",
       "@id": "https://arthurozmowy.pl/#strona",
       "url": "https://arthurozmowy.pl/",
-      "name": "Arthurozmowy – rozmowy telefoniczne z mamą o jej sprawach",
-      "description": "Arthur dzwoni do Twojej mamy co tydzień, w stałym terminie, i rozmawia z nią o jej sprawach według eksperckiej metody. Dwie pierwsze rozmowy są bezpłatne.",
+      "name": "Arthurozmowy – rozmowy telefoniczne z mamą o niej samej",
+      "description": "Arthur dzwoni do Twojej mamy co tydzień, w stałym terminie, i rozmawia z nią o tym, co myśli i przeżywa. Dwie pierwsze rozmowy są bezpłatne.",
       "inLanguage": "pl-PL",
       "isPartOf": {
         "@id": "https://arthurozmowy.pl/#witryna"
@@ -62,7 +62,7 @@
       "@id": "https://arthurozmowy.pl/#usluga",
       "name": "arthurozmowy",
       "serviceType": "Rozmowy telefoniczne z programem AI",
-      "description": "Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym na sztucznej inteligencji, stworzonym pod okiem ekspertki od komunikacji z osobami starszymi. Arthur rozmawia o sprawach swojej rozmówczyni według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki.",
+      "description": "Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym na sztucznej inteligencji, stworzonym pod okiem ekspertki od komunikacji z osobami starszymi. Arthur rozmawia ze swoją rozmówczynią o tym, co myśli i przeżywa, według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki.",
       "provider": {
         "@id": "https://arthurozmowy.pl/#organizacja"
       },

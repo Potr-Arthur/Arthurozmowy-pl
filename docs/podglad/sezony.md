@@ -5,7 +5,7 @@
 ## Metryczka warstwy wyszukiwarki
 
 - **Tytuł strony (58 zn.):** Sezony rozmów z Arthurem – każdy inspirowany nowym tematem  `seo.tytul`
-- **Opis w wynikach (155 zn.):** Rozmowy Arthur dzieli na sezony. Każdy przynosi mamie nowy temat do przeżywania, przemyślenia i opowiadania, a potem mama decyduje, o czym rozmawiać dalej.  `seo.opis`
+- **Opis w wynikach (136 zn.):** Rozmowy Arthur dzieli na sezony. Każdy przynosi mamie nowy temat do przemyśleń i przeżyć, a potem mama decyduje, o czym rozmawiać dalej.  `seo.opis`
 - **Obraz do udostępniania:** `/images/og/arthurozmowy-og-glowna.jpg` · alt: Mama o siwych włosach z uśmiechem opowiada coś przez telefon  `seo.obraz_og`
 - **Dane dla wyszukiwarek:** WebPage, BreadcrumbList  `seo.schemat`
 - **W wyszukiwarkach:** tak  `seo.indeksuj`
@@ -25,7 +25,7 @@ Sezony – dzięki nim rozmowy z Arthurem nie powszednieją.
 
 **Lid H1** `wejscie.lid`
 
-Każdy sezon przynosi mamie inspirację nowymi tematami, a z nimi coś nowego do przeżywania, przemyśleń i opowiadania. Dzięki inwencji Arthura w życiu mamy pojawiają się też tematy, nad którymi wcześniej nigdy się nie zastanawiała.
+Każdy sezon przynosi mamie inspirację nowymi tematami do przemyśleń i przeżyć. Dzięki inwencji Arthura w życiu mamy pojawiają się też tematy, nad którymi wcześniej nigdy się nie zastanawiała.
 
 ## 1. Czym są sezony · #czym-sa-sezony · ton t2
 

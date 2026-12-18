@@ -9,7 +9,7 @@
 - **Obraz do udostępniania:** `/images/og/arthurozmowy-og-mama-portret-usmiech.jpg` · alt: Mama o siwych włosach, w błękitnej jedwabnej bluzce, lekko się uśmiecha, patrząc prosto w obiektyw  `seo.obraz_og`
 - **Dane dla wyszukiwarek:** HowTo, BreadcrumbList  `seo.schemat`
 - **W wyszukiwarkach:** tak  `seo.indeksuj`
-- **Streszczenie dla AI:** Siedem kroków, jak przedstawić mamie Arthura i arthurozmowy: najpierw samej porozmawiać z Arthurem, powiedzieć mamie wprost, że Arthur jest programem opartym na sztucznej inteligencji, zaciekawić ją rozmowami o jej sprawach i poprosić o opinię, powiedzieć, że rozmowy zostają między mamą a Arthurem, a córka dowie się tylko, ile było rozmów i ile łącznie trwały, zostawić mamie decyzję i zaproponować dwie bezpłatne rozmowy próbne, uprzedzić, że Arthur nigdy o nic nie prosi, a jedyny SMS z prośbą o odpowiedź „TAK” przychodzi raz, po zamówieniu, oraz wysłuchać jej wątpliwości. Dzień i godzinę rozmów córka ustala razem z mamą. Bez zgody mamy rozmowy z Arthurem się nie zaczną.  `geo.streszczenie`
+- **Streszczenie dla AI:** Siedem kroków, jak przedstawić mamie Arthura i arthurozmowy: najpierw samej porozmawiać z Arthurem, powiedzieć mamie wprost, że Arthur jest programem opartym na sztucznej inteligencji, zaciekawić ją rozmowami o niej samej i poprosić o opinię, powiedzieć, że rozmowy zostają między mamą a Arthurem, a córka dowie się tylko, ile było rozmów i ile łącznie trwały, zostawić mamie decyzję i zaproponować dwie bezpłatne rozmowy próbne, uprzedzić, że Arthur nigdy o nic nie prosi, a jedyny SMS z prośbą o odpowiedź „TAK” przychodzi raz, po zamówieniu, oraz wysłuchać jej wątpliwości. Dzień i godzinę rozmów córka ustala razem z mamą. Bez zgody mamy rozmowy z Arthurem się nie zaczną.  `geo.streszczenie`
 
 ## Wejście
 
@@ -35,7 +35,7 @@ Najpierw sama porozmawiaj z Arthurem.
 
 **Lid H2** `sekcje[0].lid`
 
-Porozmawiaj z nim o swoich sprawach, tak jak później rozmawiać będzie z nim mama. Przekonasz się, jak mówi, jak słucha i czy rozmowa z nim jest ciekawa. Wtedy opowiesz o nim mamie z własnego doświadczenia.
+Porozmawiaj z nim o tym, co Cię zajmuje, tak jak później rozmawiać będzie z nim mama. Przekonasz się, jak mówi, jak słucha i czy rozmowa z nim jest ciekawa. Wtedy opowiesz o nim mamie z własnego doświadczenia.
 
 **Karta cytatu** `sekcje[0].bloki[0]`
 
@@ -75,7 +75,7 @@ Nie mów mamie „to dla twojego dobra”. Powiedz „to cię zaciekawi”.
 
 **Lid H2** `sekcje[2].lid`
 
-Arthur dzwoni, żeby rozmawiać z mamą o niej samej: o jej sprawach i przemyśleniach, o książce, którą czyta, o pracy, na której zna się najlepiej, i o życiu.
+Arthur dzwoni, żeby rozmawiać z mamą o niej samej: o jej przemyśleniach i przeżyciach, o książce, którą czyta, o pracy, na której zna się najlepiej, i o życiu.
 
 **Tekst akapitu** `sekcje[2].bloki[0]`
 

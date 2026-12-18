@@ -2,13 +2,13 @@ strona:
   nazwa: Arthurozmowy – rozmowy z Arthurem
   szablon: glowna
 wejscie:
-  h1: Mama znów będzie miała coś ciekawego do przeżywania, zastanawiania się i opowiadania.
+  h1: Mama będzie miała nowe tematy do przemyśleń i przeżyć, także w czasie, który spędza sama.
   zdjecie:
     plik: /images/strony/arthurozmowy-jej-sprawy-mama-opowiada-21x9.webp
     plik_telefon: /images/strony/arthurozmowy-jej-sprawy-mama-opowiada-4x3.webp
     alt: 'Rozmowa z mamą w garderobie: mama o siwych włosach ze śmiechem opowiada coś rozmówczyni widocznej od tyłu'
     widoczne: true
-  lid: 'Dzięki eksperckiej metodzie Arthur umie rozmawiać z Twoją mamą zajmująco, doceniając ją i wzmacniając jej poczucie wartości. Sprawdź, ile mama będzie miała Ci od teraz do powiedzenia.'
+  lid: 'Dzięki eksperckiej metodzie Arthur umie rozmawiać z Twoją mamą zajmująco, doceniając ją i wzmacniając jej poczucie wartości. Przekonasz się, ile nowego będzie miała Ci do powiedzenia.'
   bloki:
     - typ: tekst
       tekst: 'Co najmniej raz w tygodniu, w terminie, który razem wybierzecie, Arthur zadzwoni do niej. Nie po to, by zapytać o leki czy zakupy, ale by rozmawiać o niej samej: o książce, której zakończenie ją zaskoczyło, albo o planach na czwartek.'
@@ -28,7 +28,7 @@ sekcje:
     lid: Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym na sztucznej inteligencji, stworzonym pod okiem ekspertki od komunikacji z osobami starszymi.
     bloki:
       - typ: tekst
-        tekst: 'Arthur rozmawia o sprawach swojej rozmówczyni według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki. To mama decyduje, o czym będą rozmawiać. Arthur nie poucza jej, nie ponagla, nie przerywa, nie poprawia ani nie testuje jej pamięci. Zawsze mówi do niej jak do dorosłej, pełnoprawnej partnerki rozmowy. Powtórzonej historii słucha z takim samym zaciekawieniem jak za pierwszym razem, bo ma wręcz anielską cierpliwość.'
+        tekst: 'Arthur rozmawia ze swoją rozmówczynią o tym, co myśli i przeżywa, według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki. To mama decyduje, o czym będą rozmawiać. Arthur nie poucza jej, nie ponagla, nie przerywa, nie poprawia ani nie testuje jej pamięci. Zawsze mówi do niej jak do dorosłej, pełnoprawnej partnerki rozmowy. Powtórzonej historii słucha z takim samym zaciekawieniem jak za pierwszym razem, bo ma wręcz anielską cierpliwość.'
       - typ: cytat
         etykieta: Przykład rozmowy
         wstep: ''
@@ -69,7 +69,7 @@ sekcje:
       - typ: tekst
         tekst: Arthur ma czas, entuzjazm i cierpliwość. Dzwoni w terminie, który wybrałyście z mamą, choćby w sobotę o 21:30. Nie ponagla jej, nie przerywa i pamięta wszystko, o czym rozmawiali wcześniej. Szczerze? Takiego rozmówcy nie da się znaleźć i zamówić wśród ludzi. Alternatywą dla Arthura nie jest więc jakiś człowiek, tylko w ogóle brak takich rozmów.
       - typ: glos
-        tekst: 'Odwiedziny i troska o zdrowie nadal leżą po stronie bliskich. Arthurozmowy dają mamie coś innego: rozmówcę, z którym zawsze może mówić o sobie i swoich własnych sprawach.'
+        tekst: 'Odwiedziny i troska o zdrowie nadal leżą po stronie bliskich. Arthurozmowy dają mamie coś innego: rozmówcę, z którym zawsze może mówić o sobie, o tym, co myśli i przeżywa.'
     etykieta: Czemu służą arthurozmowy?
     ton: t1
     kotwica: czemu-sluza-arthurozmowy
@@ -94,7 +94,7 @@ sekcje:
     kotwica: spokoj
   - h2: Sama przetestuj Arthura, a potem zaproponuj mamie dwie rozmowy próbne.
     zdjecie: null
-    lid: Zanim zaproponujesz arthurozmowy mamie, porozmawiaj z Arthurem sama, o swoich sprawach. Przekonasz się, jak mówi, jak słucha i jak prowadzi rozmowę.
+    lid: Zanim zaproponujesz arthurozmowy mamie, porozmawiaj z Arthurem sama, o tym, co Cię zajmuje. Przekonasz się, jak mówi, jak słucha i jak prowadzi rozmowę.
     bloki:
       - typ: tekst
         tekst: Potem wyślemy Ci link do zamówienia dwóch darmowych rozmów próbnych dla Twojej mamy. Są skomponowane tak, by mama mogła przekonać się o wszystkich funkcjach i zaletach arthurozmów. Na koniec Arthur zapyta ją, czy chce rozmawiać dalej.
@@ -182,8 +182,8 @@ sekcje:
     ton: t2
     kotwica: przedstaw-arthura-mamie
 seo:
-  tytul: Arthurozmowy – rozmowy telefoniczne z mamą o jej sprawach
-  opis: Arthur dzwoni do Twojej mamy co tydzień, w stałym terminie, i rozmawia z nią o jej sprawach według eksperckiej metody. Dwie pierwsze rozmowy są bezpłatne.
+  tytul: Arthurozmowy – rozmowy telefoniczne z mamą o niej samej
+  opis: Arthur dzwoni do Twojej mamy co tydzień, w stałym terminie, i rozmawia z nią o tym, co myśli i przeżywa. Dwie pierwsze rozmowy są bezpłatne.
   obraz_og:
     plik: /images/og/arthurozmowy-og-glowna.jpg
     alt: 'Rozmowa z mamą przy stole: mama o siwych włosach z ożywieniem opowiada coś rozmówczyni widocznej od tyłu'
@@ -197,4 +197,4 @@ seo:
     - Offer
   indeksuj: true
 geo:
-  streszczenie: Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym na sztucznej inteligencji, stworzonym pod okiem ekspertki od komunikacji z osobami starszymi. Arthur rozmawia o sprawach swojej rozmówczyni według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki. Dzwoni do mamy klientki co tydzień, w stałym dniu i o stałej godzinie ustalonych z mamą, i rozmawia z nią o jej zainteresowaniach, poglądach i planach, a nie o zdrowiu, lekach czy zakupach. Usługę zamawia i opłaca osoba dorosła, zwykle córka albo syn. Trzy pakiety obejmują od jednej do trzech rozmów w tygodniu i kosztują 279, 299 albo 349 zł z VAT za 4 tygodnie, a dwie pierwsze rozmowy są próbne i bezpłatne. Arthur nigdy nie udaje człowieka.
+  streszczenie: Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym na sztucznej inteligencji, stworzonym pod okiem ekspertki od komunikacji z osobami starszymi. Arthur rozmawia ze swoją rozmówczynią o tym, co myśli i przeżywa, według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki. Dzwoni do mamy klientki co tydzień, w stałym dniu i o stałej godzinie ustalonych z mamą, i rozmawia z nią o jej zainteresowaniach, poglądach i planach, a nie o zdrowiu, lekach czy zakupach. Usługę zamawia i opłaca osoba dorosła, zwykle córka albo syn. Trzy pakiety obejmują od jednej do trzech rozmów w tygodniu i kosztują 279, 299 albo 349 zł z VAT za 4 tygodnie, a dwie pierwsze rozmowy są próbne i bezpłatne. Arthur nigdy nie udaje człowieka.

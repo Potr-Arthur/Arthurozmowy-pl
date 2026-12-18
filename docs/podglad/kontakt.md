@@ -55,7 +55,7 @@ Chcesz bliżej poznać Arthura? Porozmawiaj z nim teraz.
 
 **Tekst akapitu** `sekcje[0].bloki[0]`
 
-Porozmawiaj z Arthurem chwilę o swoich sprawach, tak jak rozmawiać będzie z nim mama, i oceń, jak mówi i jak słucha. Arthur tylko rozmawia, więc sprawy abonamentu i płatności załatwiasz w Panelu klienta albo z asystentem AI arthurozmów, a nie z Arthurem.
+Porozmawiaj z Arthurem chwilę o tym, co Cię zajmuje, tak jak rozmawiać będzie z nim mama, i oceń, jak mówi i jak słucha. Arthur tylko rozmawia, więc sprawy abonamentu i płatności załatwiasz w Panelu klienta albo z asystentem AI arthurozmów, a nie z Arthurem.
 
 **Przycisk CTA** `sekcje[0].bloki[1]`
 

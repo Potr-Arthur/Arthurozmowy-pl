@@ -84,13 +84,13 @@ To, co mama mówi Arthurowi, zostaje między nimi.
 
 **Lid H2** `sekcje[1].lid`
 
-Arthur pamięta sprawy mamy po to, żeby do nich wracać w kolejnych rozmowach. Jej słów nikomu nie udostępnia, także Tobie. Widzisz tylko, ile rozmów było w ostatnich 4 tygodniach i ile łącznie trwały.
+Arthur pamięta, o czym mama mówiła, po to, żeby do tego wracać w kolejnych rozmowach. Jej słów nikomu nie udostępnia, także Tobie. Widzisz tylko, ile rozmów było w ostatnich 4 tygodniach i ile łącznie trwały.
 
 **Tekst akapitu** `sekcje[1].bloki[0]`
 
-Rozmów nie nagrywamy. Po każdej rozmowie Arthur uzupełnia krótki zapis spraw mamy, bez jej słów i bez informacji o zdrowiu, a zapis samej rozmowy usuwamy najpóźniej po 24 godzinach. Żaden człowiek rozmów nie słucha ani nie czyta, także ekspertka, która opracowała metodę. Dane przechowujemy na serwerach w Europejskim Obszarze Gospodarczym, oddzielonych od serwera tej strony.
+Rozmów nie nagrywamy. Po każdej rozmowie Arthur uzupełnia krótki zapis wątków, do których warto wrócić, bez słów mamy i bez informacji o zdrowiu, a zapis samej rozmowy usuwamy najpóźniej po 24 godzinach. Żaden człowiek rozmów nie słucha ani nie czyta, także ekspertka, która opracowała metodę. Dane przechowujemy na serwerach w Europejskim Obszarze Gospodarczym, oddzielonych od serwera tej strony.
 
-Po zakończeniu rozmów Arthur pamięta sprawy mamy jeszcze przez 3 miesiące, na wypadek Waszego powrotu. Potem je usuwamy, a na Twoją albo mamy prośbę robimy to wcześniej.
+Po zakończeniu rozmów Arthur pamięta, o czym mama mówiła, jeszcze przez 3 miesiące, na wypadek Waszego powrotu. Potem usuwamy ten zapis, a na Twoją albo mamy prośbę robimy to wcześniej.
 
 **Voice aside** `sekcje[1].bloki[1]`
 

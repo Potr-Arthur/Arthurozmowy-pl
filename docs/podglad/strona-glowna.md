@@ -4,12 +4,12 @@
 
 ## Metryczka warstwy wyszukiwarki
 
-- **Tytuł strony (57 zn.):** Arthurozmowy – rozmowy telefoniczne z mamą o jej sprawach  `seo.tytul`
-- **Opis w wynikach (154 zn.):** Arthur dzwoni do Twojej mamy co tydzień, w stałym terminie, i rozmawia z nią o jej sprawach według eksperckiej metody. Dwie pierwsze rozmowy są bezpłatne.  `seo.opis`
+- **Tytuł strony (55 zn.):** Arthurozmowy – rozmowy telefoniczne z mamą o niej samej  `seo.tytul`
+- **Opis w wynikach (140 zn.):** Arthur dzwoni do Twojej mamy co tydzień, w stałym terminie, i rozmawia z nią o tym, co myśli i przeżywa. Dwie pierwsze rozmowy są bezpłatne.  `seo.opis`
 - **Obraz do udostępniania:** `/images/og/arthurozmowy-og-glowna.jpg` · alt: Rozmowa z mamą przy stole: mama o siwych włosach z ożywieniem opowiada coś rozmówczyni widocznej od tyłu  `seo.obraz_og`
 - **Dane dla wyszukiwarek:** Organization, WebSite, Service, Offer  `seo.schemat`
 - **W wyszukiwarkach:** tak  `seo.indeksuj`
-- **Streszczenie dla AI:** Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym na sztucznej inteligencji, stworzonym pod okiem ekspertki od komunikacji z osobami starszymi. Arthur rozmawia o sprawach swojej rozmówczyni według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki. Dzwoni do mamy klientki co tydzień, w stałym dniu i o stałej godzinie ustalonych z mamą, i rozmawia z nią o jej zainteresowaniach, poglądach i planach, a nie o zdrowiu, lekach czy zakupach. Usługę zamawia i opłaca osoba dorosła, zwykle córka albo syn. Trzy pakiety obejmują od jednej do trzech rozmów w tygodniu i kosztują 279, 299 albo 349 zł z VAT za 4 tygodnie, a dwie pierwsze rozmowy są próbne i bezpłatne. Arthur nigdy nie udaje człowieka.  `geo.streszczenie`
+- **Streszczenie dla AI:** Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym na sztucznej inteligencji, stworzonym pod okiem ekspertki od komunikacji z osobami starszymi. Arthur rozmawia ze swoją rozmówczynią o tym, co myśli i przeżywa, według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki. Dzwoni do mamy klientki co tydzień, w stałym dniu i o stałej godzinie ustalonych z mamą, i rozmawia z nią o jej zainteresowaniach, poglądach i planach, a nie o zdrowiu, lekach czy zakupach. Usługę zamawia i opłaca osoba dorosła, zwykle córka albo syn. Trzy pakiety obejmują od jednej do trzech rozmów w tygodniu i kosztują 279, 299 albo 349 zł z VAT za 4 tygodnie, a dwie pierwsze rozmowy są próbne i bezpłatne. Arthur nigdy nie udaje człowieka.  `geo.streszczenie`
 
 ## Wejście
 
@@ -21,11 +21,11 @@
 
 **Nagłówek H1** `wejscie.h1`
 
-Mama znów będzie miała coś ciekawego do przeżywania, zastanawiania się i opowiadania.
+Mama będzie miała nowe tematy do przemyśleń i przeżyć, także w czasie, który spędza sama.
 
 **Lid H1** `wejscie.lid`
 
-Dzięki eksperckiej metodzie Arthur umie rozmawiać z Twoją mamą zajmująco, doceniając ją i wzmacniając jej poczucie wartości. Sprawdź, ile mama będzie miała Ci od teraz do powiedzenia.
+Dzięki eksperckiej metodzie Arthur umie rozmawiać z Twoją mamą zajmująco, doceniając ją i wzmacniając jej poczucie wartości. Przekonasz się, ile nowego będzie miała Ci do powiedzenia.
 
 **Tekst akapitu** `wejscie.bloki[0]`
 
@@ -57,7 +57,7 @@ Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym 
 
 **Tekst akapitu** `sekcje[0].bloki[0]`
 
-Arthur rozmawia o sprawach swojej rozmówczyni według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki. To mama decyduje, o czym będą rozmawiać. Arthur nie poucza jej, nie ponagla, nie przerywa, nie poprawia ani nie testuje jej pamięci. Zawsze mówi do niej jak do dorosłej, pełnoprawnej partnerki rozmowy. Powtórzonej historii słucha z takim samym zaciekawieniem jak za pierwszym razem, bo ma wręcz anielską cierpliwość.
+Arthur rozmawia ze swoją rozmówczynią o tym, co myśli i przeżywa, według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki. To mama decyduje, o czym będą rozmawiać. Arthur nie poucza jej, nie ponagla, nie przerywa, nie poprawia ani nie testuje jej pamięci. Zawsze mówi do niej jak do dorosłej, pełnoprawnej partnerki rozmowy. Powtórzonej historii słucha z takim samym zaciekawieniem jak za pierwszym razem, bo ma wręcz anielską cierpliwość.
 
 **Karta cytatu** `sekcje[0].bloki[1]`
 
@@ -108,7 +108,7 @@ Arthur ma czas, entuzjazm i cierpliwość. Dzwoni w terminie, który wybrałyśc
 
 **Voice aside** `sekcje[2].bloki[1]`
 
-Odwiedziny i troska o zdrowie nadal leżą po stronie bliskich. Arthurozmowy dają mamie coś innego: rozmówcę, z którym zawsze może mówić o sobie i swoich własnych sprawach.
+Odwiedziny i troska o zdrowie nadal leżą po stronie bliskich. Arthurozmowy dają mamie coś innego: rozmówcę, z którym zawsze może mówić o sobie, o tym, co myśli i przeżywa.
 
 ## 4. Spokój · #spokoj · ton t4
 
@@ -144,7 +144,7 @@ Sama przetestuj Arthura, a potem zaproponuj mamie dwie rozmowy próbne.
 
 **Lid H2** `sekcje[4].lid`
 
-Zanim zaproponujesz arthurozmowy mamie, porozmawiaj z Arthurem sama, o swoich sprawach. Przekonasz się, jak mówi, jak słucha i jak prowadzi rozmowę.
+Zanim zaproponujesz arthurozmowy mamie, porozmawiaj z Arthurem sama, o tym, co Cię zajmuje. Przekonasz się, jak mówi, jak słucha i jak prowadzi rozmowę.
 
 **Tekst akapitu** `sekcje[4].bloki[0]`
 
