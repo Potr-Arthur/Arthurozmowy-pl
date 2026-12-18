@@ -185,6 +185,8 @@ for n, d in strony.items():
             kotwice[n][sek["kotwica"]] = sek.get("etykieta")
 # Strony bez pliku treści, które buduje szablon z tekstów w src/prawne/: link do nich jest poprawny.
 STRONY_SZABLONU = {"/regulamin-strony", "/regulamin-uslugi", "/prywatnosc", "/pliki-cookie"}
+# Adresy, które netlify.toml przekierowuje do Panelu klienta (Regulamin usługi § 6 i § 28): link do nich jest poprawny.
+PRZEKIEROWANIA_PANELU = {"/rozmowa", "/odstapienie"}
 # Strony, których jeszcze nie ma (zamówienie w panelu klienta): link zostaje nieaktywny.
 DO_ZBUDOWANIA = {"/umow"}
 WSZYSTKIE_PYTANIA = ust["nawigacja"]["wszystkie_pytania"]
@@ -195,7 +197,7 @@ def sprawdz_link(zrodlo, adres, tekst=None, aktywny=True):
         return
     sciezka, _, kot = adres.partition("#")
     sciezka = sciezka or "/"
-    if sciezka in STRONY_SZABLONU:
+    if sciezka in STRONY_SZABLONU or sciezka in PRZEKIEROWANIA_PANELU:
         return
     if sciezka in DO_ZBUDOWANIA:
         uwaga(f"{zrodlo}: link do {sciezka}, strony jeszcze nie ma")
@@ -376,7 +378,7 @@ if ogl.get("wlaczone"):
 if not (ust["stopka"].get("ustawienia_cookie") or "").strip():
     blad("stopka: brak napisu przycisku „Ustawienia plików cookie” (bez niego nie da się cofnąć zgody)")
 # Adres strony kampanii: własny, niepowtarzalny, nie zajmuje adresu strony z menu ani strony budowanej przez szablon.
-ZAJETE = set(adresy) | STRONY_SZABLONU | DO_ZBUDOWANIA | {"/sprawdzenie", "/admin", "/robots.txt", "/llms.txt",
+ZAJETE = set(adresy) | STRONY_SZABLONU | PRZEKIEROWANIA_PANELU | DO_ZBUDOWANIA | {"/sprawdzenie", "/admin", "/robots.txt", "/llms.txt",
                                                           "/llms-full.txt", "/sitemap-index.xml", "/sitemap-0.xml"}
 adresy_kampanii = {}
 for n, d in kampanie.items():

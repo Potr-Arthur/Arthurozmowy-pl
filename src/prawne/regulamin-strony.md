@@ -17,7 +17,7 @@
 
    E-maile i telefony przyjmuje całą dobę asystent AI arthurozmów, program oparty na sztucznej inteligencji.
 4. Inne dokumenty:
-   - **Regulamin usługi** (arthurozmowy.pl/regulamin-uslugi) opisuje usługę arthurozmowy, zamówienie, płatności i rozmowę z Arthurem przed zamówieniem (okienko „Porozmawiaj z Arthurem”);
+   - **Regulamin usługi** (arthurozmowy.pl/regulamin-uslugi) opisuje usługę arthurozmowy, zamówienie, płatności i rozmowę z Arthurem przed zamówieniem (formularz „Porozmawiaj z Arthurem” w Panelu klienta);
    - **Polityka prywatności** (arthurozmowy.pl/prywatnosc) opisuje, jak przetwarzamy dane osobowe;
    - strona **Pliki cookie** (arthurozmowy.pl/pliki-cookie) opisuje pliki cookie i podobne technologie na Stronie.
 5. Regulamin jest dostępny bezpłatnie na stronie arthurozmowy.pl/regulamin-strony. Możesz go zapisać i wydrukować.

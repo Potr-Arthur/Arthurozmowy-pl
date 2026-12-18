@@ -1,6 +1,6 @@
 ---
 // Moduł „Przycisk CTA”: tekst na sky, rogi 30. Rodzaj wybiera przycisk z Ustawień:
-//   glowne   – otwiera okienko „Porozmawiaj z Arthurem” (formularz nieaktywny do Z6),
+//   glowne   – prowadzi do formularza rozmowy z Arthurem w Panelu klienta (od 18.12.2026; bez adresu przycisk jest nieaktywny),
 //   napisz   – otwiera okienko „Napisz do nas” (formularz nieaktywny do Z6),
 //   zakupowe – prowadzi do zamówienia (jeszcze go nie ma, więc przycisk jest nieaktywny).
 // objasnienie: true pokazuje pod przyciskiem dopisek z Ustawień (wezwania.glowne.dopisek albo wezwania.zakupowe.dopisek).
@@ -12,13 +12,16 @@ const { b, k, klasa = '' } = Astro.props;
 const w = k.ust.wezwania;
 const zakup = w.zakupowe;
 const zakupCzynny = dziala(zakup.adres);
+const rozmowaCzynna = dziala(w.glowne.adres);
 const dopisek = !b.objasnienie ? null
   : b.rodzaj === 'glowne' ? w.glowne.dopisek
   : b.rodzaj === 'zakupowe' ? w.zakupowe.dopisek
   : null;
 ---
 <div class={`wezwanie ${klasa}`.trim()}>
-  {b.rodzaj === 'glowne' && <button type="button" class="cta" data-okno="okno-rozmowy">{w.glowne.przycisk}</button>}
+  {b.rodzaj === 'glowne' && (rozmowaCzynna
+    ? <a class="cta" href={w.glowne.adres}>{w.glowne.przycisk}</a>
+    : <button type="button" class="cta cta--nieaktywny" aria-disabled="true">{w.glowne.przycisk}</button>)}
   {b.rodzaj === 'napisz' && <button type="button" class="cta" data-okno="okno-kontaktu">{w.napisz.przycisk}</button>}
   {b.rodzaj === 'zakupowe' && (zakupCzynny
     ? <a class="cta" href={zakup.adres}>{zakup.przycisk}</a>

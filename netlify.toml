@@ -55,3 +55,16 @@
   from = "/regulamin"
   to = "/regulamin-uslugi"
   status = 301
+
+# Formularze w Panelu klienta pod adresami witryny, które podaje Regulamin usługi (decyzja Piotra z 18.12.2026):
+# § 6 – rozmowa z Arthurem przed zamówieniem, § 28 – odstąpienie od umowy (link „Odstąp od umowy” w stopce).
+# Kod 302, dopóki panel jest wersją roboczą: adres docelowy może się jeszcze zmienić.
+[[redirects]]
+  from = "/rozmowa"
+  to = "https://app.arthurozmowy.pl/rozmowa/"
+  status = 302
+
+[[redirects]]
+  from = "/odstapienie"
+  to = "https://app.arthurozmowy.pl/odstapienie/"
+  status = 302

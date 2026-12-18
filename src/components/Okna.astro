@@ -1,43 +1,13 @@
 ---
-// Dwa okienka: „Porozmawiaj z Arthurem” (okno_rozmowy) i „Napisz do nas” (okno_kontaktu). Teksty z Ustawień.
-// Oba formularze są nieaktywne (pola i przycisk wyłączone, nic nie jest wysyłane) do oceny skutków
-// dla ochrony danych (Z6), polityki prywatności i decyzji, dokąd trafiają dane.
+// Okienko „Napisz do nas” (okno_kontaktu), teksty z Ustawień. „Porozmawiaj z Arthurem” prowadzi od 18.12.2026 do formularza
+// w Panelu klienta, więc jego okienka już tu nie ma. Formularz jest nieaktywny (pola i przycisk wyłączone, nic nie jest
+// wysyłane) do oceny skutków dla ochrony danych (Z6), polityki prywatności i decyzji, dokąd trafiają dane.
 import { inline } from '../lib/tekst';
 interface Props { ust: any }
 const { ust } = Astro.props;
-const r = ust.okno_rozmowy;
 const c = ust.okno_kontaktu;
 const f = ust.firma;
 ---
-<dialog class="okno" id="okno-rozmowy" aria-labelledby="okno-rozmowy-tytul">
-  <form class="okno__karta" method="dialog">
-    <button type="submit" class="okno__zamknij" aria-label="Zamknij">×</button>
-    <h2 id="okno-rozmowy-tytul">{r.tytul}</h2>
-    <p set:html={inline(r.wstep, f)} />
-    <fieldset disabled>
-      <label>{r.pole_imie}<input type="text" autocomplete="given-name" name="imie" required /></label>
-      <label>{r.pole_numer}<input type="tel" inputmode="tel" autocomplete="tel" name="numer" required /></label>
-      <label>{r.pole_email}<input type="email" autocomplete="email" name="email" required /></label>
-      <fieldset class="okno__kiedy">
-        <legend>{r.pytanie_kiedy}</legend>
-        <label class="wybor"><input type="radio" name="kiedy" value="teraz" checked /> {r.opcja_teraz}</label>
-        <label class="wybor"><input type="radio" name="kiedy" value="termin" /> {r.opcja_termin}</label>
-        <div class="okno__termin">
-          <label>{r.pole_data}<input type="date" name="data" /></label>
-          <label>{r.pole_godzina}<input type="time" name="godzina" /></label>
-        </div>
-      </fieldset>
-    </fieldset>
-    {/* Zgoda na telefon i e-mail jest warunkiem rozmowy (pole obowiązkowe), zgoda na informacje o ofercie
-         osobna i niezaznaczona (Oferta, rozdz. 3.8 i 11.9). */}
-    <label class="wybor okno__zgoda"><input type="checkbox" name="zgoda" required disabled /> <span set:html={inline(r.zgoda, f)} /></label>
-    {r.zgoda_oferta && (
-      <label class="wybor okno__zgoda"><input type="checkbox" name="zgoda_oferta" disabled /> <span set:html={inline(r.zgoda_oferta, f)} /></label>
-    )}
-    <button type="button" class="cta cta--nieaktywny" aria-disabled="true">{r.przycisk}</button>
-  </form>
-</dialog>
-
 <dialog class="okno" id="okno-kontaktu" aria-labelledby="okno-kontaktu-tytul">
   <form class="okno__karta" method="dialog">
     <button type="submit" class="okno__zamknij" aria-label="Zamknij">×</button>

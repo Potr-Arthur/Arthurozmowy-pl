@@ -58,8 +58,10 @@ nawigacja:
 # Trzy przyciski CTA witryny. Blok „wezwanie” na stronie wybiera jeden z nich po nazwie.
 wezwania:
   glowne:
-    # Otwiera okienko „Porozmawiaj z Arthurem” (okno_rozmowy).
+    # Prowadzi do formularza rozmowy z Arthurem w Panelu klienta, tak jak „Zamów online” (decyzja Piotra z 18.12.2026):
+    # jeden formularz i jedno źródło tekstów (claude/Panel_klienta_teksty_v1.md, część I). Adres /rozmowa przekierowuje tam samo.
     przycisk: Porozmawiaj z Arthurem
+    adres: https://app.arthurozmowy.pl/rozmowa/
     # Objaśnienie pod przyciskiem pokazuje się tam, gdzie blok ma objasnienie: true.
     dopisek: Zostaw numer telefonu. Arthur oddzwoni do Ciebie za chwilę lub o wybranej przez Ciebie porze.
   zakupowe:
@@ -73,28 +75,7 @@ wezwania:
     # Otwiera okienko „Napisz do nas” (okno_kontaktu).
     przycisk: Napisz do nas
 
-# Okienko otwierane przyciskiem „Porozmawiaj z Arthurem”: rozmowa córki z Arthurem, pierwszy etap lejka (Oferta, rozdz. 3.8).
-# Włączamy je dopiero po ocenie skutków dla ochrony danych (Z6), razem z polityką prywatności.
-okno_rozmowy:
-  tytul: Porozmawiaj z Arthurem
-  wstep: Arthur zadzwoni do Ciebie od razu albo o porze, którą wybierzesz, i porozmawia z Tobą o Twoich sprawach, tak jak później z mamą. Rozmowa trwa około 15 minut. Potem wyślemy Ci e-mailem link do zamówienia dwóch bezpłatnych rozmów próbnych dla mamy.
-  pole_imie: Imię
-  pole_numer: Numer telefonu
-  pole_email: Adres e-mail
-  pytanie_kiedy: Kiedy Arthur ma zadzwonić?
-  opcja_teraz: Teraz
-  opcja_termin: Wybiorę dzień i godzinę
-  pole_data: Data
-  pole_godzina: Godzina
-  przycisk: Zadzwoń do mnie
-  potwierdzenie: Dziękujemy. Arthur zadzwoni do Ciebie za chwilę albo o porze, którą wybrałaś. Przedstawi się imieniem i nazwą usługi i od razu powie, że jest programem opartym na sztucznej inteligencji.
-  blad: Nie udało się wysłać formularza. Sprawdź, czy numer telefonu i adres e-mail są wpisane w całości, i spróbuj jeszcze raz.
-  # Zgoda na telefon i e-mail jest warunkiem rozmowy, zgoda na informacje o ofercie osobna i niezaznaczona
-  # (Oferta, rozdz. 3.8 i 11.9). Przed włączeniem okienka sprawdza je ocena skutków (Z6).
-  zgoda: Zgadzam się, żeby arthurozmowy zadzwoniły do mnie na podany numer, a po rozmowie wysłały mi e-mailem link do zamówienia i najwyżej dwa przypomnienia. Rozmowa nie jest nagrywana, a numer i adres e-mail usuniemy najpóźniej po 30 dniach. Szczegóły są w Polityce prywatności.
-  zgoda_oferta: Chcę dostawać od arthurozmów informacje o ofercie na podany adres e-mail. (nieobowiązkowe)
-
-# Okienko otwierane przyciskiem „Napisz do nas” (nowe w makiecie V2). Odpowiada asystent AI arthurozmów, e-mailem,
+# Okienko otwierane przyciskiem „Napisz do nas” (nowe w makiecie V2), jedyne okienko z formularzem na witrynie. Odpowiada asystent AI arthurozmów, e-mailem,
 # więc okienko nie pyta o numer telefonu (oferta z 17.12.2026).
 # Włączamy je razem z okienkiem rozmowy, po ocenie skutków dla ochrony danych (Z6).
 okno_kontaktu:
@@ -164,7 +145,8 @@ stopka:
   wezwania: [glowne, zakupowe, napisz]
   prywatnosc: Pliki cookie do statystyk i reklam zapisujemy tylko za Twoją zgodą.
   prawa: © 2026 arthurozmowy Piotr Jaworski, Kaliska 155G, 07-130 Łochów, NIP 113 135 29 41
-  # Cztery strony prawne z pełnymi tekstami z src/prawne/ (od 23.11.2026).
+  # Cztery strony prawne z pełnymi tekstami z src/prawne/ (od 23.11.2026) i link do odstąpienia od umowy
+  # (Regulamin usługi § 28, dyrektywa 2023/2673): /odstapienie przekierowuje do formularza w Panelu klienta.
   linki_prawne:
     - tekst: Regulamin strony
       adres: /regulamin-strony
@@ -174,6 +156,8 @@ stopka:
       adres: /prywatnosc
     - tekst: Pliki cookie
       adres: /pliki-cookie
+    - tekst: Odstąp od umowy
+      adres: /odstapienie
   ustawienia_cookie: Ustawienia plików cookie
 
 # Okienko zgód na pliki cookie (własne, decyzja z 19.11.2026): pokazuje się przy pierwszej wizycie i po przycisku
