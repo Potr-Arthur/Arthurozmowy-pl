@@ -1,8 +1,8 @@
-<!-- Kopia dokumentu projektu claude/Regulamin_uslugi_v1.md (stan z 17.12.2026), bez akapitu wstępnego z odwołaniami do dokumentów projektu. Zmienia się go razem z dokumentem projektu. -->
+<!-- Ten sam tekst co PDF w Panelu klienta: kopia dokumenty/regulamin.md z repozytorium arthurozmowy-panel, z {data_wersji_regulaminu} = 17 grudnia 2026. Zmienia się oba pliki naraz. -->
 
 # Regulamin usługi arthurozmowy
 
-*Wersja z 17 grudnia 2026 r.*
+*Wersja z 17 grudnia 2026. Regulamin jest częścią Umowy o rozmowy próbne i Umowy abonenckiej, razem z Cennikiem (załącznik nr 1). Przetwarzanie danych osobowych opisuje Polityka prywatności.*
 
 ---
 
@@ -504,7 +504,7 @@ Karta płatnicza, przez operatora płatności Stripe Payments Europe, Limited. P
 
 **Adresat:** arthurozmowy Piotr Jaworski, Kaliska 155G, 07-130 Łochów, kontakt@arthurozmowy.pl
 
-Niniejszym odstępuję od umowy o świadczenie usługi arthurozmowy (umowy o rozmowy próbne / umowy abonenckiej)\*.
+Niniejszym odstępuję od umowy o świadczenie usługi arthurozmowy (umowy o rozmowy próbne / umowy abonenckiej)*.
 
 - Numer i data zawarcia umowy: ……………………
 - Imię i nazwisko Klienta: ……………………
