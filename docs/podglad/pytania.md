@@ -197,7 +197,7 @@ Tak, jeśli mama wie, że rozmawia z programem, i sama chce tych rozmów, a w ar
 
 ### Czy aby nie wyręczam się Arthurem w rozmowach z mamą?  `baza:czy-nie-wyreczam-sie`
 
-Nie, Arthur nie przejmuje Twoich rozmów z mamą, tylko uzupełnia je o takie, które wymagają czasu, cierpliwości i wiedzy specjalisty. Nie musisz być dla mamy jednocześnie córką i terapeutką. Odwiedziny i wspólny czas nadal należą do Ciebie, a Arthur nigdy nie stanie między Wami.
+Nie, Arthur nie przejmuje Twoich rozmów z mamą, tylko uzupełnia je o takie, które wymagają czasu, cierpliwości i wiedzy specjalisty. Nie musisz być dla mamy jednocześnie córką i ekspertką od rozmowy. Odwiedziny i wspólny czas nadal należą do Ciebie, a Arthur nigdy nie stanie między Wami.
 
 ### Skąd mama będzie wiedziała, że dzwoni Arthur, a nie oszust?  `baza:arthur-czy-oszust`
 

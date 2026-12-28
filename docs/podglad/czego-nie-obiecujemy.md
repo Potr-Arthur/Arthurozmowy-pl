@@ -1,6 +1,6 @@
 # Czego nie obiecujemy · /czego-nie-obiecujemy
 
-*Plik: `src/content/strony/czego-nie-obiecujemy.yml` · szablon: podstrona · aktualizacja: 2026-12-09 · autor: Piotr Jaworski*
+*Plik: `src/content/strony/czego-nie-obiecujemy.yml` · szablon: podstrona · aktualizacja: 2026-12-28 · autor: Piotr Jaworski*
 
 ## Metryczka warstwy wyszukiwarki
 
@@ -21,7 +21,7 @@
 
 **Nagłówek H1** `wejscie.h1`
 
-Arthur rozmawia z mamą, ale nie oferuje pomocy w codziennych sprawach.
+Arthur nie wyręcza, nie poprawia i nie leczy. Rozmawia.
 
 **Lid H1** `wejscie.lid`
 

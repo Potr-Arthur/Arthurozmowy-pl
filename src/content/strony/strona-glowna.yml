@@ -13,7 +13,7 @@ wejscie:
     - typ: tekst
       tekst: 'Co najmniej raz w tygodniu, w terminie, który razem wybierzecie, Arthur zadzwoni do niej. Nie po to, by zapytać o leki czy zakupy, ale by rozmawiać o niej samej: o książce, której zakończenie ją zaskoczyło, albo o planach na czwartek.'
     - typ: glos
-      tekst: Nie musisz być dla mamy i córką, i terapeutką. Możesz znów być tylko córką, jak kiedyś.
+      tekst: Nie musisz być dla mamy i córką, i ekspertką od rozmowy. Możesz znów być tylko córką, jak kiedyś.
     - typ: wezwanie
       rodzaj: glowne
       objasnienie: true
@@ -104,12 +104,12 @@ sekcje:
     etykieta: Porozmawiaj z Arthurem
     ton: t1
     kotwica: porozmawiaj-z-arthurem
-  - h2: Czego Arthur nie robi, bo nie jest od wszystkiego…
+  - h2: Arthur nie wyręcza, nie poprawia i nie leczy. Rozmawia.
     zdjecie: null
     lid: Arthur to specjalista od rozmawiania z Twoją mamą przez telefon. Nie zastąpi pomocy w domu, lekarza, pogotowia ani odwiedzin bliskiej osoby.
     bloki:
       - typ: tekst
-        tekst: Arthur nie stawia diagnoz i nie doradza w sprawach zdrowia, pieniędzy ani majątku. Nie przypomina o lekach, nie od tego jest. Nie obiecujemy też, że rozmowy zapobiegną demencji albo ją opóźnią – nie ma na to dowodów. Jeśli najbardziej boisz się upadku czy zasłabnięcia, mama będzie potrzebowała opaski SOS. Arthur rozmawia.
+        tekst: Arthur nie stawia diagnoz i nie doradza w sprawach zdrowia, pieniędzy ani majątku. Nie przypomina o lekach, nie od tego jest. Nie obiecujemy też, że rozmowy zapobiegną demencji albo ją opóźnią – nie ma na to dowodów. Jeśli najbardziej boisz się upadku czy zasłabnięcia, mama będzie potrzebowała opaski SOS.
       - typ: link
         tekst: Czego nie obiecujemy
         adres: /czego-nie-obiecujemy
@@ -187,7 +187,7 @@ seo:
   obraz_og:
     plik: /images/og/arthurozmowy-og-glowna.jpg
     alt: 'Rozmowa z mamą przy stole: mama o siwych włosach z ożywieniem opowiada coś rozmówczyni widocznej od tyłu'
-  zaktualizowano: 2026-12-18
+  zaktualizowano: 2026-12-28
   autor: Piotr Jaworski
   adres: /
   schemat:
