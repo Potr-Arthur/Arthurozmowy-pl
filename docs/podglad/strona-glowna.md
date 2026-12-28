@@ -1,6 +1,6 @@
 # Arthurozmowy – rozmowy z Arthurem · /
 
-*Plik: `src/content/strony/strona-glowna.yml` · szablon: glowna · aktualizacja: 2026-12-18 · autor: Piotr Jaworski*
+*Plik: `src/content/strony/strona-glowna.yml` · szablon: glowna · aktualizacja: 2026-12-28 · autor: Piotr Jaworski*
 
 ## Metryczka warstwy wyszukiwarki
 
@@ -33,7 +33,7 @@ Co najmniej raz w tygodniu, w terminie, który razem wybierzecie, Arthur zadzwon
 
 **Voice aside** `wejscie.bloki[1]`
 
-Nie musisz być dla mamy i córką, i terapeutką. Możesz znów być tylko córką, jak kiedyś.
+Nie musisz być dla mamy i córką, i ekspertką od rozmowy. Możesz znów być tylko córką, jak kiedyś.
 
 **Przycisk CTA** `wejscie.bloki[2]`
 
@@ -158,7 +158,7 @@ Porozmawiaj z Arthurem → okienko „Porozmawiaj z Arthurem”
 
 **Nagłówek H2** `sekcje[5].h2`
 
-Czego Arthur nie robi, bo nie jest od wszystkiego…
+Arthur nie wyręcza, nie poprawia i nie leczy. Rozmawia.
 
 **Lid H2** `sekcje[5].lid`
 
@@ -166,7 +166,7 @@ Arthur to specjalista od rozmawiania z Twoją mamą przez telefon. Nie zastąpi 
 
 **Tekst akapitu** `sekcje[5].bloki[0]`
 
-Arthur nie stawia diagnoz i nie doradza w sprawach zdrowia, pieniędzy ani majątku. Nie przypomina o lekach, nie od tego jest. Nie obiecujemy też, że rozmowy zapobiegną demencji albo ją opóźnią – nie ma na to dowodów. Jeśli najbardziej boisz się upadku czy zasłabnięcia, mama będzie potrzebowała opaski SOS. Arthur rozmawia.
+Arthur nie stawia diagnoz i nie doradza w sprawach zdrowia, pieniędzy ani majątku. Nie przypomina o lekach, nie od tego jest. Nie obiecujemy też, że rozmowy zapobiegną demencji albo ją opóźnią – nie ma na to dowodów. Jeśli najbardziej boisz się upadku czy zasłabnięcia, mama będzie potrzebowała opaski SOS.
 
 **Link wewnętrzny** `sekcje[5].bloki[1]`
 

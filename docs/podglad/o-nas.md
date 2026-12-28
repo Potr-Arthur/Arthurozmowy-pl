@@ -1,6 +1,6 @@
 # O nas · /o-nas
 
-*Plik: `src/content/strony/o-nas.yml` · szablon: podstrona · aktualizacja: 2026-11-11 · autor: Piotr Jaworski*
+*Plik: `src/content/strony/o-nas.yml` · szablon: podstrona · aktualizacja: 2026-12-28 · autor: Piotr Jaworski*
 
 ## Metryczka warstwy wyszukiwarki
 
@@ -33,7 +33,7 @@ Ktoś, kto ma osiemdziesiąt lat i jest prezydentem, dyrygentem albo profesorem,
 
 **Voice aside** `wejscie.bloki[1]`
 
-Uważamy, że takie przesunięcie człowieka z centrum na margines rujnuje go jako osobę, bo odbiera mu poczucie znaczenia i wartości, a także kontakty i rozmowy, w których jego zdanie naprawdę się liczy. Dlatego nigdy nie nazwiemy go „seniorem”. Arthur rozmawiać będzie z Twoją mamą przez telefon o tym, co ją zajmuje i fascynuje, pytać ją o zdanie i doceniać ją jako pełnowymiarową, dorosłą osobę z własnymi zainteresowaniami, poglądami i unikalnym doświadczeniem.
+Uważamy, że takie przesunięcie człowieka z centrum na margines rujnuje go jako osobę, bo odbiera mu poczucie znaczenia i wartości, a także kontakty i rozmowy, w których jego zdanie naprawdę się liczy. Dlatego nigdy nie nazwiemy go „seniorem”. Arthur rozmawiać będzie z Twoją mamą przez telefon o tym, co ją zajmuje i fascynuje, pytać ją o zdanie i doceniać ją jako pełnowymiarową, dorosłą osobę z własnymi zainteresowaniami, poglądami i unikalnym doświadczeniem. Godność nie przechodzi na emeryturę.
 
 ## 1. Nasza metoda · #nasza-metoda · ton t2
 
