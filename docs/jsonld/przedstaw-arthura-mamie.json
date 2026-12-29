@@ -14,7 +14,7 @@
       "about": {
         "@id": "https://arthurozmowy.pl/#usluga"
       },
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-29",
       "author": {
         "@id": "https://arthurozmowy.pl/o-nas#piotr-jaworski"
       },
@@ -58,7 +58,7 @@
           "@type": "HowToStep",
           "position": 5,
           "name": "Powiedz mamie, że to ona decyduje, czy, jak długo i o czym rozmawia z Arthurem.",
-          "text": "Dzień i godzinę rozmów wybieracie razem. Tematy mama podsuwa Arthurowi sama albo przyjmuje którąś z eksperckich propozycji Arthura. W każdej chwili może zmienić temat albo zakończyć rozmowę, a także zrezygnować z arthurozmów. Zaproponuj mamie dwie bezpłatne rozmowy próbne, które do niczego nie zobowiązują. Na koniec Arthur sam zapyta mamę, czy chce rozmawiać dalej. Decyzja o korzystaniu z arthurozmów zawsze leży po jej stronie. Gdyby terminy lub częstotliwość rozmów przestały jej odpowiadać, wystarczy, że powie o tym Tobie.",
+          "text": "Dzień i godzinę rozmów wybieracie razem. Tematy mama podsuwa Arthurowi sama albo przyjmuje którąś z eksperckich propozycji Arthura. W każdej chwili może zmienić temat albo zakończyć rozmowę, a także zrezygnować z arthurozmów. Zaproponuj mamie dwie bezpłatne rozmowy próbne, które do niczego nie zobowiązują. Na koniec Arthur sam zapyta mamę, czy chce rozmawiać dalej. Jeśli tak, zadzwoni do niej jeszcze dwa razy, też bezpłatnie. Decyzja o korzystaniu z arthurozmów zawsze leży po jej stronie. Gdyby terminy lub częstotliwość rozmów przestały jej odpowiadać, wystarczy, że powie o tym Tobie.",
           "url": "https://arthurozmowy.pl/przedstaw-arthura-mamie#zostaw-decyzje-mamie"
         },
         {

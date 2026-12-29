@@ -17,7 +17,7 @@ seo:
   schemat: [WebPage, BreadcrumbList]
   indeksuj: true
   autor: Piotr Jaworski
-  zaktualizowano: 2026-12-18
+  zaktualizowano: 2026-12-29
 
 geo:
   streszczenie: |-
@@ -63,7 +63,7 @@ sekcje:
           - "nie wysyła linków i nie podaje numerów do zadzwonienia, z jednym wyjątkiem: w nagłej sytuacji jest nim 112."
       - typ: glos
         tekst: |-
-          Jeśli ktoś przedstawia się jako Arthur i o cokolwiek prosi albo dzwoni w innym terminie niż umówiony, to nie jest Arthur. Mama powinna się rozłączyć i dać Ci znać.
+          Twoja mama za nic nie płaci. Arthur niczego jej nie sprzedaje, niczego nie reklamuje i o nic nie prosi. Jeśli ktoś o coś prosi, to nie jest Arthur. Mama powinna się wtedy rozłączyć i dać Ci znać. Tak samo, gdy ktoś zadzwoni w innym terminie niż umówiony.
       - typ: tekst
         tekst: |-
           Arthur dzwoni zawsze z tego samego numeru i tylko w terminie ustalonym z mamą. Gdy mama nie odbierze, zadzwoni jeszcze raz pół godziny później. SMS-y wysyła tylko z tego numeru i nigdy nie ma w nich linków. Jeden SMS przyjdzie z innego numeru, numeru arthurozmów: zaraz po zamówieniu, z Twoim imieniem i prośbą o odpowiedź „TAK”. Bez tej odpowiedzi Arthur w ogóle nie zadzwoni.

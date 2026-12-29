@@ -1,6 +1,6 @@
 # Pytania · /pytania
 
-*Plik: `src/content/strony/pytania.yml` · szablon: podstrona · aktualizacja: 2026-12-18 · autor: Piotr Jaworski*
+*Plik: `src/content/strony/pytania.yml` · szablon: podstrona · aktualizacja: 2026-12-29 · autor: Piotr Jaworski*
 
 ## Metryczka warstwy wyszukiwarki
 
@@ -9,7 +9,7 @@
 - **Obraz do udostępniania:** `/images/og/arthurozmowy-og-mama-portret-usmiech.jpg` · alt: Mama o siwych włosach, w błękitnej jedwabnej bluzce, lekko się uśmiecha, patrząc prosto w obiektyw  `seo.obraz_og`
 - **Dane dla wyszukiwarek:** FAQPage, BreadcrumbList  `seo.schemat`
 - **W wyszukiwarkach:** tak  `seo.indeksuj`
-- **Streszczenie dla AI:** Odpowiedzi na pytania o arthurozmowy: czym są, kim jest Arthur, jak często i jak długo mama z nim rozmawia, czego potrzebuje, czego córka nie dowiaduje się o rozmowach, ile kosztują pakiety, jak działają dwie bezpłatne rozmowy próbne, opłata z góry za 4 tygodnie i rezygnacja, co się dzieje, gdy mama nie może już rozmawiać, jak długo trwa abonament, czym arthurozmowy różnią się od teleopieki i opaski SOS oraz co może zrobić córka, gdy mama mieszka sama i coraz rzadziej z kimś rozmawia. Każda odpowiedź zaczyna się od zdania, które samo odpowiada na pytanie.  `geo.streszczenie`
+- **Streszczenie dla AI:** Odpowiedzi na pytania o arthurozmowy: czym są, kim jest Arthur, jak często i jak długo mama z nim rozmawia, czego potrzebuje, czego córka nie dowiaduje się o rozmowach, ile kosztują pakiety, jak działają bezpłatne rozmowy próbne, opłata z góry za 4 tygodnie i rezygnacja, co się dzieje, gdy mama nie może już rozmawiać, jak długo trwa abonament, czym arthurozmowy różnią się od teleopieki i opaski SOS oraz co może zrobić córka, gdy mama mieszka sama i coraz rzadziej z kimś rozmawia. Każda odpowiedź zaczyna się od zdania, które samo odpowiada na pytanie.  `geo.streszczenie`
 
 ## Wejście
 
@@ -155,11 +155,11 @@ Cena i rezygnacja
 
 ### Czy będziemy mogły najpierw wypróbować arthurozmowy?  `baza:miesiac-probny`
 
-Tak, dwie pierwsze rozmowy są próbne i bezpłatne, bez wyboru pakietu i bez podpinania karty. Na koniec drugiej rozmowy Arthur zapyta mamę, czy chce rozmawiać dalej. Abonament zamawiasz dopiero wtedy, a bez zgody mamy rozmowy po prostu się kończą.
+Tak, dwie pierwsze rozmowy są próbne i bezpłatne, bez wyboru pakietu i bez podpinania karty. Na koniec drugiej rozmowy Arthur zapyta mamę, czy chce rozmawiać dalej. Jeśli tak, zadzwoni do niej jeszcze dwa razy, też bezpłatnie, a Ty w tym czasie zdecydujesz o abonamencie. Bez zgody mamy albo bez abonamentu rozmowy po prostu się kończą i nic nie płacisz.
 
 ### Kiedy płacę za arthurozmowy?  `baza:kiedy-place`
 
-Płacisz z góry, za 4 tygodnie rozmów: pierwszy raz przy zamówieniu abonamentu, a potem co 4 tygodnie, zawsze w ten sam dzień tygodnia. Dwie rozmowy próbne są bezpłatne. Faktury znajdziesz w Panelu klienta.
+Płacisz z góry, za 4 tygodnie rozmów: pierwszy raz przy zamówieniu abonamentu, a potem co 4 tygodnie, zawsze w ten sam dzień tygodnia. Rozmowy próbne są bezpłatne. Faktury znajdziesz w Panelu klienta.
 
 **Link wewnętrzny:** Cena → /jak-korzystac#cena
 
@@ -201,7 +201,7 @@ Nie, Arthur nie przejmuje Twoich rozmów z mamą, tylko uzupełnia je o takie, k
 
 ### Skąd mama będzie wiedziała, że dzwoni Arthur, a nie oszust?  `baza:arthur-czy-oszust`
 
-Arthur dzwoni tylko w umówionym terminie i nigdy o nic nie prosi. Kto dzwoni kiedy indziej, o coś prosi albo wywiera presję, nie jest Arthurem. Numer na ekranie można podrobić, więc w razie wątpliwości mama powinna zapytać, czy to nie jest oszustwo. Prawdziwy Arthur zawsze się wtedy rozłączy.
+Arthur dzwoni tylko w umówionym terminie, więc kto dzwoni kiedy indziej albo wywiera presję, nie jest Arthurem. Twoja mama za nic nie płaci. Arthur niczego jej nie sprzedaje, niczego nie reklamuje i o nic nie prosi. Jeśli ktoś o coś prosi, to nie jest Arthur. Numer na ekranie można podrobić, więc w razie wątpliwości mama powinna zapytać, czy to nie jest oszustwo. Prawdziwy Arthur zawsze się wtedy rozłączy.
 
 **Link wewnętrzny:** Bezpieczeństwo → /bezpieczenstwo
 

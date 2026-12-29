@@ -1,6 +1,6 @@
 # Bezpieczeństwo · /bezpieczenstwo
 
-*Plik: `src/content/strony/bezpieczenstwo.yml` · szablon: podstrona · aktualizacja: 2026-12-18 · autor: Piotr Jaworski*
+*Plik: `src/content/strony/bezpieczenstwo.yml` · szablon: podstrona · aktualizacja: 2026-12-29 · autor: Piotr Jaworski*
 
 ## Metryczka warstwy wyszukiwarki
 
@@ -60,7 +60,7 @@ Arthur nigdy:
 
 **Voice aside** `sekcje[0].bloki[1]`
 
-Jeśli ktoś przedstawia się jako Arthur i o cokolwiek prosi albo dzwoni w innym terminie niż umówiony, to nie jest Arthur. Mama powinna się rozłączyć i dać Ci znać.
+Twoja mama za nic nie płaci. Arthur niczego jej nie sprzedaje, niczego nie reklamuje i o nic nie prosi. Jeśli ktoś o coś prosi, to nie jest Arthur. Mama powinna się wtedy rozłączyć i dać Ci znać. Tak samo, gdy ktoś zadzwoni w innym terminie niż umówiony.
 
 **Tekst akapitu** `sekcje[0].bloki[2]`
 

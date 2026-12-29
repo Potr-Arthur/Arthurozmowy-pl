@@ -1,6 +1,6 @@
 # Jak korzystać · /jak-korzystac
 
-*Plik: `src/content/strony/jak-korzystac.yml` · szablon: podstrona · aktualizacja: 2026-12-18 · autor: Piotr Jaworski*
+*Plik: `src/content/strony/jak-korzystac.yml` · szablon: podstrona · aktualizacja: 2026-12-29 · autor: Piotr Jaworski*
 
 ## Metryczka warstwy wyszukiwarki
 
@@ -9,7 +9,7 @@
 - **Obraz do udostępniania:** `/images/og/arthurozmowy-og-mama-portret-usmiech.jpg` · alt: Mama o siwych włosach, w błękitnej jedwabnej bluzce, lekko się uśmiecha, patrząc prosto w obiektyw  `seo.obraz_og`
 - **Dane dla wyszukiwarek:** WebPage, Offer, BreadcrumbList  `seo.schemat`
 - **W wyszukiwarkach:** tak  `seo.indeksuj`
-- **Streszczenie dla AI:** Umowę abonamentową na arthurozmowy zawiera online osoba dorosła, zwykle córka albo syn, a nie mama, na czas nieokreślony. Dzień i godzinę rozmów osoba zamawiająca ustala razem z mamą, a termin można bezpłatnie zmienić od następnego tygodnia. Mama potrzebuje własnego telefonu komórkowego: po zamówieniu dostaje SMS z prośbą o odpowiedź „TAK” i bez niej Arthur nie dzwoni. Dwie pierwsze rozmowy są próbne i bezpłatne, bez wyboru pakietu i bez karty, a rozmowy o sprawach mamy zaczynają się dopiero po zgodzie, którą wyraża sama w pierwszej rozmowie. Bez zamówienia abonamentu rozmowy kończą się po drugiej rozmowie próbnej. Abonament można też zamówić od razu, bez rozmów próbnych; jeśli mama nie potwierdzi zamówienia albo nie zgodzi się na rozmowy, opłata wraca w całości. Abonament kosztuje 279, 299 albo 349 zł z VAT za 4 tygodnie (13 opłat w roku, średnio 302,25, 323,92 albo 378,08 zł miesięcznie) i jest płatny z góry: pierwsza opłata przy zamówieniu, kolejne co 4 tygodnie. Pakiet można zmienić od kolejnych 4 tygodni, a rozmowy zawiesić. Wypowiedzenie w panelu klienta (kliknięcie i potwierdzenie) obejmuje dwa ostatnie tygodnie rozmów, „Pożegnanie”, i kosztuje połowę opłaty za 4 tygodnie; gdy rozmowy kończy mama, Arthur przestaje dzwonić od razu, a wypowiedzenie nic nie kosztuje. Arthur nigdy nie prosi mamy o pieniądze, dane ani o zachowanie czegoś w tajemnicy przed rodziną.  `geo.streszczenie`
+- **Streszczenie dla AI:** Umowę abonamentową na arthurozmowy zawiera online osoba dorosła, zwykle córka albo syn, a nie mama, na czas nieokreślony. Dzień i godzinę rozmów osoba zamawiająca ustala razem z mamą, a termin można bezpłatnie zmienić od następnego tygodnia. Mama potrzebuje własnego telefonu komórkowego: po zamówieniu dostaje SMS z prośbą o odpowiedź „TAK” i bez niej Arthur nie dzwoni. Dwie pierwsze rozmowy są próbne i bezpłatne, bez wyboru pakietu i bez karty, a jeśli po drugiej mama chce rozmawiać dalej, dostaje jeszcze dwie bezpłatne; rozmowy o sprawach mamy zaczynają się dopiero po zgodzie, którą wyraża sama w pierwszej rozmowie. Bez zamówienia abonamentu rozmowy kończą się po ostatniej rozmowie próbnej: drugiej, a gdy mama chce rozmawiać dalej, czwartej. Abonament można też zamówić od razu, bez rozmów próbnych; jeśli mama nie potwierdzi zamówienia albo nie zgodzi się na rozmowy, opłata wraca w całości. Abonament kosztuje 279, 299 albo 349 zł z VAT za 4 tygodnie (13 opłat w roku, średnio 302,25, 323,92 albo 378,08 zł miesięcznie) i jest płatny z góry: pierwsza opłata przy zamówieniu, kolejne co 4 tygodnie. Pakiet można zmienić od kolejnych 4 tygodni, a rozmowy zawiesić. Wypowiedzenie w panelu klienta (kliknięcie i potwierdzenie) obejmuje dwa ostatnie tygodnie rozmów, „Pożegnanie”, i kosztuje połowę opłaty za 4 tygodnie; gdy rozmowy kończy mama, Arthur przestaje dzwonić od razu, a wypowiedzenie nic nie kosztuje. Arthur nigdy nie prosi mamy o pieniądze, dane ani o zachowanie czegoś w tajemnicy przed rodziną.  `geo.streszczenie`
 
 ## Wejście
 
@@ -39,7 +39,7 @@ Zanim zamówisz rozmowy próbne, a potem abonament, przedstaw mamie pomysł na r
 
 **Tekst akapitu** `sekcje[0].bloki[0]`
 
-Dla dwóch pierwszych rozmów – rozmów próbnych – nie wybierasz pakietu i nie podajesz karty. Dopiero po ich odbyciu, gdy mama stwierdzi, że chce rozmawiać dalej, zamówisz abonament, wybierzesz pakiet i zapłacisz kartą za pierwsze 4 tygodnie. Jeśli mama nie zechce rozmawiać dalej, rozmowy po prostu się kończą i nic nie płacisz.
+Dla rozmów próbnych nie wybierasz pakietu i nie podajesz karty. Na koniec drugiej Arthur zapyta mamę, czy chce rozmawiać dalej. Jeśli tak, zadzwoni do niej jeszcze dwa razy, w tym samym terminie i też bezpłatnie. W tym czasie zdecydujesz o abonamencie: wybierzesz pakiet i zapłacisz kartą za pierwsze 4 tygodnie, które zaczną się po czwartej rozmowie. Jeśli mama nie zechce rozmawiać dalej albo nie zamówisz abonamentu, rozmowy po prostu się kończą i nic nie płacisz.
 
 Po zamówieniu mama dostanie SMS z prośbą o odpowiedź „TAK”. Bez niej Arthur nie zadzwoni: nie dzwonimy do nikogo bez jego wiedzy.
 
@@ -49,7 +49,7 @@ Rozmowy możesz też zawiesić, na przykład na czas wyjazdu mamy. Najbliższa o
 
 **Voice aside** `sekcje[0].bloki[1]`
 
-Jeśli poznałaś już arthurozmowy wcześniej, możesz zamówić abonament od razu, z pominięciem dwóch rozmów próbnych. Gdy mama nie potwierdzi zamówienia SMS-em albo nie zgodzi się na rozmowy, zwrócimy całą opłatę.
+Jeśli poznałaś już arthurozmowy wcześniej, możesz zamówić abonament od razu, z pominięciem rozmów próbnych. Gdy mama nie potwierdzi zamówienia SMS-em albo nie zgodzi się na rozmowy, zwrócimy całą opłatę.
 
 **Link wewnętrzny** `sekcje[0].bloki[2]`
 
@@ -80,6 +80,8 @@ Rozmowa pełna trwa około 30 minut, a rozmowa podtrzymująca około 10 minut.
 Opłatę pobieramy z karty z góry, za 4 tygodnie rozmów: pierwszą przy zamówieniu abonamentu, kolejne co 4 tygodnie, zawsze w ten sam dzień tygodnia. W 4 tygodniach każdy termin wypada dokładnie cztery razy, więc liczba rozmów i opłata są zawsze takie same.
 
 Po każdym sezonie tematycznym wspólnie z mamą możecie zdecydować, czy Arthur ma dzwonić dalej i ile razy w tygodniu. Przypomnimy Ci o tym na koniec sezonu. Pakiet możesz zmienić na wyższy albo niższy od kolejnych 4 tygodni.
+
+**Twoja mama za nic nie płaci. Arthur niczego jej nie sprzedaje, niczego nie reklamuje i o nic nie prosi. Jeśli ktoś o coś prosi, to nie jest Arthur.**
 
 **Voice aside** `sekcje[1].bloki[2]`
 

@@ -131,12 +131,12 @@ pytania:
   - id: miesiac-probny
     pytanie: Czy będziemy mogły najpierw wypróbować arthurozmowy?
     odpowiedz: |-
-      Tak, dwie pierwsze rozmowy są próbne i bezpłatne, bez wyboru pakietu i bez podpinania karty. Na koniec drugiej rozmowy Arthur zapyta mamę, czy chce rozmawiać dalej. Abonament zamawiasz dopiero wtedy, a bez zgody mamy rozmowy po prostu się kończą.
+      Tak, dwie pierwsze rozmowy są próbne i bezpłatne, bez wyboru pakietu i bez podpinania karty. Na koniec drugiej rozmowy Arthur zapyta mamę, czy chce rozmawiać dalej. Jeśli tak, zadzwoni do niej jeszcze dwa razy, też bezpłatnie, a Ty w tym czasie zdecydujesz o abonamencie. Bez zgody mamy albo bez abonamentu rozmowy po prostu się kończą i nic nie płacisz.
 
   - id: kiedy-place
     pytanie: Kiedy płacę za arthurozmowy?
     odpowiedz: |-
-      Płacisz z góry, za 4 tygodnie rozmów: pierwszy raz przy zamówieniu abonamentu, a potem co 4 tygodnie, zawsze w ten sam dzień tygodnia. Dwie rozmowy próbne są bezpłatne. Faktury znajdziesz w Panelu klienta.
+      Płacisz z góry, za 4 tygodnie rozmów: pierwszy raz przy zamówieniu abonamentu, a potem co 4 tygodnie, zawsze w ten sam dzień tygodnia. Rozmowy próbne są bezpłatne. Faktury znajdziesz w Panelu klienta.
     link:
       tekst: Cena
       adres: /jak-korzystac#cena
@@ -175,7 +175,7 @@ pytania:
   - id: arthur-czy-oszust
     pytanie: Skąd mama będzie wiedziała, że dzwoni Arthur, a nie oszust?
     odpowiedz: |-
-      Arthur dzwoni tylko w umówionym terminie i nigdy o nic nie prosi. Kto dzwoni kiedy indziej, o coś prosi albo wywiera presję, nie jest Arthurem. Numer na ekranie można podrobić, więc w razie wątpliwości mama powinna zapytać, czy to nie jest oszustwo. Prawdziwy Arthur zawsze się wtedy rozłączy.
+      Arthur dzwoni tylko w umówionym terminie, więc kto dzwoni kiedy indziej albo wywiera presję, nie jest Arthurem. Twoja mama za nic nie płaci. Arthur niczego jej nie sprzedaje, niczego nie reklamuje i o nic nie prosi. Jeśli ktoś o coś prosi, to nie jest Arthur. Numer na ekranie można podrobić, więc w razie wątpliwości mama powinna zapytać, czy to nie jest oszustwo. Prawdziwy Arthur zawsze się wtedy rozłączy.
     link:
       tekst: Bezpieczeństwo
       adres: /bezpieczenstwo

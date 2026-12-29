@@ -320,7 +320,7 @@ l = [f"# {ust['marka']['nazwa']}", "", f"> {ust['marka']['definicja']}", "",
      "- Arthur jest programem opartym na sztucznej inteligencji i nigdy nie udaje człowieka.",
      "- Pakiety: " + "; ".join(f"{p['nazwa']} {p['cena']} zł {ust['pakiety']['okres']}: {p['opis']} ({mala(p['rytm'])})" for p in ust["pakiety"]["lista"]) + ".",
      "- Arthur dzwoni na telefon komórkowy mamy w stałym dniu i o stałej godzinie, które córka ustala razem z mamą. " + ust["pakiety"]["dlugosc"],
-     "- Dwie pierwsze rozmowy są próbne i bezpłatne, bez wyboru pakietu i bez karty. Abonament jest płatny z góry: pierwsza opłata przy zamówieniu, "
+     "- Dwie pierwsze rozmowy są próbne i bezpłatne, bez wyboru pakietu i bez karty; jeśli mama chce rozmawiać dalej, dostaje jeszcze dwie bezpłatne. Abonament jest płatny z góry: pierwsza opłata przy zamówieniu, "
      "kolejne co 4 tygodnie (13 opłat w roku). Wypowiedzenie w panelu klienta (kliknięcie i potwierdzenie) obejmuje dwa ostatnie tygodnie rozmów, "
      "„Pożegnanie”, i kosztuje połowę opłaty za 4 tygodnie; gdy rozmowy kończy mama, Arthur przestaje dzwonić od razu, a wypowiedzenie nic nie kosztuje.",
      "- Granice: Arthur nie zastępuje pomocy w domu, przycisku SOS ani lekarza, nie wie, co dzieje się u mamy między rozmowami, "
