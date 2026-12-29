@@ -1,8 +1,8 @@
-<!-- Ten sam tekst co PDF w Panelu klienta: kopia dokumenty/regulamin.md z repozytorium arthurozmowy-panel, z {data_wersji_regulaminu} = 17 grudnia 2026. Zmienia się oba pliki naraz. -->
+<!-- Ten sam tekst co PDF w Panelu klienta: kopia dokumenty/regulamin.md z repozytorium arthurozmowy-panel, z {data_wersji_regulaminu} = 29 grudnia 2026. Zmienia się oba pliki naraz. -->
 
 # Regulamin usługi arthurozmowy
 
-*Wersja z 17 grudnia 2026. Regulamin jest częścią Umowy o rozmowy próbne i Umowy abonenckiej, razem z Cennikiem (załącznik nr 1). Przetwarzanie danych osobowych opisuje Polityka prywatności.*
+*Wersja z 29 grudnia 2026. Regulamin jest częścią Umowy o rozmowy próbne i Umowy abonenckiej, razem z Cennikiem (załącznik nr 1). Przetwarzanie danych osobowych opisuje Polityka prywatności.*
 
 ---
 
@@ -33,9 +33,9 @@ Wyrazy pisane w Regulaminie wielką literą oznaczają:
 5. **Klient** – osoba, która zawarła z Usługodawcą Umowę.
 6. **Rozmówca** – wskazana przez Klienta w Umowie osoba, z którą Arthur prowadzi Rozmowy: matka Klienta, jego ojciec, inna osoba albo sam Klient, gdy zamawia Usługę dla siebie. Rozmówca nie jest stroną Umowy. Usługa jest świadczona na jego rzecz (art. 393 Kodeksu cywilnego).
 7. **Umowa** – Umowa o rozmowy próbne albo Umowa abonencka. Częściami każdej z nich są Regulamin i Cennik.
-8. **Umowa o rozmowy próbne** – bezpłatna umowa o dwie Rozmowy próbne (§ 7).
+8. **Umowa o rozmowy próbne** – bezpłatna umowa o Rozmowy próbne (§ 7).
 9. **Umowa abonencka** – płatna umowa o świadczenie Usługi na czas nieokreślony (§ 8).
-10. **Rozmowy próbne** – dwie Rozmowy w jednym Terminie, w odstępie tygodnia: pierwsza około 30 minut, druga, będąca jej dokończeniem, około 20 minut.
+10. **Rozmowy próbne** – bezpłatne Rozmowy w jednym Terminie, co tydzień: pierwsza około 30 minut i druga, będąca jej dokończeniem, około 20 minut, a gdy Rozmówca na koniec drugiej odpowie, że chce rozmawiać dalej, także trzecia i czwarta, każda około 30 minut.
 11. **Abonament** – Usługa świadczona na podstawie Umowy abonenckiej w kolejnych Okresach rozliczeniowych.
 12. **Pakiet** – liczba Rozmów w tygodniu: pakiet ekonomiczny, pakiet optymalny albo pakiet rozszerzony, każdy z jedną ceną według Cennika.
 13. **Rozmowa** – rozmowa telefoniczna Arthura z Rozmówcą:
@@ -115,9 +115,9 @@ Wyrazy pisane w Regulaminie wielką literą oznaczają:
    6. potwierdza zamówienie kodem, który Usługodawca wysyła na podany adres e-mail.
 2. Rozmowy próbne są bezpłatne. Klient nie podaje danych karty i nie zobowiązuje się do żadnej zapłaty.
 3. Umowa o rozmowy próbne zostaje zawarta z chwilą wysłania Klientowi e-maila z jej potwierdzeniem, najpóźniej następnego Dnia roboczego po złożeniu zamówienia. E-mail zawiera Umowę w pliku PDF z numerem i datą zawarcia, Regulamin z Cennikiem, „Informację dla Rozmówcy” i Numer Arthura. Gdy Usługodawca nie może przyjąć zamówienia, w szczególności dlatego, że ten Rozmówca miał już Rozmowy próbne, w tym samym terminie wysyła Klientowi e-mail z wyjaśnieniem, a Umowa nie zostaje zawarta.
-4. Arthur dzwoni dopiero po Potwierdzeniu zamówienia (§ 9 ust. 1). Pierwsza rozmowa odbywa się w pierwszym Terminie po Potwierdzeniu zamówienia, a druga Rozmowa próbna w następnym Terminie, tydzień później.
-5. Na koniec drugiej Rozmowy próbnej Arthur pyta Rozmówcę, czy chce rozmawiać dalej, i mówi mu, że przekaże tę odpowiedź Klientowi, bo to Klient zamawia Rozmowy. Następnego Dnia roboczego Klient dostaje e-mail z odpowiedzią Rozmówcy i z linkiem do zamówienia Abonamentu, ważnym 14 dni.
-6. Bez Umowy abonenckiej Rozmowy kończą się po drugiej Rozmowie próbnej. Nic nie przedłuża się samo. Gdy link wygaśnie, Klient dostaje o tym e-mail z linkiem do usunięcia danych.
+4. Arthur dzwoni dopiero po Potwierdzeniu zamówienia (§ 9 ust. 1). Pierwsza rozmowa odbywa się w pierwszym Terminie po Potwierdzeniu zamówienia, a każda następna Rozmowa próbna w kolejnym Terminie, tydzień po poprzedniej.
+5. Na koniec drugiej Rozmowy próbnej Arthur pyta Rozmówcę, czy chce rozmawiać dalej, i mówi mu, że przekaże tę odpowiedź Klientowi, bo to Klient zamawia Rozmowy. Gdy Rozmówca odpowie, że chce, Arthur podaje mu daty trzeciej i czwartej Rozmowy próbnej. O dalsze Rozmowy już nie pyta i do nich nie zachęca. Następnego Dnia roboczego Klient dostaje e-mail z odpowiedzią Rozmówcy, a gdy Rozmówca chce rozmawiać dalej, także z datami trzeciej i czwartej Rozmowy próbnej i z linkiem do zamówienia Abonamentu, ważnym 14 dni.
+6. Bez Umowy abonenckiej Rozmowy kończą się po drugiej Rozmowie próbnej, a gdy Rozmówca chce rozmawiać dalej, po czwartej. Nic nie przedłuża się samo. Gdy link wygaśnie, Klient dostaje o tym e-mail z linkiem do usunięcia danych.
 7. Rozmowy próbne przysługują raz dla danego Rozmówcy.
 
 ### § 8. Umowa abonencka
@@ -130,7 +130,7 @@ Wyrazy pisane w Regulaminie wielką literą oznaczają:
 3. Klient zaznacza żądanie, bez którego zamówienia nie da się złożyć: „Żądam, żeby rozmowy z Arthurem zaczęły się i trwały bez przerwy także w ciągu 14 dni, w których mogę odstąpić od umowy abonenckiej. Wiem, że jeśli odstąpię, zapłacę za rozmowy, które się do tego dnia odbyły, według wartości rozmowy, a resztę opłaty dostanę z powrotem.”
 4. Klient składa zamówienie przyciskiem „Zamawiam abonament i płacę”. Pod przyciskiem stoi kwota i informacja, że Usługodawca pobiera ją od razu. Zamówienie wiąże się z obowiązkiem zapłaty.
 5. Umowa abonencka zostaje zawarta z chwilą, gdy pierwsze obciążenie karty przejdzie. Usługodawca potwierdza zawarcie e-mailem najpóźniej następnego Dnia roboczego. E-mail zawiera w plikach PDF Umowę abonencką z numerem i datą zawarcia, Regulamin z Cennikiem, wzór formularza odstąpienia i Politykę prywatności. Gdy pierwsze obciążenie się nie powiedzie, Umowa nie zostaje zawarta, a zamówienie wygasa.
-6. Po Rozmowach próbnych Kanał alertów i Pamięć przechodzą do Umowy abonenckiej, a Rozmowy trwają bez przerwy. Bez Rozmów próbnych oraz po zakończeniu poprzedniej Umowy Arthur dzwoni dopiero po Potwierdzeniu zamówienia i w Pierwszej rozmowie pyta o Zgodę Rozmówcy. Gdy Klient wraca w ciągu 3 miesięcy od ostatniej Rozmowy, Arthur podejmuje rozmowę tam, gdzie ją przerwał.
+6. Po Rozmowach próbnych Kanał alertów i Pamięć przechodzą do Umowy abonenckiej, a Rozmowy trwają bez przerwy. Gdy Klient zamówi Abonament przed czwartą Rozmową próbną, trzecia i czwarta zostają bezpłatne, a pierwszy Okres rozliczeniowy zaczyna się w pierwszym Terminie z Abonamentu po czwartej Rozmowie próbnej. Bez Rozmów próbnych oraz po zakończeniu poprzedniej Umowy Arthur dzwoni dopiero po Potwierdzeniu zamówienia i w Pierwszej rozmowie pyta o Zgodę Rozmówcy. Gdy Klient wraca w ciągu 3 miesięcy od ostatniej Rozmowy, Arthur podejmuje rozmowę tam, gdzie ją przerwał.
 7. Umowa abonencka jest zawarta na czas nieokreślony. Nie ma okresu, na który Klient się wiąże. Opłata odnawia się automatycznie w pierwszym dniu każdego Okresu rozliczeniowego, dopóki Umowa trwa.
 
 ### § 9. Potwierdzenie zamówienia i Zgoda Rozmówcy
@@ -359,7 +359,7 @@ Wyrazy pisane w Regulaminie wielką literą oznaczają:
 
 ### § 29. Koniec Umowy o rozmowy próbne
 
-1. Umowa o rozmowy próbne kończy się po drugiej Rozmowie próbnej, a wcześniej: gdy Rozmówca nie potwierdzi zamówienia albo nie wyrazi Zgody Rozmówcy (§ 9), gdy odmówi Rozmów (§ 32), gdy Klient odstąpi od Umowy (§ 28) albo gdy zakończy ją w Panelu klienta przyciskiem „Zakończ rozmowy”.
+1. Umowa o rozmowy próbne kończy się po drugiej Rozmowie próbnej, a gdy Rozmówca na jej koniec odpowie, że chce rozmawiać dalej, po czwartej. Wcześniej kończy się, gdy Rozmówca nie potwierdzi zamówienia albo nie wyrazi Zgody Rozmówcy (§ 9), gdy odmówi Rozmów (§ 32), gdy Klient odstąpi od Umowy (§ 28) albo gdy zakończy ją w Panelu klienta przyciskiem „Zakończ rozmowy”.
 2. Umowa o rozmowy próbne kończy się zawsze bez Pożegnania i bez kosztów. Po jej zakończeniu Arthur nie dzwoni już do Rozmówcy, także na pożegnanie; o końcu Rozmów mówi mu Klient.
 
 ### § 30. Wypowiedzenie Umowy abonenckiej i Pożegnanie
@@ -469,7 +469,7 @@ Wyrazy pisane w Regulaminie wielką literą oznaczają:
 | pakiet optymalny | 1 Rozmowa pełna i 1 podtrzymująca | 8 | 299 zł | 323,92 zł |
 | pakiet rozszerzony | 1 Rozmowa pełna i 2 podtrzymujące | 12 | 349 zł | 378,08 zł |
 
-Rozmowa pełna trwa około 30 minut, a Rozmowa podtrzymująca około 10 minut. Rozmowy próbne (dwie Rozmowy) są bezpłatne.
+Rozmowa pełna trwa około 30 minut, a Rozmowa podtrzymująca około 10 minut. Rozmowy próbne (dwie Rozmowy, a gdy Rozmówca chce rozmawiać dalej, cztery) są bezpłatne.
 
 ### Wartość rozmowy
 

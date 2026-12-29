@@ -1,8 +1,8 @@
-<!-- Ten sam tekst co PDF w Panelu klienta: kopia dokumenty/polityka.md z repozytorium arthurozmowy-panel, z {data_wersji_regulaminu} = 17 grudnia 2026. Zmienia się oba pliki naraz. -->
+<!-- Ten sam tekst co PDF w Panelu klienta: kopia dokumenty/polityka.md z repozytorium arthurozmowy-panel, z {data_wersji_regulaminu} = 29 grudnia 2026. Zmienia się oba pliki naraz. -->
 
 # Polityka prywatności arthurozmowy
 
-*Wersja z 17 grudnia 2026. Polityka opisuje, jak przetwarzamy dane osobowe Klientów, Rozmówców, osób, które rozmawiają z Arthurem przed zamówieniem albo piszą do nas, oraz osób odwiedzających stronę arthurozmowy.pl. Wyrazy pisane wielką literą mają znaczenie z § 2 Regulaminu usługi.*
+*Wersja z 29 grudnia 2026. Polityka opisuje, jak przetwarzamy dane osobowe Klientów, Rozmówców, osób, które rozmawiają z Arthurem przed zamówieniem albo piszą do nas, oraz osób odwiedzających stronę arthurozmowy.pl. Wyrazy pisane wielką literą mają znaczenie z § 2 Regulaminu usługi.*
 
 ---
 
