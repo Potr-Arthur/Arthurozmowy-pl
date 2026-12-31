@@ -92,12 +92,12 @@ sekcje:
     etykieta: Spokój
     ton: t4
     kotwica: spokoj
-  - h2: Sama przetestuj Arthura, a potem zaproponuj mamie dwie rozmowy próbne.
+  - h2: Sama przetestuj Arthura, a potem zaproponuj mamie rozmowy próbne.
     zdjecie: null
     lid: Zanim zaproponujesz arthurozmowy mamie, porozmawiaj z Arthurem sama, o tym, co Cię zajmuje. Przekonasz się, jak mówi, jak słucha i jak prowadzi rozmowę.
     bloki:
       - typ: tekst
-        tekst: Potem wyślemy Ci link do zamówienia dwóch darmowych rozmów próbnych dla Twojej mamy. Są skomponowane tak, by mama mogła przekonać się o wszystkich funkcjach i zaletach arthurozmów. Na koniec Arthur zapyta ją, czy chce rozmawiać dalej.
+        tekst: Potem wyślemy Ci link do zamówienia dwóch darmowych rozmów próbnych dla Twojej mamy. Są skomponowane tak, by mama mogła przekonać się o wszystkich funkcjach i zaletach arthurozmów. Na koniec Arthur zapyta ją, czy chce rozmawiać dalej. Jeśli tak, zadzwoni do niej jeszcze dwa razy, też za darmo.
       - typ: wezwanie
         rodzaj: glowne
         objasnienie: false
@@ -145,18 +145,20 @@ sekcje:
     etykieta: Jak korzystać
     ton: t2
     kotwica: jak-korzystac
-  - h2: Trzy pakiety, jedna metoda, a dwie pierwsze rozmowy gratis.
+  - h2: Trzy pakiety, jedna metoda, a pierwsze rozmowy gratis.
     zdjecie: null
     lid: Pakiety różnią się tylko liczbą rozmów w tygodniu. W każdym z nich metoda arthurozmów jest ta sama.
     bloki:
       - typ: cennik
       - typ: tekst
         tekst: |-
-          Na początek polecamy pakiet optymalny. Za dwie rozmowy próbne nie płacisz i nie podpinasz karty. Abonament zamawiasz dopiero po rozmowach próbnych, gdy mama zadeklaruje, że chce rozmawiać z Arthurem dalej.
+          Na początek polecamy pakiet optymalny. Za dwie rozmowy próbne nie płacisz i nie podpinasz karty. Gdy mama zadeklaruje, że chce rozmawiać z Arthurem dalej, dostanie jeszcze dwie bezpłatne rozmowy, a Ty w tym czasie zdecydujesz o abonamencie.
 
           Płacisz z góry, za 4 tygodnie rozmów, czyli 13 razy w roku: średnio 302,25, 323,92 albo 378,08 zł miesięcznie.
 
           Po każdym sezonie razem z mamą decydujecie, czy rozmawiacie dalej i ile razy w tygodniu. Przypomnimy Ci o tym. Pakiet możesz zmieniać dowolnie, od kolejnych 4 tygodni.
+
+          **Twoja mama za nic nie płaci. Arthur niczego jej nie sprzedaje, niczego nie reklamuje i o nic nie prosi. Jeśli ktoś o coś prosi, to nie jest Arthur.**
       - typ: wezwanie
         rodzaj: zakupowe
         objasnienie: true
@@ -187,7 +189,7 @@ seo:
   obraz_og:
     plik: /images/og/arthurozmowy-og-glowna.jpg
     alt: 'Rozmowa z mamą przy stole: mama o siwych włosach z ożywieniem opowiada coś rozmówczyni widocznej od tyłu'
-  zaktualizowano: 2026-12-28
+  zaktualizowano: 2026-12-29
   autor: Piotr Jaworski
   adres: /
   schemat:
@@ -197,4 +199,4 @@ seo:
     - Offer
   indeksuj: true
 geo:
-  streszczenie: Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym na sztucznej inteligencji, stworzonym pod okiem ekspertki od komunikacji z osobami starszymi. Arthur rozmawia ze swoją rozmówczynią o tym, co myśli i przeżywa, według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki. Dzwoni do mamy klientki co tydzień, w stałym dniu i o stałej godzinie ustalonych z mamą, i rozmawia z nią o jej zainteresowaniach, poglądach i planach, a nie o zdrowiu, lekach czy zakupach. Usługę zamawia i opłaca osoba dorosła, zwykle córka albo syn. Trzy pakiety obejmują od jednej do trzech rozmów w tygodniu i kosztują 279, 299 albo 349 zł z VAT za 4 tygodnie, a dwie pierwsze rozmowy są próbne i bezpłatne. Arthur nigdy nie udaje człowieka.
+  streszczenie: Arthurozmowy to regularne rozmowy telefoniczne z Arthurem – programem opartym na sztucznej inteligencji, stworzonym pod okiem ekspertki od komunikacji z osobami starszymi. Arthur rozmawia ze swoją rozmówczynią o tym, co myśli i przeżywa, według ściśle określonej metody, nie diagnozuje i nie zastępuje opieki. Dzwoni do mamy klientki co tydzień, w stałym dniu i o stałej godzinie ustalonych z mamą, i rozmawia z nią o jej zainteresowaniach, poglądach i planach, a nie o zdrowiu, lekach czy zakupach. Usługę zamawia i opłaca osoba dorosła, zwykle córka albo syn. Trzy pakiety obejmują od jednej do trzech rozmów w tygodniu i kosztują 279, 299 albo 349 zł z VAT za 4 tygodnie, a dwie pierwsze rozmowy są próbne i bezpłatne; jeśli mama chce rozmawiać dalej, dostaje jeszcze dwie bezpłatne. Arthur nigdy nie udaje człowieka.

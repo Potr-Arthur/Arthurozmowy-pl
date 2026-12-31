@@ -1,6 +1,6 @@
 # Przedstaw Arthura mamie · /przedstaw-arthura-mamie
 
-*Plik: `src/content/strony/przedstaw-arthura-mamie.yml` · szablon: podstrona · aktualizacja: 2026-12-18 · autor: Piotr Jaworski*
+*Plik: `src/content/strony/przedstaw-arthura-mamie.yml` · szablon: podstrona · aktualizacja: 2026-12-29 · autor: Piotr Jaworski*
 
 ## Metryczka warstwy wyszukiwarki
 
@@ -9,7 +9,7 @@
 - **Obraz do udostępniania:** `/images/og/arthurozmowy-og-mama-portret-usmiech.jpg` · alt: Mama o siwych włosach, w błękitnej jedwabnej bluzce, lekko się uśmiecha, patrząc prosto w obiektyw  `seo.obraz_og`
 - **Dane dla wyszukiwarek:** HowTo, BreadcrumbList  `seo.schemat`
 - **W wyszukiwarkach:** tak  `seo.indeksuj`
-- **Streszczenie dla AI:** Siedem kroków, jak przedstawić mamie Arthura i arthurozmowy: najpierw samej porozmawiać z Arthurem, powiedzieć mamie wprost, że Arthur jest programem opartym na sztucznej inteligencji, zaciekawić ją rozmowami o niej samej i poprosić o opinię, powiedzieć, że rozmowy zostają między mamą a Arthurem, a córka dowie się tylko, ile było rozmów i ile łącznie trwały, zostawić mamie decyzję i zaproponować dwie bezpłatne rozmowy próbne, uprzedzić, że Arthur nigdy o nic nie prosi, a jedyny SMS z prośbą o odpowiedź „TAK” przychodzi raz, po zamówieniu, oraz wysłuchać jej wątpliwości. Dzień i godzinę rozmów córka ustala razem z mamą. Bez zgody mamy rozmowy z Arthurem się nie zaczną.  `geo.streszczenie`
+- **Streszczenie dla AI:** Siedem kroków, jak przedstawić mamie Arthura i arthurozmowy: najpierw samej porozmawiać z Arthurem, powiedzieć mamie wprost, że Arthur jest programem opartym na sztucznej inteligencji, zaciekawić ją rozmowami o niej samej i poprosić o opinię, powiedzieć, że rozmowy zostają między mamą a Arthurem, a córka dowie się tylko, ile było rozmów i ile łącznie trwały, zostawić mamie decyzję i zaproponować dwie bezpłatne rozmowy próbne (jeśli mama chce rozmawiać dalej, dostaje jeszcze dwie), uprzedzić, że Arthur nigdy o nic nie prosi, a jedyny SMS z prośbą o odpowiedź „TAK” przychodzi raz, po zamówieniu, oraz wysłuchać jej wątpliwości. Dzień i godzinę rozmów córka ustala razem z mamą. Bez zgody mamy rozmowy z Arthurem się nie zaczną.  `geo.streszczenie`
 
 ## Wejście
 
@@ -123,7 +123,7 @@ Dzień i godzinę rozmów wybieracie razem. Tematy mama podsuwa Arthurowi sama a
 
 **Tekst akapitu** `sekcje[4].bloki[0]`
 
-Zaproponuj mamie dwie bezpłatne rozmowy próbne, które do niczego nie zobowiązują. Na koniec Arthur sam zapyta mamę, czy chce rozmawiać dalej. Decyzja o korzystaniu z arthurozmów zawsze leży po jej stronie. Gdyby terminy lub częstotliwość rozmów przestały jej odpowiadać, wystarczy, że powie o tym Tobie.
+Zaproponuj mamie dwie bezpłatne rozmowy próbne, które do niczego nie zobowiązują. Na koniec Arthur sam zapyta mamę, czy chce rozmawiać dalej. Jeśli tak, zadzwoni do niej jeszcze dwa razy, też bezpłatnie. Decyzja o korzystaniu z arthurozmów zawsze leży po jej stronie. Gdyby terminy lub częstotliwość rozmów przestały jej odpowiadać, wystarczy, że powie o tym Tobie.
 
 **Karta cytatu** `sekcje[4].bloki[1]`
 
@@ -176,7 +176,7 @@ Oto kilka pytań, które mama może zadać, i odpowiedzi, które możesz jej da�
 > Mama: „A to nie jest jakieś oszustwo?”  
 > Ty: „Dobrze, że pytasz. Arthur nigdy o nic nie prosi, a wszystko, co dotyczy płatności, załatwiam ja. Zawsze możesz też zapytać mnie.”  
 > Mama: „Ile to kosztuje?”  
-> Ty: „Dwie pierwsze rozmowy są za darmo, a potem płacę ja, bo chcę, i to ja wszystko załatwiam. Ty tylko rozmawiasz, jeśli zechcesz.”  
+> Ty: „Dwie pierwsze rozmowy są za darmo, a jeśli będziesz chciała rozmawiać dalej, to jeszcze dwie. Potem płacę ja, bo chcę, i to ja wszystko załatwiam. Ty tylko rozmawiasz, jeśli zechcesz.”  
 
 **Tekst akapitu** `sekcje[6].bloki[1]`
 

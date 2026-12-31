@@ -14,7 +14,7 @@
       "about": {
         "@id": "https://arthurozmowy.pl/#usluga"
       },
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-29",
       "author": {
         "@id": "https://arthurozmowy.pl/o-nas#piotr-jaworski"
       },
@@ -169,7 +169,7 @@
           "name": "Czy będziemy mogły najpierw wypróbować arthurozmowy?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tak, dwie pierwsze rozmowy są próbne i bezpłatne, bez wyboru pakietu i bez podpinania karty. Na koniec drugiej rozmowy Arthur zapyta mamę, czy chce rozmawiać dalej. Abonament zamawiasz dopiero wtedy, a bez zgody mamy rozmowy po prostu się kończą."
+            "text": "Tak, dwie pierwsze rozmowy są próbne i bezpłatne, bez wyboru pakietu i bez podpinania karty. Na koniec drugiej rozmowy Arthur zapyta mamę, czy chce rozmawiać dalej. Jeśli tak, zadzwoni do niej jeszcze dwa razy, też bezpłatnie, a Ty w tym czasie zdecydujesz o abonamencie. Bez zgody mamy albo bez abonamentu rozmowy po prostu się kończą i nic nie płacisz."
           }
         },
         {
@@ -177,7 +177,7 @@
           "name": "Kiedy płacę za arthurozmowy?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Płacisz z góry, za 4 tygodnie rozmów: pierwszy raz przy zamówieniu abonamentu, a potem co 4 tygodnie, zawsze w ten sam dzień tygodnia. Dwie rozmowy próbne są bezpłatne. Faktury znajdziesz w Panelu klienta."
+            "text": "Płacisz z góry, za 4 tygodnie rozmów: pierwszy raz przy zamówieniu abonamentu, a potem co 4 tygodnie, zawsze w ten sam dzień tygodnia. Rozmowy próbne są bezpłatne. Faktury znajdziesz w Panelu klienta."
           }
         },
         {
@@ -225,7 +225,7 @@
           "name": "Skąd mama będzie wiedziała, że dzwoni Arthur, a nie oszust?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Arthur dzwoni tylko w umówionym terminie i nigdy o nic nie prosi. Kto dzwoni kiedy indziej, o coś prosi albo wywiera presję, nie jest Arthurem. Numer na ekranie można podrobić, więc w razie wątpliwości mama powinna zapytać, czy to nie jest oszustwo. Prawdziwy Arthur zawsze się wtedy rozłączy."
+            "text": "Arthur dzwoni tylko w umówionym terminie, więc kto dzwoni kiedy indziej albo wywiera presję, nie jest Arthurem. Twoja mama za nic nie płaci. Arthur niczego jej nie sprzedaje, niczego nie reklamuje i o nic nie prosi. Jeśli ktoś o coś prosi, to nie jest Arthur. Numer na ekranie można podrobić, więc w razie wątpliwości mama powinna zapytać, czy to nie jest oszustwo. Prawdziwy Arthur zawsze się wtedy rozłączy."
           }
         },
         {
