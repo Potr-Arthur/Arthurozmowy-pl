@@ -1,0 +1,1 @@
+const n="arthurozmowy-zgody",o=1,r=365;function e(a){const s=t=>t?"granted":"denied";return{analytics_storage:s(a.statystyki),ad_storage:s(a.reklamy),ad_user_data:s(a.reklamy),ad_personalization:s(a.reklamy)}}export{n as K,o as W,r as a,e as s};
